@@ -4,7 +4,7 @@
 
 # Paleta de cores — Camp Food
 
-**Do azul do Rio Negro ao verde da folha, modernidade, acadêmico e regional: as cores que dão identidade ao Camp Food**  
+**Do Branco, passando por azul e chegando ao verde, modernidade, acadêmico e regional: as cores que dão identidade ao Camp Food**  
 Interação Humano-Computador · Universidade Federal do Amazonas (UFAM)
 
 [Interface](#-cores-da-interface) · [Logo](#-cores-da-logo) · [Apoio](#-apoio-e-estados) · [Contraste](#-contrastes-testados) · [Na interface](#-cores-na-interface) · [Justificativa](#-por-que-azul-e-verde) · [Voltar ao README](/README.md)
