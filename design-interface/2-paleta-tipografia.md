@@ -1,5 +1,8 @@
+<a id="topo"></a>
+
 <p align="center">
-  <img src="../assets/paleta/hero-interface.svg" alt="Sete pílulas de cor: #F0F3FA, #D5DEEF, #B1C9EF, #8AAEE0, #628ECB, #395886 e #9DBF8D" width="100%">
+  <img src="../assets/paleta/hero-interface.svg" alt="Sete pílulas de cor: #F0F3FA, #D5DEEF, #B1C9EF, #8AAEE0, #628ECB, #395886 e #9DBF8D" width="100%"><br>
+  <sub><em>Figura 1: Paleta da interface, com seis azuis e um verde</em></sub>
 </p>
 
 # Paleta de cores e tipografia — Camp Food
@@ -7,13 +10,23 @@
 **As cores e as letras que dão identidade ao Camp Food, e os motivos de cada escolha**  
 Interação Humano-Computador · Universidade Federal do Amazonas (UFAM)
 
+<a id="menu"></a>
+
+<div align="center">
+
 [Termos e siglas](#antes-de-começar-termos-e-siglas) · [Parte 1: Paleta](#parte-1-paleta-de-cores) · [Parte 2: Tipografia](#parte-2-tipografia) · [Motivos](#por-que-lobster-e-poppins-os-motivos) · [O que acompanha as fontes](#o-que-acompanha-as-fontes)
+
+</div>
 
 ---
 
 ## Antes de começar: termos e siglas
 
+<div align="justify">
+
 Este documento usa vários termos técnicos de design e de acessibilidade. Eles estão explicados aqui, **antes** de aparecerem, para que a leitura fique tranquila. Se esbarrar em uma palavra desconhecida mais adiante, volte a esta tabela.
+
+</div>
 
 ### Siglas e nomes do projeto
 
@@ -92,13 +105,19 @@ Este documento usa vários termos técnicos de design e de acessibilidade. Eles 
 | **HTML** | Linguagem em que as páginas da web são escritas. Um arquivo `.html` abre no navegador. |
 | **CSS** | Linguagem que define a aparência de uma página da web: cores, fontes e tamanhos. |
 
+<p align="center"><a href="#topo">↑ Voltar ao topo</a> &nbsp;·&nbsp; <a href="#menu">☰ Menu geral</a></p>
+
 ---
 
 ## Parte 1: Paleta de cores
 
 ### Visão geral da paleta
 
+<div align="justify">
+
 A paleta da interface tem **seis azuis** e o **verde `#9DBF8D`**, que vem da logo e é usado também no app como cor de acento. A isso se somam as **demais cores da logo** e **quatro cores de apoio e estados**. A cor de identidade é o azul **`#628ECB`**. Cada cor é identificada pelo código, que é o valor usado no Figma.
+
+</div>
 
 | Grupo | Cores | Papel |
 | --- | --- | --- |
@@ -106,13 +125,21 @@ A paleta da interface tem **seis azuis** e o **verde `#9DBF8D`**, que vem da log
 | **Logo** | 6 cores | Identidade da marca, herdadas do banner (o verde `#9DBF8D` é compartilhado com a interface) |
 | **Apoio e estados** | 4 cores | Texto, texto sobre escuro, sucesso em verde escuro e erro |
 
+<div align="justify">
+
 > **Versão interativa:** baixe o arquivo [`paleta-de-cores.html`](../assets/paleta-de-cores.html) e abra no navegador para copiar códigos, testar contrastes e ver a paleta aplicada numa tela.
+
+</div>
 
 ---
 
 ### Cores da interface
 
+<div align="justify">
+
 Uma escala de azuis, do mais claro ao mais escuro, e um verde como contraponto natural.
+
+</div>
 
 | Cor | Código | RGB | Função | Uso na interface |
 | --- | --- | --- | --- | --- |
@@ -129,10 +156,15 @@ Uma escala de azuis, do mais claro ao mais escuro, e um verde como contraponto n
 ### Cores da logo
 
 <p align="center">
-  <img src="../assets/paleta/hero-logo.svg" alt="Seis cores da logo: #2F4D83, #6799D8, #1D3156, #76A4E0, #9DBF8D e #F5F8FD" width="100%">
+  <img src="../assets/paleta/hero-logo.svg" alt="Seis cores da logo: #2F4D83, #6799D8, #1D3156, #76A4E0, #9DBF8D e #F5F8FD" width="100%"><br>
+  <sub><em>Figura 2: Cores da logo do Camp Food</em></sub>
 </p>
 
+<div align="justify">
+
 O “Camp” é quase o azul `#395886` e o “Food” é quase o `#628ECB`, o que mantém a logo coerente com as telas. O verde `#9DBF8D` é a mesma cor na logo e no app.
+
+</div>
 
 | Cor | Código | Onde aparece na logo | Relação com a interface |
 | --- | --- | --- | --- |
@@ -148,7 +180,8 @@ O “Camp” é quase o azul `#395886` e o “Food” é quase o `#628ECB`, o qu
 ### Apoio e estados
 
 <p align="center">
-  <img src="../assets/paleta/hero-apoio.svg" alt="Quatro cores de apoio: #1F2A3D, Branco, #2E7D32 e #C62828" width="70%">
+  <img src="../assets/paleta/hero-apoio.svg" alt="Quatro cores de apoio: #1F2A3D, Branco, #2E7D32 e #C62828" width="70%"><br>
+  <sub><em>Figura 3: Cores de apoio e de estados</em></sub>
 </p>
 
 | Cor | Código | Função | Uso |
@@ -158,13 +191,21 @@ O “Camp” é quase o azul `#395886` e o “Food” é quase o `#628ECB`, o qu
 | <img src="../assets/paleta/cor-2E7D32.svg" width="64" alt="#2E7D32"> | `#2E7D32` | Sucesso (verde escuro) | Texto e ícones de sucesso sobre fundo claro, sempre com ícone ✓ |
 | <img src="../assets/paleta/cor-C62828.svg" width="64" alt="#C62828"> | `#C62828` | Erro | Alertas e campos inválidos, sempre com ícone ✕ e texto |
 
+<div align="justify">
+
 Os estados **sempre levam ícone e texto**, para não depender só da cor (daltonismo).
+
+</div>
 
 ---
 
 ### Contrastes testados
 
+<div align="justify">
+
 Razões calculadas pela fórmula do WCAG, a mesma do [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/). O mínimo é **4,5:1** para texto normal e **3:1** para texto grande e componentes de interface.
+
+</div>
 
 | Amostra | Combinação | Razão | Resultado |
 | --- | --- | --- | --- |
@@ -182,6 +223,8 @@ Razões calculadas pela fórmula do WCAG, a mesma do [WebAIM Contrast Checker](h
 | <img src="../assets/paleta/amostra-12.svg" width="48" alt="Aa"> | Mensagem de erro<br><sub>`#FFFFFF` sobre `#C62828`</sub> | 5,62:1 | AA |
 | <img src="../assets/paleta/amostra-13.svg" width="48" alt="Aa"> | Branco sobre `#2F4D83`<br><sub>`#FFFFFF` sobre `#2F4D83`</sub> | 8,37:1 | AAA |
 
+<div align="justify">
+
 **Decisões de acessibilidade**
 
 - O azul **`#628ECB`** não chega a 4,5:1 nem com branco nem com texto escuro. Ele fica em cabeçalhos, ícones e elementos grandes (mínimo de 3:1), e texto sobre ele deve ser grande: a partir de 24 px, ou 18,5 px em negrito.
@@ -189,6 +232,8 @@ Razões calculadas pela fórmula do WCAG, a mesma do [WebAIM Contrast Checker](h
 - O verde **`#9DBF8D`** é usado como **fundo**, sempre com **texto `#1F2A3D`** (**7,05:1**, AAA). Texto branco sobre ela não passa (2,04:1), e como texto ou ícone sobre fundo claro ela também não passa (1,84:1).
 - Por isso, **texto e ícones de sucesso** sobre fundo claro usam o verde escuro **`#2E7D32`**, a versão escura do `#9DBF8D` (4,62:1 sobre `#F0F3FA`, AA).
 - Os azuis **`#6799D8`**, **`#76A4E0`**, **`#B1C9EF`** e **`#8AAEE0`** nunca são usados como cor de texto sobre fundo claro, por falta de contraste.
+
+</div>
 
 ---
 
@@ -210,11 +255,17 @@ Razões calculadas pela fórmula do WCAG, a mesma do [WebAIM Contrast Checker](h
 
 ### Por que azul e verde
 
+<div align="justify">
+
 - **Confiança.** O azul transmite segurança e calma, importantes num app em que colegas compram e vendem entre si.
 - **Leveza de campus.** Os tons claros dão um clima universitário e descansam a vista em telas usadas várias vezes ao dia.
 - **Coerência.** Uma escala de azuis cria hierarquia sem precisar de muitas cores e combina com a logo.
 - **Comida em destaque.** O azul tende a reduzir o apetite, então as fotos dos produtos fazem o papel de cor quente da interface.
 - **Verde que confirma.** O verde `#9DBF8D`, herdado da logo, traz um toque natural ligado à comida fresca e marca o que é positivo: novidades e confirmações.
+
+</div>
+
+<p align="center"><a href="#topo">↑ Voltar ao topo</a> &nbsp;·&nbsp; <a href="#menu">☰ Menu geral</a></p>
 
 ---
 
@@ -222,32 +273,56 @@ Razões calculadas pela fórmula do WCAG, a mesma do [WebAIM Contrast Checker](h
 
 ### Visão geral
 
+<div align="justify">
+
 O Camp Food usa **duas fontes**, as duas gratuitas no Google Fonts:
+
+</div>
 
 | Papel | Fonte | Peso | Onde aparece |
 | --- | --- | --- | --- |
 | **Primária** | **Lobster** | Regular (400), o único que ela tem | Logo, títulos de tela e títulos de seção |
 | **Secundária** | **Poppins** | Regular (400), Medium (500), SemiBold (600) e Bold (700) | Texto corrido, botões, rótulos, legendas, preços e títulos de item |
 
+<div align="justify">
+
 A regra que organiza tudo: **Lobster só para a logo e para títulos curtos e grandes; Poppins para todo o resto**, em todas as telas do aplicativo e nos materiais do projeto.
+
+</div>
 
 ### As duas fontes
 
+<div align="justify">
+
 **Lobster (primária)**
 
+</div>
+
 <p align="center">
-  <img src="../assets/tipografia/lobster.png" alt="Alfabeto, acentos e números em Lobster, e a logo Camp Food escrita em Lobster" width="100%">
+  <img src="../assets/tipografia/lobster.png" alt="Alfabeto, acentos e números em Lobster, e a logo Camp Food escrita em Lobster" width="100%"><br>
+  <sub><em>Figura 4: Fonte Lobster (primária) e a logo Camp Food escrita com ela</em></sub>
 </p>
+
+<div align="justify">
 
 É uma fonte **script e decorativa**, de traço grosso e letras ligadas, com jeito de letreiro de lanchonete. Existe só no peso Regular, cobre os acentos do português (ã, õ, ç, á, é, í, ó, ú, â, ê, ô, à) e os números.
 
 **Poppins (secundária)**
 
+</div>
+
 <p align="center">
-  <img src="../assets/tipografia/poppins.png" alt="Alfabeto, acentos, números e pesos da fonte Poppins" width="100%">
+  <img src="../assets/tipografia/poppins.png" alt="Alfabeto, acentos, números e pesos da fonte Poppins" width="100%"><br>
+  <sub><em>Figura 5: Fonte Poppins (secundária) em seus quatro pesos</em></sub>
 </p>
 
+<div align="justify">
+
 É uma fonte **sem serifa**, de formas geométricas e redondas, com letras bem abertas. Tem vários pesos, o que permite criar hierarquia usando só essa família, e também cobre os acentos do português.
+
+</div>
+
+<p align="center"><a href="#topo">↑ Voltar ao topo</a> &nbsp;·&nbsp; <a href="#menu">☰ Menu geral</a></p>
 
 ---
 
@@ -255,34 +330,62 @@ A regra que organiza tudo: **Lobster só para a logo e para títulos curtos e gr
 
 ### 1. Identidade: o aplicativo precisa ter cara de campus, não de banco
 
+<div align="justify">
+
 Camp Food é um aplicativo de comida entre colegas. O Lobster tem aparência de cardápio e de letreiro de lanchonete: é simpática, informal e lembra comida feita com carinho. Com os azuis suaves da paleta, o resultado é amigável e jovem, adequado a estudantes que compram um salgado no intervalo,.
+
+</div>
 
 ### 2. Contraste entre as duas fontes: o olhar entende a ordem de leitura
 
+<div align="justify">
+
 Um bom par tipográfico une fontes **diferentes o bastante** para a diferença ser clara. Aqui uma é decorativa, de traço grosso e ligado (Lobster), e a outra é neutra, geométrica e limpa (Poppins). Quem olha a tela percebe sem esforço: “isto é um título” (Lobster) e “isto é o conteúdo” (Poppins). Duas fontes parecidas entre si criariam uma diferença pequena que parece erro, e duas fontes decorativas competiriam pela atenção.
+
+</div>
 
 ### 3. Legibilidade: cada fonte fica onde funciona melhor
 
+<div align="justify">
+
 A fonte decorativa ajuda a marca, mas atrapalha na leitura de textos longos, porque as letras ligadas e a inclinação exigem mais esforço dos olhos. Por isso o Lobster é limitado a **títulos curtos, em tamanho grande e nunca em caixa alta** (as maiúsculas script perdem a forma). Já o Poppins tem letras abertas e de contornos simples, que se distinguem bem em telas pequenas, e fica com tudo o que a pessoa precisa **ler com atenção ou tocar**: descrição de produto, preço, botões e mensagens.
+
+</div>
 
 ### 4. Hierarquia: duas famílias bastam para organizar a tela
 
+<div align="justify">
+
 Em vez de usar muitas fontes, a hierarquia é criada pela combinação de **uma fonte de título** (Lobster) com **quatro pesos de uma fonte de texto** (Poppins). O Lobster marca os níveis mais altos (tela e seção), o Poppins SemiBold marca o título de cada item, o Regular é o texto comum e o Bold destaca o preço. Assim a pessoa bate o olho e sabe o que é mais importante.
 
+</div>
+
 ### 5. Acessibilidade: tamanhos e contrastes pensados para ler com conforto
+
+<div align="justify">
 
 - O texto corrido tem **16 px** e a menor letra do aplicativo tem **12 px**, nunca menos que isso.
 - As cores de texto foram escolhidas junto com a paleta e passam no nível AA ou AAA da WCAG (tabela mais abaixo).
 - Botões e mensagens de estado usam letras em Poppins SemiBold, que é mais legível em tamanho pequeno do que o Lobster.
 - Os tamanhos devem ser aplicados em unidades que acompanham a configuração de fonte do aparelho (`rem`), para quem precisa de letras maiores.
 
+</div>
+
 ### 6. Coerência: a logo e as telas parecem da mesma marca
+
+<div align="justify">
 
 O nome “Camp Food” está escrito em Lobster na logo e os títulos das telas usam a mesma fonte. Isso cria uma ligação visual entre o que a pessoa vê na abertura do app e dentro de cada tela.
 
+</div>
+
 ### 7. Praticidade: fácil de usar e de manter
 
+<div align="justify">
+
 As duas fontes estão no Google Fonts, são **gratuitas**, funcionam no Figma e em páginas da web, e suportam todos os acentos do português. Isso evita problema de licença e garante que a equipe e a banca vejam as mesmas letras.
+
+</div>
 
 ### 8. Os riscos da escolha e como foram controlados
 
@@ -294,18 +397,29 @@ As duas fontes estão no Google Fonts, são **gratuitas**, funcionam no Figma e 
 | Se a fonte não carregar (internet lenta), o texto pode sair com outra letra. | Foram definidas fontes reserva: `Brush Script MT, cursive` para o Lobster e `Segoe UI, Arial, sans-serif` para o Poppins, para o texto continuar legível. |
 | O “Food” da logo (`#6799D8`) tem contraste de 2,95:1 sobre branco, abaixo dos 3:1 mínimos. | Logotipos são isentos da regra de contraste da WCAG, e o nome da marca aparece também em títulos e em texto alternativo (`alt`), então a identidade não depende só dessa cor. |
 
+<p align="center"><a href="#topo">↑ Voltar ao topo</a> &nbsp;·&nbsp; <a href="#menu">☰ Menu geral</a></p>
+
 ---
 
 ## O que acompanha as fontes
 
+<div align="justify">
+
 Escolher duas fontes não basta. É preciso definir **como** elas são usadas para o resultado ficar consistente. Esta seção reúne o que acompanha a escolha.
+
+</div>
 
 ### Escala tipográfica
 
+<div align="justify">
+
 A escala é a lista dos tamanhos e pesos de cada tipo de texto. Ter uma escala fixa evita que cada tela invente tamanhos diferentes.
 
+</div>
+
 <p align="center">
-  <img src="../assets/tipografia/escala.png" alt="Escala tipográfica do Camp Food, de título de tela a legenda" width="100%">
+  <img src="../assets/tipografia/escala.png" alt="Escala tipográfica do Camp Food, de título de tela a legenda" width="100%"><br>
+  <sub><em>Figura 6: Escala tipográfica do Camp Food</em></sub>
 </p>
 
 | Uso | Fonte e peso | Tamanho / entrelinha | Cor | Exemplo |
@@ -330,13 +444,21 @@ A escala é a lista dos tamanhos e pesos de cada tipo de texto. Ter uma escala f
 
 ### Espaçamento, alinhamento e tamanho das linhas
 
+<div align="justify">
+
 - **Entrelinha de 1,5** no texto corrido (16 px de letra com 24 px de linha). É a proporção usada como referência para leitura confortável em telas, inclusive pela WCAG no critério de espaçamento de texto.
 - **Alinhamento à esquerda.** Texto justificado cria espaços irregulares entre as palavras e texto centralizado só funciona em títulos e frases curtas.
 - **Linhas com cerca de 45 a 75 caracteres.** Linhas muito longas cansam, e em celular isso acontece naturalmente pela largura da tela.
 
+</div>
+
 ### Cores do texto
 
+<div align="justify">
+
 As cores vêm da paleta da Parte 1. A tabela mostra o contraste calculado com a fórmula da WCAG:
+
+</div>
 
 | Combinação | Razão | Resultado |
 | --- | --- | --- |
@@ -359,7 +481,11 @@ As cores vêm da paleta da Parte 1. A tabela mostra o contraste calculado com a 
 
 ### A logo
 
+<div align="justify">
+
 A palavra **Camp Food** é escrita em **Lobster**, a mesma fonte dos títulos. “Camp” usa `#2F4D83` e “Food” usa `#6799D8`, as duas cores da logo. O traço contínuo e arredondado lembra um letreiro e comunica acolhimento, o clima de comprar e vender entre colegas. A logo é a **única** aplicação do Lobster fora dos títulos.
+
+</div>
 
 ### Como a tipografia se liga às heurísticas de Nielsen e à acessibilidade
 
@@ -380,9 +506,13 @@ h1, h2 { font-family: "Lobster", "Brush Script MT", cursive; font-weight: 400; }
 body   { font-family: "Poppins", "Segoe UI", Arial, sans-serif; }
 ```
 
+<p align="center"><a href="#topo">↑ Voltar ao topo</a> &nbsp;·&nbsp; <a href="#menu">☰ Menu geral</a></p>
+
 ---
 
 ## Referências
+
+<div align="justify">
 
 - [Google Fonts: Lobster](https://fonts.google.com/specimen/Lobster)
 - [Google Fonts: Poppins](https://fonts.google.com/specimen/Poppins)
@@ -391,3 +521,8 @@ body   { font-family: "Poppins", "Segoe UI", Arial, sans-serif; }
 - [Material Design: tipografia](https://m3.material.io/styles/typography/overview)
 
 UFAM · 2026
+
+</div>
+
+<p align="center"><a href="#topo">↑ Voltar ao topo</a> &nbsp;·&nbsp; <a href="#menu">☰ Menu geral</a></p>
+
