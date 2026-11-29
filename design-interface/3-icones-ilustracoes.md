@@ -13,7 +13,7 @@ Interação Humano-Computador · Universidade Federal do Amazonas (UFAM)
 
 ## ● Visão geral
 
-Os ícones do Camp Food foram **redesenhados de forma genérica em SVG** a partir dos que aparecem nas telas do protótipo: são **26 ícones** que cobrem a navegação, as ações, os estados do sistema e o painel do vendedor. O estilo é de **linha**, o mesmo das bibliotecas sugeridas no enunciado (Material Symbols e Phosphor Icons), e a cor vem da [paleta](paleta-de-cores.md): **Noite (`#1D3156`)** para o traço e as cores de estado só quando o ícone comunica um estado.
+Os ícones do Camp Food foram **redesenhados de forma genérica em SVG** a partir dos que aparecem nas telas do protótipo: são **26 ícones** que cobrem a navegação, as ações, os estados do sistema e o painel do vendedor. O estilo é de **linha**, o mesmo das bibliotecas sugeridas no enunciado (Material Symbols e Phosphor Icons), e todas as cores vêm da [paleta](paleta-de-cores.md): **Noite (`#1D3156`)** para o traço, **Mata** para sucesso, **Urucum** para erro e **Encontro** para opções ligadas e adicionar.
 
 ---
 
@@ -27,7 +27,7 @@ Os ícones do Camp Food foram **redesenhados de forma genérica em SVG** a parti
 | --- | --- |
 | **Linha, não preenchimento** | Ícones de ação são só contorno. O preenchimento é reservado a **estados**: favorito ativo, sucesso, erro e ajuda. |
 | **Um traço só** | 2 px em todos, com pontas e cantos arredondados, como a logo e os cards. |
-| **Uma cor** | Noite `#1D3156` por padrão. Mudam de cor apenas os ícones de estado: sucesso, erro e opção ligada. |
+| **Uma cor** | Noite `#1D3156` por padrão. Mudam de cor apenas os ícones de estado, sempre com as cores da paleta: sucesso em Mata `#2E7D32`, erro em Urucum `#C62828` e opção ligada em Encontro `#628ECB`. |
 | **Tamanho** | 24 dp visuais, dentro de uma área de toque de 48 × 48 dp. |
 | **Ícone + texto** | Nas ações importantes o ícone vem junto de um rótulo, para ninguém ter que adivinhar. |
 
@@ -62,7 +62,7 @@ Os ícones do Camp Food foram **redesenhados de forma genérica em SVG** a parti
 | <img src="/assets/icones/cart.svg" width="40" alt="cart"> | **Pedidos** | Acompanhar compras | “Meus pedidos” no Perfil |
 | <img src="/assets/icones/mail.svg" width="40" alt="mail"> | **E-mail** | Conta institucional do usuário | Topo do Perfil |
 | <img src="/assets/icones/logout.svg" width="40" alt="logout"> | **Sair** | Encerrar a sessão | “Sair da conta” |
-| <img src="/assets/icones/swipe.svg" width="40" alt="swipe"> | **Deslizar** | Gesto horizontal na tela | Tutorial inicial (onboarding) |
+| <img src="/assets/icones/swipe.svg" width="40" alt="swipe"> | **Deslizar** | Gesto de deslizar na tela (mão com seta curva) | Tutorial inicial (onboarding) |
 | <img src="/assets/icones/toggle-on.svg" width="40" alt="toggle-on"> | **Ligado** | Opção ativada | Configurações e notificações |
 | <img src="/assets/icones/toggle-off.svg" width="40" alt="toggle-off"> | **Desligado** | Opção desativada | Configurações e notificações |
 | <img src="/assets/icones/star.svg" width="40" alt="star"> | **Avaliar** | Destaque ou avaliação de um item | Cards de produto |
@@ -122,7 +122,7 @@ Na **Engenharia Semiótica**, o designer conversa com o usuário por meio da int
 | --- | --- | --- |
 | Guardar um item para depois | <img src="/assets/icones/heart.svg" width="40" alt="heart"> | O coração passa de contorno para **preenchido**. |
 | Ligar ou desligar uma opção | <img src="/assets/icones/toggle-off.svg" width="40" alt="toggle-off"> <img src="/assets/icones/toggle-on.svg" width="40" alt="toggle-on"> | A bolinha **desliza** para o lado e a trilha ganha cor. |
-| Saber se o pedido deu certo | <img src="/assets/icones/check-circle.svg" width="40" alt="check-circle"> | Círculo **azul** com check e mensagem de texto. |
+| Saber se o pedido deu certo | <img src="/assets/icones/check-circle.svg" width="40" alt="check-circle"> | Círculo **verde escuro** (Mata) com check e mensagem de texto. |
 | Entender uma falha | <img src="/assets/icones/x-circle.svg" width="40" alt="x-circle"> | Círculo **vermelho** com X e texto explicando o que aconteceu. |
 | Seguir para outra tela | <img src="/assets/icones/chevron-right.svg" width="40" alt="chevron-right"> | O chevron indica **navegação**; ao tocar, a tela muda. |
 | Descobrir um gesto | <img src="/assets/icones/swipe.svg" width="40" alt="swipe"> | O tutorial inicial mostra o movimento antes de o usuário precisar dele. |
@@ -135,7 +135,7 @@ Na **Engenharia Semiótica**, o designer conversa com o usuário por meio da int
 | --- | --- | --- |
 | Ícone Noite `#1D3156` sobre branco | 12,92:1 | AAA |
 | Ícone Noite `#1D3156` sobre Névoa `#F0F3FA` | 11,63:1 | AAA |
-| Check branco sobre Rio Negro `#395886` | 7,21:1 | AAA |
+| Check branco sobre Mata `#2E7D32` | 5,13:1 | AA |
 | X branco sobre Urucum `#C62828` | 5,62:1 | AA |
 | “+” branco sobre Encontro `#628ECB` | 3,36:1 | Passa para elementos gráficos (mínimo de 3:1) |
 
