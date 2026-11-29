@@ -13,7 +13,7 @@ Interação Humano-Computador · Universidade Federal do Amazonas (UFAM)
 
 ## ● Visão geral
 
-Os ícones do Camp Food foram **redesenhados de forma genérica em SVG** a partir dos que aparecem nas telas do protótipo: são **26 ícones** que cobrem a navegação, as ações, os estados do sistema e o painel do vendedor. O estilo é de **linha**, o mesmo das bibliotecas sugeridas no enunciado (Material Symbols e Phosphor Icons), e todas as cores vêm da [paleta](paleta-de-cores.md): **Noite (`#1D3156`)** para o traço, **Mata** para sucesso, **Urucum** para erro e **Encontro** para opções ligadas e adicionar.
+Ao tono no Camp Food são: **26 ícones** que cobrem a navegação, as ações, os estados do sistema e o painel do vendedor. O estilo é de **linha**, o mesmo das bibliotecas sugeridas no enunciado (Material Symbols e Phosphor Icons), e todas as cores vêm da [paleta](paleta-de-cores.md): **Noite (`#1D3156`)** para o traço, **Mata** para sucesso, **Urucum** para erro e **Encontro** para opções ligadas e adicionar.
 
 ---
 
