@@ -4,7 +4,7 @@
 
 # Paleta de cores — Camp Food
 
-**Do Branco, passando por azul e chegando ao verde, moderno, acadêmico e regional: as cores que dão identidade ao Camp Food**  
+**Do Branco, passando por azul e chegando ao verde: moderno, acadêmico e regional: as cores que dão identidade ao Camp Food**  
 Interação Humano-Computador · Universidade Federal do Amazonas (UFAM)
 
 [Interface](#-cores-da-interface) · [Logo](#-cores-da-logo) · [Apoio](#-apoio-e-estados) · [Contraste](#-contrastes-testados) · [Na interface](#-cores-na-interface) · [Justificativa](#-por-que-azul-e-verde) · [Voltar ao README](/README.md)
@@ -13,15 +13,13 @@ Interação Humano-Computador · Universidade Federal do Amazonas (UFAM)
 
 ## ● Visão geral
 
-A paleta da interface tem **seis azuis** e o **verde `#9DBF8D`**, que vem da logo e é usado também no app como cor de acento. A isso se somam as **demais cores da logo** e **quatro cores de apoio e estados**. A cor de identidade é o azul **`#628ECB`**. Cada cor é identificada pelo código, que é o valor usado no Figma.
+A paleta da interface tem **seis azuis** e o **verde `#9DBF8D`**, que vem da identidade da Universidade Federal do Amazonas (UFAM) e é usado também no app como cor de acento. A isso se somam as **demais cores da logo** e **quatro cores de apoio e estados**. A cor de identidade é o azul **`#628ECB`**. Cada cor é identificada pelo código, que é o valor usado no Figma.
 
 | Grupo | Cores | Papel |
 | --- | --- | --- |
 | **Interface** | 6 azuis + 1 verde | Fundos, superfícies, destaques, botões, texto e acento verde |
 | **Logo** | 6 cores | Identidade da marca, herdadas do banner (o verde `#9DBF8D` é compartilhado com a interface) |
 | **Apoio e estados** | 4 cores | Texto, texto sobre escuro, sucesso em verde escuro e erro |
-
-> **Versão interativa:** baixe o arquivo [`paleta-de-cores.html`](paleta-de-cores.html) e abra no navegador para copiar códigos, testar contrastes e ver a paleta aplicada numa tela.
 
 ---
 
@@ -47,7 +45,7 @@ Uma escala de azuis, do mais claro ao mais escuro, e um verde como contraponto n
   <img src="/assets/paleta/hero-logo.svg" alt="Seis cores da logo: #2F4D83, #6799D8, #1D3156, #76A4E0, #9DBF8D e #F5F8FD" width="100%">
 </p>
 
-O “Camp” é quase o azul `#395886` e o “Food” é quase o `#628ECB`, o que mantém a logo coerente com as telas. O verde `#9DBF8D` é a mesma cor na logo e no app.
+O “Camp” é o azul `#395886` e o “Food” é o `#628ECB`, o que mantém a logo coerente com as telas. O verde `#9DBF8D` é a cor na logo e no app.
 
 | Cor | Código | Onde aparece na logo | Relação com a interface |
 | --- | --- | --- | --- |
@@ -73,13 +71,13 @@ O “Camp” é quase o azul `#395886` e o “Food” é quase o `#628ECB`, o qu
 | <img src="/assets/paleta/cor-2E7D32.svg" width="64" alt="#2E7D32"> | `#2E7D32` | Sucesso (verde escuro) | Texto e ícones de sucesso sobre fundo claro, sempre com ícone ✓ |
 | <img src="/assets/paleta/cor-C62828.svg" width="64" alt="#C62828"> | `#C62828` | Erro | Alertas e campos inválidos, sempre com ícone ✕ e texto |
 
-Os estados **sempre levam ícone e texto**, para não depender só da cor (daltonismo).
+Os estados **sempre levam ícone e texto**, para não depender só da cor (Acessibilidade para o daltonismo).
 
 ---
 
 ## ● Contrastes testados
 
-Razões calculadas pela fórmula do WCAG, a mesma do [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/). O mínimo é **4,5:1** para texto normal e **3:1** para texto grande e componentes de interface.
+Razões calculadas pela fórmula do WCAG do [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/). O mínimo é **4,5:1** para texto normal e **3:1** para texto grande e componentes de interface.
 
 | Amostra | Combinação | Razão | Resultado |
 | --- | --- | --- | --- |
@@ -125,11 +123,11 @@ Razões calculadas pela fórmula do WCAG, a mesma do [WebAIM Contrast Checker](h
 
 ## ● Por que azul e verde
 
-- **Confiança.** O azul transmite segurança e calma, importantes num app em que colegas compram e vendem entre si.
+- **Confiança.** O azul transmite segurança e calma, importantes num app em que colegas compram e vendem entre si e remete a identidade visual do Instituto de Ciências e Tecnologia (ICET).
 - **Leveza de campus.** Os tons claros dão um clima universitário e descansam a vista em telas usadas várias vezes ao dia.
 - **Coerência.** Uma escala de azuis cria hierarquia sem precisar de muitas cores e combina com a logo.
 - **Comida em destaque.** O azul tende a reduzir o apetite, então as fotos dos produtos fazem o papel de cor quente da interface.
-- **Verde que confirma.** O verde `#9DBF8D`, herdado da logo, traz um toque natural ligado à comida fresca e marca o que é positivo: novidades e confirmações.
+- **Verde que confirma.** O verde `#9DBF8D`, herdado da logo, traz um toque natural ligado à comida fresca e marca o que é positivo: novidades e confirmações e remete a identidade visual da UFAM.
 
 ---
 
