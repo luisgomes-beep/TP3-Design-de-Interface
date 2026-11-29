@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Camp Food · Paleta de cores · TP3 IHC</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lobster&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F5F8FD;--c1:#F0F3FA;--c2:#D5DEEF;--c3:#B1C9EF;--c4:#8AAEE0;--c5:#628ECB;--c6:#395886;--ink:#1F2A3D;--ok:#2E7D32;--er:#C62828}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.7 Poppins,"Segoe UI",Arial,sans-serif}
+h1,h2,h3,button,select,label,nav,.sans{font-family:Poppins,"Segoe UI",Arial,sans-serif}
+main{max-width:1060px;margin:0 auto;padding:0 24px 72px}
+a{color:var(--c6)}
+:focus-visible{outline:3px solid var(--c6);outline-offset:3px}
+header{padding:52px 0 26px;border-bottom:4px solid var(--c6)}
+.crumb{margin:0 0 10px;font:600 .95rem Poppins,sans-serif;color:var(--c6)}
+h1{margin:0;font-size:clamp(2.4rem,6vw,4rem);line-height:1.05;font-weight:700;color:var(--c6);letter-spacing:-.02em}
+.bar{display:flex;height:10px;margin:20px 0 18px;border-radius:99px;overflow:hidden;max-width:420px}
+.bar i{flex:1}
+.lead{max-width:62ch;margin:0 0 18px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 28px;margin:0;font:600 .92rem Poppins,sans-serif}
+.meta span{color:#4A5870}
+.ph{border-bottom:2px dashed var(--c5);color:var(--ink)}
+nav{position:sticky;top:0;z-index:5;display:flex;gap:6px;flex-wrap:wrap;padding:10px 0;background:rgba(245,248,253,.94);backdrop-filter:blur(6px)}
+nav a{padding:6px 14px;border-radius:99px;text-decoration:none;font-weight:600;font-size:.92rem;color:var(--c6);background:var(--c2)}
+nav a:hover{background:var(--c3)}
+section{padding-top:44px}
+h2{display:flex;align-items:center;gap:14px;margin:0 0 6px;font-size:1.7rem;font-weight:700;color:var(--c6)}
+h2::before{content:"";width:12px;height:34px;border-radius:99px;background:var(--c5)}
+.sub{margin:0 0 20px;max-width:66ch}
+/* pílulas */
+.gh{margin:34px 0 0;font:700 1.15rem Poppins,sans-serif;color:var(--c6)}
+.gh small{margin-left:10px;font-weight:600;font-size:.9rem;color:#4A5870}
+.pills{display:flex;gap:10px;height:400px;margin:12px 0 0}
+.pill{flex:1;border-radius:120px;cursor:pointer;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding:28px 0;box-shadow:inset 0 0 0 1px rgba(31,42,61,.12);transition:flex .5s cubic-bezier(.3,.7,.2,1)}
+.pill:hover:not(.on){flex:1.25}
+.pill.on{flex:4.6;align-items:flex-start;justify-content:flex-end;padding:34px 38px;cursor:default}
+.v{writing-mode:vertical-rl;transform:rotate(180deg);font:700 1rem Poppins,sans-serif;letter-spacing:.04em}
+.on .v{display:none}
+.d{display:none}
+.on .d{display:block;animation:in .4s .15s both}
+@keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.d h3{margin:0;font-size:2.3rem;line-height:1;font-weight:700}
+.d p{margin:6px 0 0;max-width:30ch}
+.d .rl{font:700 1.05rem Poppins,sans-serif;margin-top:10px}
+.d .cd{font:700 .9rem Poppins,sans-serif;margin-top:16px;opacity:.9}
+.cp{margin-top:14px;padding:9px 20px;border:2px solid currentColor;border-radius:99px;background:transparent;color:inherit;font-weight:700;font-size:.95rem;cursor:pointer}
+.cp:hover{background:rgba(255,255,255,.28)}
+.hint{margin:0;font:600 .88rem Poppins,sans-serif;color:#4A5870}
+/* laboratório */
+.lab{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:start}
+.ctl{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.ctl label{display:flex;flex-direction:column;gap:4px;flex:1;min-width:150px;font-weight:700;font-size:.9rem}
+select{padding:9px 10px;border:2px solid var(--c3);border-radius:12px;background:#fff;color:var(--ink);font:600 .95rem Poppins,sans-serif}
+.sw{align-self:flex-end;padding:10px 16px;border:0;border-radius:12px;background:var(--c6);color:#fff;font-weight:700;cursor:pointer}
+.pv{padding:30px 28px;border-radius:24px;box-shadow:inset 0 0 0 1px rgba(31,42,61,.14);min-height:170px}
+.pv .big{margin:0 0 6px;font:700 1.7rem/1.2 Poppins,sans-serif}
+.pv p{margin:0}
+.ratio{font:700 3rem/1 Poppins,sans-serif;color:var(--c6);margin:0 0 12px}
+.ratio small{font-size:1rem;font-weight:700;color:#4A5870}
+ul.bd{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.bd li{display:flex;align-items:center;gap:10px;padding:9px 14px;border-radius:12px;font:700 .95rem Poppins,sans-serif}
+.bd .ok{background:#E3F1E4;color:#1B5E20}
+.bd .no{background:#FBE7E7;color:#8E1B1B}
+.bd b{width:22px;height:22px;display:grid;place-items:center;border-radius:50%;color:#fff;font-size:.8rem}
+.bd .ok b{background:var(--ok)}.bd .no b{background:var(--er)}
+table{width:100%;border-collapse:collapse;margin-top:30px;font:600 .95rem Poppins,sans-serif}
+th{text-align:left;padding:10px 12px;border-bottom:3px solid var(--c6);color:var(--c6)}
+td{padding:10px 12px;border-bottom:1px solid var(--c2)}
+.aa{display:inline-grid;place-items:center;width:46px;height:34px;border-radius:10px;font-weight:700;box-shadow:inset 0 0 0 1px rgba(31,42,61,.14)}
+.tbl{overflow-x:auto}
+/* aplicação */
+.app{display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:center}
+.phone{width:290px;border-radius:38px;padding:10px;background:var(--ink);box-shadow:0 18px 40px -18px rgba(31,42,61,.5)}
+.scr{border-radius:30px;overflow:hidden;background:var(--c1);min-height:470px;display:flex;flex-direction:column}
+.ph-h{padding:26px 20px 18px;background:var(--c5);color:var(--ink);font:700 1.35rem Poppins,sans-serif}
+.ph-b{padding:16px;display:flex;flex-direction:column;gap:12px;flex:1}
+.srch{padding:11px 14px;border-radius:14px;background:var(--c2);color:#3A4660;font:600 .9rem Poppins,sans-serif}
+.chips{display:flex;gap:8px}
+.c{padding:6px 13px;border-radius:99px;background:#fff;font:700 .85rem Poppins,sans-serif;box-shadow:inset 0 0 0 1px var(--c2)}
+.c.on{background:var(--c3);color:var(--ink);box-shadow:none}
+.item{display:flex;gap:12px;align-items:center;padding:12px;border-radius:16px;background:#fff}
+.item i{width:46px;height:46px;border-radius:14px;background:var(--c4);flex:none}
+.tag{margin-left:auto;padding:3px 11px;border-radius:99px;background:#9DBF8D;color:var(--ink);font:700 .75rem Poppins,sans-serif}
+.item b{display:block;font:700 1rem Poppins,sans-serif}.item small{font:600 .8rem Poppins,sans-serif;color:#4A5870}
+.buy{margin-top:auto;padding:14px;border:0;border-radius:16px;background:var(--c6);color:#fff;font:700 1rem Poppins,sans-serif;cursor:pointer}
+.msg{display:none;padding:11px 14px;border-radius:14px;background:#9DBF8D;color:var(--ink);font:700 .92rem Poppins,sans-serif}
+.msg.show{display:block;animation:in .3s both}
+.leg{list-style:none;margin:0;padding:0;display:grid;gap:12px;font:600 1rem Poppins,sans-serif}
+.leg li{display:flex;align-items:center;gap:12px}
+.leg i{width:30px;height:30px;border-radius:50%;flex:none;box-shadow:inset 0 0 0 1px rgba(31,42,61,.18)}
+.leg small{display:block;font-weight:600;color:#4A5870}
+.st{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.st span{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:99px;color:#fff;font:700 .95rem Poppins,sans-serif}
+/* logo */
+.logo{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.lg{display:flex;gap:14px;align-items:center;padding:14px;border-radius:20px;background:#fff;box-shadow:inset 0 0 0 1px var(--c2)}
+.lg i{width:64px;height:64px;border-radius:50%;flex:none;box-shadow:inset 0 0 0 1px rgba(31,42,61,.16)}
+.lg b{font:700 1.02rem Poppins,sans-serif}.lg small{display:block;font:600 .85rem/1.45 Poppins,sans-serif;color:#4A5870}
+/* justificativa */
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:26px 36px}
+.why div{padding-left:18px;border-left:6px solid var(--c)}
+.why h3{margin:0 0 4px;font-size:1.15rem;color:var(--c6)}
+.why p{margin:0}
+footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--c3);font:600 .9rem Poppins,sans-serif;color:#4A5870}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);padding:10px 20px;border-radius:99px;background:var(--ink);color:#fff;font:700 .95rem Poppins,sans-serif;opacity:0;pointer-events:none;transition:.3s}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:760px){
+.pills{flex-direction:column;height:auto}
+.pill,.pill:hover:not(.on){flex:none;height:62px;flex-direction:row;align-items:center;justify-content:flex-start;padding:0 26px;border-radius:40px;transition:height .45s}
+.pill.on{height:270px;align-items:flex-end;padding:26px;flex:none}
+.v{writing-mode:horizontal-tb;transform:none}
+.lab,.app{grid-template-columns:1fr}
+.phone{margin:0 auto}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{nav,.cp,.sw,#toast{display:none}.pill{box-shadow:none}body{background:#fff}}
+h1,h2,.ph-h{font-family:Lobster,"Brush Script MT",cursive;font-weight:400;letter-spacing:0}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <p class="crumb">TP3 · Design de Interface · 1 · Paleta e tipografia</p>
+  <h1>Paleta de cores do Camp Food</h1>
+  <div class="bar" aria-hidden="true"><i style="background:#F0F3FA"></i><i style="background:#D5DEEF"></i><i style="background:#B1C9EF"></i><i style="background:#8AAEE0"></i><i style="background:#628ECB"></i><i style="background:#395886"></i><i style="background:#9DBF8D"></i></div>
+  <p class="lead">A paleta reúne os seis azuis da interface, o verde #9DBF8D (da logo, usado também no app), as demais cores da logo e quatro cores de apoio e estados. O azul #628ECB é a cor de identidade. Toque em uma cor para ver o papel dela, copiar o código e testar o contraste.</p>
+  <p class="meta"><span>Interação Humano-Computador · ICET/UFAM</span><span>Prof. Dr. Andrey Rodrigues</span></p>
+</header>
+<nav aria-label="Seções"><a href="#cores">Cores</a><a href="#contraste">Contraste</a><a href="#aplicacao">Na interface</a><a href="#logo">Logo</a><a href="#porque">Justificativa</a></nav>
+
+<section id="cores">
+  <h2>Todas as cores</h2>
+  <p class="sub">Cada cor é identificada pelo código, que é o valor usado no Figma. Toque em uma pílula para ver os detalhes.</p>
+  <div id="groups"></div>
+</section>
+
+<section id="contraste">
+  <h2>Laboratório de contraste</h2>
+  <p class="sub">Escolha uma cor de texto e uma de fundo. A razão é calculada pela fórmula do WCAG, a mesma do WebAIM Contrast Checker. O mínimo é 4,5:1 para texto normal e 3:1 para texto grande e componentes.</p>
+  <div class="lab">
+    <div>
+      <div class="ctl">
+        <label>Cor do texto<select id="fg"></select></label>
+        <label>Cor do fundo<select id="bg"></select></label>
+        <button class="sw" id="sw" type="button">Inverter</button>
+      </div>
+      <div class="pv" id="pv"><p class="big">Pedido confirmado</p><p>Sua coxinha sai do hall em 10 minutos.</p></div>
+    </div>
+    <div><p class="ratio" id="ratio"></p><ul class="bd" id="bd"></ul></div>
+  </div>
+  <div class="tbl"><table><thead><tr><th>Amostra</th><th>Combinação</th><th>Razão</th><th>Nível</th></tr></thead><tbody id="tb"></tbody></table></div>
+  <p class="sub" style="margin-top:18px">A decisão mais importante: o azul #628ECB não chega a 4,5:1 nem com branco nem com texto escuro. Ele fica em cabeçalhos, ícones e elementos grandes, e o botão principal usa o azul #395886 com texto branco.</p>
+</section>
+
+<section id="aplicacao">
+  <h2>Cores na interface</h2>
+  <p class="sub">Exemplo ilustrativo de uma tela com a paleta aplicada. Toque em “Pedir agora” para ver o feedback de confirmação.</p>
+  <div class="app">
+    <div class="phone"><div class="scr">
+      <div class="ph-h">Camp Food</div>
+      <div class="ph-b">
+        <div class="srch">Buscar no hall da UFAM</div>
+        <div class="chips"><span class="c on">Salgados</span><span class="c">Doces</span><span class="c">Bebidas</span></div>
+        <div class="item"><i></i><div><b>Coxinha de frango</b><small>R$ 4,00 · Hall da UFAM</small></div><span class="tag">Novo</span></div>
+        <div class="msg" id="msg" role="status">✓ Pedido confirmado</div>
+        <button class="buy" id="buy" type="button">Pedir agora</button>
+      </div>
+    </div></div>
+    <div>
+      <ul class="leg">
+        <li><i style="background:#628ECB"></i><span>Cabeçalho<small>#628ECB, com texto grande e escuro</small></span></li>
+        <li><i style="background:#F0F3FA"></i><span>Fundo da tela<small>#F0F3FA</small></span></li>
+        <li><i style="background:#D5DEEF"></i><span>Campo de busca<small>#D5DEEF</small></span></li>
+        <li><i style="background:#B1C9EF"></i><span>Filtro selecionado<small>#B1C9EF</small></span></li>
+        <li><i style="background:#395886"></i><span>Botão principal<small>#395886, texto branco 7,21:1</small></span></li>
+        <li><i style="background:#9DBF8D"></i><span>Selo “Novo” e confirmação<small>#9DBF8D, texto #1F2A3D 7,05:1</small></span></li>
+        <li><i style="background:#2E7D32"></i><span>Texto e ícone de sucesso<small>#2E7D32 sobre fundo claro, 4,62:1</small></span></li>
+      </ul>
+      <div class="st"><span style="background:#9DBF8D;color:#1F2A3D">✓ Sucesso · fundo #9DBF8D</span><span style="background:#2E7D32">✓ Sucesso · #2E7D32</span><span style="background:#C62828">✕ Erro · #C62828</span></div>
+      <p class="hint" style="margin-top:12px">Estados sempre levam ícone e texto, para não depender só da cor (daltonismo).</p>
+    </div>
+  </div>
+</section>
+
+<section id="logo">
+  <h2>Paleta da logo</h2>
+  <p class="sub">Resumo da logo e de como cada cor dela se relaciona com a interface. O “Camp” é quase o azul #395886 e o “Food” é quase o #628ECB. O verde #9DBF8D (verde-sálvia) é a mesma cor na logo e na interface: também é o acento verde do app.</p>
+  <div class="logo" id="logo"></div>
+</section>
+
+<section id="porque">
+  <h2>Por que azul e verde</h2>
+  <div class="why">
+    <div style="--c:#628ECB"><h3>Confiança</h3><p>O azul transmite segurança e calma, importantes num app em que colegas compram e vendem entre si.</p></div>
+    <div style="--c:#B1C9EF"><h3>Leveza de campus</h3><p>Os tons claros dão um clima universitário e descansam a vista em telas usadas várias vezes ao dia.</p></div>
+    <div style="--c:#8AAEE0"><h3>Coerência</h3><p>Uma escala de um só matiz cria hierarquia sem precisar de muitas cores e combina com a logo.</p></div>
+    <div style="--c:#395886"><h3>Comida em destaque</h3><p>O azul tende a reduzir o apetite, então as fotos dos produtos fazem o papel de cor quente da interface. O verde #9DBF8D, herdado da logo, marca o que é positivo, como novidades e confirmações.</p></div>
+  </div>
+</section>
+
+<footer>Referências: <a href="https://webaim.org/resources/contrastchecker/">WebAIM Contrast Checker</a> · <a href="https://m3.material.io/foundations/overview/principles">Material Design</a></footer>
+</main>
+<div id="toast" role="status"></div>
+<script>
+const $=s=>document.querySelector(s);
+const L=h=>{const c=[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)/255).map(v=>v<=.03928?v/12.92:((v+.055)/1.055)**2.4);return .2126*c[0]+.7152*c[1]+.0722*c[2]};
+const R=(a,b)=>{const x=L(a),y=L(b);return (Math.max(x,y)+.05)/(Math.min(x,y)+.05)};
+const f=n=>n.toFixed(2).replace('.',',');
+const rgb=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)).join(', ');
+const ink=h=>R(h,'#FFFFFF')>=R(h,'#1F2A3D')?'#FFFFFF':'#1F2A3D';
+const P=[['#F0F3FA','#F0F3FA','Fundo','Fundo das telas'],['#D5DEEF','#D5DEEF','Superfície','Cards, divisores e campos de texto'],['#B1C9EF','#B1C9EF','Realce suave','Chips, item selecionado e hover'],['#8AAEE0','#8AAEE0','Secundária','Ilustrações, ícones decorativos e barras de progresso'],['#628ECB','#628ECB','Primária (identidade)','Cabeçalhos, banners, ícones grandes e destaques'],['#395886','#395886','Ação e texto','Botões principais, links, títulos e item ativo da navegação']];
+const toast=t=>{const e=$('#toast');e.textContent=t;e.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('show'),1600)};
+const copy=h=>{(navigator.clipboard?navigator.clipboard.writeText(h):Promise.reject()).catch(()=>{}).finally(()=>toast('Código copiado: '+h))};
+// pílulas
+const G1=[...P,['#9DBF8D','#9DBF8D','Acento (verde da logo)','Selos, destaques positivos e fundo de confirmações, sempre com texto #1F2A3D']];
+const G2=[['#2F4D83','#2F4D83','Logo: palavra “Camp”','Texto e botões. Equivale ao #395886'],['#6799D8','#6799D8','Logo: palavra “Food”','Elementos grandes e ícones. Equivale ao #628ECB'],['#1D3156','#1D3156','Logo: contorno e visor do mascote','Texto escuro alternativo ao #1F2A3D'],['#76A4E0','#76A4E0','Logo: corpo e cúpula do mascote','Ilustrações e detalhes decorativos'],['#9DBF8D','#9DBF8D','Logo: traço verde ao lado do nome','A mesma cor da interface: também é o acento verde do app'],['#F5F8FD','#F5F8FD','Logo: fundo do banner','Fundo de banners e da própria página']];
+const G3=[['#1F2A3D','#1F2A3D','Texto do corpo','Texto sobre fundos claros e sobre #9DBF8D'],['#FFFFFF','Branco','Texto sobre escuro','Texto e ícones sobre #395886, #2F4D83 e #2E7D32'],['#2E7D32','#2E7D32','Sucesso (verde escuro)','Texto e ícones de sucesso sobre fundo claro, sempre com ✓'],['#C62828','#C62828','Erro','Alertas e campos inválidos, sempre com ícone ✕ e texto']];
+const GR=[['Interface','seis azuis e o verde da logo',G1,4],['Logo','cores do banner',G2,4],['Apoio e estados','neutros e feedback',G3,2]];
+const card=(p,on)=>`<div class="pill${on?' on':''}" role="button" tabindex="0" aria-label="${p[1]==p[0]?p[0]:p[1]+' '+p[0]}" style="background:${p[0]};color:${ink(p[0])}"><span class="v">${p[0]}</span><div class="d"><h3>${p[2]}</h3><p>${p[3]}</p><p class="cd">${p[0]} · RGB ${rgb(p[0])}</p><button class="cp" type="button" data-h="${p[0]}">Copiar ${p[0]}</button></div></div>`;
+$('#groups').innerHTML=GR.map(g=>`<h3 class="gh">${g[0]}<small>${g[1]}</small></h3><div class="pills">${g[2].map((p,k)=>card(p,k==g[3])).join('')}</div>`).join('');
+const gp=$('#groups');
+gp.addEventListener('click',e=>{const b=e.target.closest('.cp');if(b){copy(b.dataset.h);return}const p=e.target.closest('.pill');if(p)[...p.parentNode.children].forEach(x=>x.classList.toggle('on',x===p))});
+gp.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.classList.contains('pill')){e.preventDefault();e.target.click()}});
+// laboratório
+const A=[...G1,...G2,...G3].filter((p,i,a)=>a.findIndex(q=>q[0]==p[0])==i).map(p=>[p[1],p[0]]);
+const opts=A.map(a=>`<option value="${a[1]}">${a[0]==a[1]?a[1]:a[0]+' '+a[1]}</option>`).join('');
+$('#fg').innerHTML=opts;$('#bg').innerHTML=opts;$('#fg').value='#FFFFFF';$('#bg').value='#628ECB';
+const T=[['Texto normal, nível AA',4.5],['Texto normal, nível AAA',7],['Texto grande, nível AA',3],['Ícones e botões',3]];
+const upd=()=>{const a=$('#fg').value,b=$('#bg').value,r=R(a,b);const pv=$('#pv');pv.style.background=b;pv.style.color=a;
+$('#ratio').innerHTML=f(r)+'<small> : 1</small>';
+$('#bd').innerHTML=T.map(t=>{const ok=r>=t[1];return `<li class="${ok?'ok':'no'}"><b aria-hidden="true">${ok?'✓':'✕'}</b>${t[0]}: ${ok?'passa':'não passa'}</li>`}).join('')};
+$('#fg').onchange=$('#bg').onchange=upd;
+$('#sw').onclick=()=>{const a=$('#fg').value;$('#fg').value=$('#bg').value;$('#bg').value=a;upd()};
+upd();
+const C=[['#1F2A3D','#F0F3FA','Texto do corpo'],['#395886','#F0F3FA','Títulos e links'],['#FFFFFF','#395886','Botão principal'],['#395886','#D5DEEF','Texto em card'],['#1F2A3D','#B1C9EF','Item selecionado'],['#FFFFFF','#628ECB','Branco sobre #628ECB'],['#1F2A3D','#628ECB','Texto escuro sobre #628ECB'],['#FFFFFF','#2E7D32','Mensagem de sucesso'],['#FFFFFF','#C62828','Mensagem de erro'],['#1F2A3D','#9DBF8D','Texto escuro sobre o verde (selo, confirmação)'],['#FFFFFF','#9DBF8D','Branco sobre o verde #9DBF8D'],['#9DBF8D','#F0F3FA','Verde #9DBF8D como ícone ou texto sobre #F0F3FA'],['#2E7D32','#F0F3FA','Texto e ícone de sucesso'],['#FFFFFF','#2F4D83','Branco sobre #2F4D83']];
+const lvl=r=>r>=7?'AAA':r>=4.5?'AA':r>=3?'Só texto grande':'Não passa';
+$('#tb').innerHTML=C.map(c=>{const r=R(c[0],c[1]);return `<tr><td><span class="aa" style="background:${c[1]};color:${c[0]}">Aa</span></td><td>${c[2]}<br><small>${c[0]} sobre ${c[1]}</small></td><td>${f(r)}:1</td><td>${lvl(r)}</td></tr>`}).join('');
+// logo
+const G=[['#2F4D83','Palavra “Camp”','Equivale ao #395886 #395886'],['#6799D8','Palavra “Food”','Equivale ao #628ECB #628ECB'],['#1D3156','Contorno e visor do mascote','Equivale ao #1F2A3D'],['#76A4E0','Corpo e cúpula do mascote','Equivale ao #8AAEE0'],['#9DBF8D','Traço verde ao lado do nome','O mesmo verde da interface, também usado no app'],['#F5F8FD','Fundo do banner','Equivale à #F0F3FA']];
+$('#logo').innerHTML=G.map((g,k)=>`<div class="lg"><i style="background:${g[0]}"></i><div><b>${g[0]}</b><small>${g[1]}<br>${g[2]}${k<5?'<br>Contraste sobre branco: '+f(R(g[0],'#FFFFFF'))+':1':''}</small></div></div>`).join('');
+// feedback do botão
+$('#buy').onclick=()=>{const b=$('#buy');b.textContent='Enviando…';b.disabled=true;setTimeout(()=>{$('#msg').classList.add('show');b.textContent='Pedir de novo';b.disabled=false},900)};
+</script>
+</body>
+</html>
