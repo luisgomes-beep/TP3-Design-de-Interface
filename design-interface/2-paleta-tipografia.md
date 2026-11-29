@@ -14,55 +14,9 @@ Interação Humano-Computador · Universidade Federal do Amazonas (UFAM)
 
 <div align="center">
 
-[Termos e siglas](#antes-de-começar-termos-e-siglas) · [Parte 1: Paleta](#parte-1-paleta-de-cores) · [Parte 2: Tipografia](#parte-2-tipografia) · [Motivos](#por-que-lobster-e-poppins-os-motivos) · [O que acompanha as fontes](#o-que-acompanha-as-fontes)
+[Parte 1: Paleta](#parte-1-paleta-de-cores) · [Parte 2: Tipografia](#parte-2-tipografia) · [Motivos](#por-que-lobster-e-poppins-os-motivos) · [O que acompanha as fontes](#o-que-acompanha-as-fontes)
 
 </div>
-
----
-
-## Antes de começar: termos e siglas
-
-<div align="justify">
-
-Este documento usa vários termos técnicos de design e de acessibilidade. Eles estão explicados aqui, **antes** de aparecerem, para que a leitura fique tranquila. Se esbarrar em uma palavra desconhecida mais adiante, volte a esta tabela.
-
-</div>
-
-### Termos sobre cor
-
-| Termo | O que significa |
-| --- | --- |
-| **Código hexadecimal (hex)** | A forma de escrever uma cor com 6 letras e números depois de um `#`, como `#395886`. Os 2 primeiros caracteres controlam o vermelho, os 2 do meio o verde e os 2 últimos o azul. |
-| **RGB** | Sigla de Red, Green, Blue (vermelho, verde e azul em inglês). É a mesma cor escrita com 3 números de 0 a 255, como `57, 88, 134`. |
-| **Contraste** | A diferença de claridade entre duas cores, geralmente o texto e o fundo. Quanto maior, mais fácil de ler. |
-| **Razão de contraste** | O contraste medido em número, de `1:1` (cores iguais, não se lê nada) até `21:1` (preto sobre branco, o máximo). |
-| **Psicologia das cores** | Estudo de como as cores costumam provocar sensações (por exemplo, o azul passa calma e confiança). |
-
-### Termos sobre acessibilidade e contraste
-
-| Termo | O que significa |
-| --- | --- |
-| **WCAG** | Web Content Accessibility Guidelines, em português “Diretrizes de Acessibilidade para Conteúdo Web”. É o padrão mundial de acessibilidade, publicado pela organização W3C. É a referência dos números de contraste deste documento. |
-| **Nível AA** | O nível mínimo recomendado pela WCAG: razão de **4,5:1** para texto normal e **3:1** para texto grande e componentes de interface. |
-| **Nível AAA** | O nível mais exigente da WCAG: razão de **7:1** para texto normal. |
-| **WebAIM Contrast Checker** | Ferramenta gratuita na internet que calcula a razão de contraste entre duas cores. WebAIM vem de Web Accessibility In Mind (acessibilidade na web em mente). |
-| **Material Design** | Sistema de design do Google, com guias de cores, tipografia e acessibilidade usado como referência. |
-
-### Termos sobre tipografia
-
-| Termo | O que significa |
-| --- | --- |
-| **Par tipográfico** | A combinação de duas fontes que funcionam bem juntas. |
-| **Peso** | A espessura do traço da letra. Vai do fino ao grosso: Regular (400), Medium (500), SemiBold (600) e Bold (700). Os números são a escala padrão usada em programação. |
-| **Serifa** | Os pequenos “pés” nas pontas de algumas letras (como na fonte Times). **Sem serifa** são as letras de traço limpo, sem esses pés. |
-| **Fonte script** | Fonte que imita letra manuscrita, com letras ligadas e traço contínuo. |
-| **Hierarquia visual** | A organização de tamanhos, pesos e cores para mostrar o que é mais importante, de modo que o olhar saiba por onde começar. |
-| **Entrelinha** | O espaço entre uma linha de texto e a seguinte. |
-| **Tamanho / entrelinha (ex.: 16 / 24 px)** | O primeiro número é o tamanho da letra e o segundo é a altura total da linha. |
-| **px e rem** | `px` (pixel) é um ponto da tela, uma medida fixa. `rem` é uma medida relativa ao tamanho de fonte que a pessoa configurou no aparelho (normalmente 1 rem = 16 px), por isso o texto cresce quando ela aumenta a fonte do sistema. |
-| **Fonte reserva (fallback)** | Fonte substituta que aparece se a fonte principal não carregar, para o texto continuar legível. |
-
-<p align="center"><a href="#topo">↑ Voltar ao topo</a> &nbsp;·&nbsp; <a href="#menu">☰ Menu geral</a></p>
 
 ---
 
@@ -72,17 +26,19 @@ Este documento usa vários termos técnicos de design e de acessibilidade. Eles 
 
 <div align="justify">
 
-A paleta da interface tem **seis azuis** e o **verde `#9DBF8D`**, que vem da logo e é usado também no app como cor de acento. A isso se somam as **demais cores da logo** e **quatro cores de apoio e estados**. A cor de identidade é o azul **`#628ECB`**. Cada cor é identificada pelo código, que é o valor usado no Figma.
+A paleta da interface tem **seis azuis** e o **verde `#9DBF8D`**, que vem da logo e é usado também no app como cor de acento (uma cor usada com moderação para destacar algo). A isso se somam as **demais cores da logo** e **quatro cores de apoio e estados** (cores que comunicam situações como sucesso e erro). A cor de identidade é o azul **`#628ECB`**. Cada cor é identificada pelo código hexadecimal (um `#` seguido de 6 letras e números, que indicam as quantidades de vermelho, verde e azul), que é o valor usado no Figma (programa de design em que as telas do aplicativo são desenhadas).
 
 </div>
 
 | Grupo | Cores | Papel |
 | --- | --- | --- |
-| **Interface** | 6 azuis + 1 verde | Fundos, superfícies, destaques, botões, texto e acento verde |
+| **Interface** | 6 azuis + 1 verde | Fundos, superfícies (blocos que ficam sobre o fundo, como os cards, caixas que agrupam as informações de um produto), destaques, botões, texto e acento verde |
 | **Logo** | 6 cores | Identidade da marca, herdadas do banner (o verde `#9DBF8D` é compartilhado com a interface) |
 | **Apoio e estados** | 4 cores | Texto, texto sobre escuro, sucesso em verde escuro e erro |
 
 <div align="justify">
+
+> **Versão interativa:** baixe o arquivo [`paleta-de-cores.html`](../assets/paleta-de-cores.html) (uma página da web) e abra no navegador para copiar códigos, testar contrastes e ver a paleta aplicada numa tela.
 
 </div>
 
@@ -92,7 +48,7 @@ A paleta da interface tem **seis azuis** e o **verde `#9DBF8D`**, que vem da log
 
 <div align="justify">
 
-Uma escala de azuis, do mais claro ao mais escuro, e um verde como contraponto natural.
+Uma escala de azuis, do mais claro ao mais escuro, e um verde como contraponto natural. A coluna RGB mostra a mesma cor em três números de 0 a 255, que são as quantidades de vermelho, verde e azul (do inglês Red, Green, Blue).
 
 </div>
 
@@ -100,11 +56,11 @@ Uma escala de azuis, do mais claro ao mais escuro, e um verde como contraponto n
 | --- | --- | --- | --- | --- |
 | <img src="../assets/paleta/cor-F0F3FA.svg" width="64" alt="#F0F3FA"> | `#F0F3FA` | 240, 243, 250 | Fundo | Fundo das telas |
 | <img src="../assets/paleta/cor-D5DEEF.svg" width="64" alt="#D5DEEF"> | `#D5DEEF` | 213, 222, 239 | Superfície | Cards, divisores e campos de texto |
-| <img src="../assets/paleta/cor-B1C9EF.svg" width="64" alt="#B1C9EF"> | `#B1C9EF` | 177, 201, 239 | Realce suave | Chips, item selecionado e hover |
+| <img src="../assets/paleta/cor-B1C9EF.svg" width="64" alt="#B1C9EF"> | `#B1C9EF` | 177, 201, 239 | Realce suave | Chips (botões arredondados de filtro, como “Salgados”), item selecionado e hover (quando o cursor passa por cima) |
 | <img src="../assets/paleta/cor-8AAEE0.svg" width="64" alt="#8AAEE0"> | `#8AAEE0` | 138, 174, 224 | Secundária | Ilustrações, ícones decorativos e barras de progresso |
 | <img src="../assets/paleta/cor-628ECB.svg" width="64" alt="#628ECB"> | `#628ECB` | 98, 142, 203 | Primária (identidade) | Cabeçalhos, banners, ícones grandes e destaques |
 | <img src="../assets/paleta/cor-395886.svg" width="64" alt="#395886"> | `#395886` | 57, 88, 134 | Ação e texto | Botões principais, links, títulos e item ativo da navegação |
-| <img src="../assets/paleta/cor-9DBF8D.svg" width="64" alt="#9DBF8D"> | `#9DBF8D` | 157, 191, 141 | Acento (verde da logo) | Selos, destaques positivos e fundo de confirmações, sempre com texto `#1F2A3D` |
+| <img src="../assets/paleta/cor-9DBF8D.svg" width="64" alt="#9DBF8D"> | `#9DBF8D` | 157, 191, 141 | Acento (verde da logo) | Selos (etiquetas pequenas, como o “Novo”), destaques positivos e fundo de confirmações, sempre com texto `#1F2A3D` |
 
 ---
 
@@ -117,7 +73,7 @@ Uma escala de azuis, do mais claro ao mais escuro, e um verde como contraponto n
 
 <div align="justify">
 
-O “Camp” é o azul `#395886` e o “Food” é o `#628ECB`, o que mantém a logo coerente com as telas. O verde `#9DBF8D` é a cor na logo e no app.
+O “Camp” é quase o azul `#395886` e o “Food” é quase o `#628ECB`, o que mantém a logo coerente com as telas. O verde `#9DBF8D` é a mesma cor na logo e no app.
 
 </div>
 
@@ -148,7 +104,7 @@ O “Camp” é o azul `#395886` e o “Food” é o `#628ECB`, o que mantém a 
 
 <div align="justify">
 
-Os estados **sempre levam ícone e texto**, para não depender só da cor (Acessibilidade para daltonismo).
+Os estados **sempre levam ícone e texto**, para não depender só da cor, já que quem tem daltonismo (dificuldade de distinguir certas cores, como vermelho e verde) pode não perceber a diferença.
 
 </div>
 
@@ -158,7 +114,7 @@ Os estados **sempre levam ícone e texto**, para não depender só da cor (Acess
 
 <div align="justify">
 
-Razões calculadas pela fórmula do WCAG, a mesma do [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/). O mínimo é **4,5:1** para texto normal e **3:1** para texto grande e componentes de interface.
+O contraste (diferença de claridade entre duas cores, geralmente o texto e o fundo) é medido por uma razão que vai de 1:1, cores iguais, a 21:1, preto sobre branco. As razões abaixo foram calculadas pela fórmula do WCAG (Web Content Accessibility Guidelines, as diretrizes internacionais de acessibilidade para conteúdo web), a mesma do [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/) (ferramenta gratuita que calcula o contraste entre duas cores; WebAIM vem de Web Accessibility In Mind). O nível **AA**, o mínimo recomendado pela WCAG, exige **4,5:1** para texto normal e **3:1** para texto grande (a partir de 24 px, ou 18,5 px em negrito; px é a sigla de pixel, o ponto da tela) e para componentes de interface, como botões e ícones. O nível **AAA**, o mais exigente, pede **7:1** para texto normal.
 
 </div>
 
@@ -212,11 +168,11 @@ Razões calculadas pela fórmula do WCAG, a mesma do [WebAIM Contrast Checker](h
 
 <div align="justify">
 
-- **Confiança.** O azul transmite segurança e calma, importantes num app em que colegas compram e vendem entre si e remete a identidade visual do Instituto de Ciências Exatas e Tecnologia da UFAM (ICET).
+- **Confiança.** O azul transmite segurança e calma, importantes num app em que colegas compram e vendem entre si.
 - **Leveza de campus.** Os tons claros dão um clima universitário e descansam a vista em telas usadas várias vezes ao dia.
-- **Coerência.** Uma escala de azuis cria hierarquia sem precisar de muitas cores e combina com a logo.
+- **Coerência.** Uma escala de azuis cria hierarquia (organização visual que mostra o que é mais importante) sem precisar de muitas cores e combina com a logo.
 - **Comida em destaque.** O azul tende a reduzir o apetite, então as fotos dos produtos fazem o papel de cor quente da interface.
-- **Verde que confirma.** O verde `#9DBF8D`, herdado da logo, traz um toque natural ligado à comida fresca e marca o que é positivo: novidades e confirmações e remete a identidade visual da Universidade Federal do Amazonas (UFAM).
+- **Verde que confirma.** O verde `#9DBF8D`, herdado da logo, traz um toque natural ligado à comida fresca e marca o que é positivo: novidades e confirmações.
 
 </div>
 
@@ -230,7 +186,7 @@ Razões calculadas pela fórmula do WCAG, a mesma do [WebAIM Contrast Checker](h
 
 <div align="justify">
 
-O Camp Food usa **duas fontes**, as duas gratuitas no Google Fonts:
+O Camp Food usa **duas fontes**, as duas gratuitas no Google Fonts (biblioteca de fontes do Google). A **primária** é a dos títulos e dá personalidade; a **secundária** é a do texto corrido e das partes interativas e prioriza a leitura. Cada fonte pode ter vários **pesos**, que são as espessuras do traço, do mais fino ao mais grosso, indicados por nome e número: Regular (400), Medium (500), SemiBold (600) e Bold (700). A tabela mostra o papel de cada uma:
 
 </div>
 
@@ -260,7 +216,7 @@ A regra que organiza tudo: **Lobster só para a logo e para títulos curtos e gr
 
 <div align="justify">
 
-É uma fonte **script e decorativa**, de traço grosso e letras ligadas, com jeito de letreiro de lanchonete. Existe só no peso Regular, cobre os acentos do português (ã, õ, ç, á, é, í, ó, ú, â, ê, ô, à) e os números.
+É uma fonte **script** (que imita letra manuscrita, com letras ligadas) e **decorativa** (feita para chamar atenção em títulos, e não para textos longos), de traço grosso, com jeito de letreiro de lanchonete. Existe só no peso Regular, cobre os acentos do português (ã, õ, ç, á, é, í, ó, ú, â, ê, ô, à) e os números.
 
 **Poppins (secundária)**
 
@@ -273,7 +229,7 @@ A regra que organiza tudo: **Lobster só para a logo e para títulos curtos e gr
 
 <div align="justify">
 
-É uma fonte **sem serifa**, de formas geométricas e redondas, com letras bem abertas. Tem vários pesos, o que permite criar hierarquia usando só essa família, e também cobre os acentos do português.
+É uma fonte **sem serifa** (sem os pequenos “pés” nas pontas das letras), de formas geométricas e redondas, com letras bem abertas. Tem vários pesos, o que permite criar hierarquia usando só essa família, e também cobre os acentos do português.
 
 </div>
 
@@ -287,7 +243,7 @@ A regra que organiza tudo: **Lobster só para a logo e para títulos curtos e gr
 
 <div align="justify">
 
-Camp Food é um aplicativo de comida entre colegas. O Lobster tem aparência de cardápio e de letreiro de lanchonete: é simpática, informal e lembra comida feita com carinho. Com os azuis suaves da paleta, o resultado é amigável e jovem, adequado a estudantes que compram um salgado no intervalo,.
+Camp Food é um aplicativo de comida entre colegas. O Lobster tem aparência de cardápio e de letreiro de lanchonete: é simpática, informal e lembra comida feita com carinho. Com os azuis suaves da paleta, o resultado é amigável e jovem, adequado a estudantes que compram um salgado no intervalo.
 
 </div>
 
@@ -295,7 +251,7 @@ Camp Food é um aplicativo de comida entre colegas. O Lobster tem aparência de 
 
 <div align="justify">
 
-Um bom par tipográfico une fontes **diferentes o bastante** para a diferença ser clara. Aqui uma é decorativa, de traço grosso e ligado (Lobster), e a outra é neutra, geométrica e limpa (Poppins). Quem olha a tela percebe sem esforço: “isto é um título” (Lobster) e “isto é o conteúdo” (Poppins). Duas fontes parecidas entre si criariam uma diferença pequena que parece erro, e duas fontes decorativas competiriam pela atenção.
+Um bom par tipográfico (combinação de duas fontes que funcionam bem juntas) une fontes **diferentes o bastante** para a diferença ser clara. Aqui uma é decorativa, de traço grosso e ligado (Lobster), e a outra é neutra, geométrica e limpa (Poppins). Quem olha a tela percebe sem esforço: “isto é um título” (Lobster) e “isto é o conteúdo” (Poppins). Duas fontes parecidas entre si criariam uma diferença pequena que parece erro, e duas fontes decorativas competiriam pela atenção.
 
 </div>
 
@@ -303,7 +259,7 @@ Um bom par tipográfico une fontes **diferentes o bastante** para a diferença s
 
 <div align="justify">
 
-A fonte decorativa ajuda a marca, mas atrapalha na leitura de textos longos, porque as letras ligadas e a inclinação exigem mais esforço dos olhos. Por isso o Lobster é limitado a **títulos curtos, em tamanho grande e nunca em caixa alta** (as maiúsculas script perdem a forma). Já o Poppins tem letras abertas e de contornos simples, que se distinguem bem em telas pequenas, e fica com tudo o que a pessoa precisa **ler com atenção ou tocar**: descrição de produto, preço, botões e mensagens.
+Aqui, a legibilidade (facilidade de reconhecer as letras e as palavras) decide onde cada fonte entra. A fonte decorativa ajuda a marca, mas atrapalha na leitura de textos longos, porque as letras ligadas e a inclinação exigem mais esforço dos olhos. Por isso o Lobster é limitado a **títulos curtos, em tamanho grande e nunca em caixa alta** (tudo em letras maiúsculas, que em fonte script perdem a forma). Já o Poppins tem letras abertas e de contornos simples, que se distinguem bem em telas pequenas, e fica com tudo o que a pessoa precisa **ler com atenção ou tocar**: descrição de produto, preço, botões e mensagens.
 
 </div>
 
@@ -322,7 +278,7 @@ Em vez de usar muitas fontes, a hierarquia é criada pela combinação de **uma 
 - O texto corrido tem **16 px** e a menor letra do aplicativo tem **12 px**, nunca menos que isso.
 - As cores de texto foram escolhidas junto com a paleta e passam no nível AA ou AAA da WCAG (tabela mais abaixo).
 - Botões e mensagens de estado usam letras em Poppins SemiBold, que é mais legível em tamanho pequeno do que o Lobster.
-- Os tamanhos devem ser aplicados em unidades que acompanham a configuração de fonte do aparelho (`rem`), para quem precisa de letras maiores.
+- Os tamanhos devem ser aplicados em unidades que acompanham a configuração de fonte do aparelho (`rem`, unidade de medida em que 1 rem normalmente equivale a 16 px e que cresce quando a pessoa aumenta a fonte do sistema), para quem precisa de letras maiores.
 
 </div>
 
@@ -349,8 +305,8 @@ As duas fontes estão no Google Fonts, são **gratuitas**, funcionam no Figma e 
 | O Lobster é difícil de ler em tamanho pequeno ou em frases longas. | Só aparece em títulos curtos e grandes (24 px ou mais). Títulos de item e rótulos usam Poppins. |
 | O Lobster tem um peso só, então não existe negrito nem itálico verdadeiro. | Nunca se aplica negrito ou itálico no Lobster. Para dar ênfase, usa-se cor ou tamanho. |
 | Letras script em caixa alta ficam ilegíveis. | O Lobster é sempre escrito em maiúsculas e minúsculas normais. |
-| Se a fonte não carregar (internet lenta), o texto pode sair com outra letra. | Foram definidas fontes reserva: `Brush Script MT, cursive` para o Lobster e `Segoe UI, Arial, sans-serif` para o Poppins, para o texto continuar legível. |
-| O “Food” da logo (`#6799D8`) tem contraste de 2,95:1 sobre branco, abaixo dos 3:1 mínimos. | Logotipos são isentos da regra de contraste da WCAG, e o nome da marca aparece também em títulos e em texto alternativo (`alt`), então a identidade não depende só dessa cor. |
+| Se a fonte não carregar (internet lenta), o texto pode sair com outra letra. | Foram definidas fontes reserva (fontes substitutas usadas nesse caso): `Brush Script MT, cursive` para o Lobster e `Segoe UI, Arial, sans-serif` para o Poppins, para o texto continuar legível. |
+| O “Food” da logo (`#6799D8`) tem contraste de 2,95:1 sobre branco, abaixo dos 3:1 mínimos. | Logotipos são isentos da regra de contraste da WCAG, e o nome da marca aparece também em títulos e em texto alternativo (`alt`, descrição em texto de uma imagem, lida em voz alta por leitores de tela), então a identidade não depende só dessa cor. |
 
 <p align="center"><a href="#topo">↑ Voltar ao topo</a> &nbsp;·&nbsp; <a href="#menu">☰ Menu geral</a></p>
 
@@ -368,7 +324,7 @@ Escolher duas fontes não basta. É preciso definir **como** elas são usadas pa
 
 <div align="justify">
 
-A escala é a lista dos tamanhos e pesos de cada tipo de texto. Ter uma escala fixa evita que cada tela invente tamanhos diferentes.
+A escala é a lista dos tamanhos e pesos de cada tipo de texto. Ter uma escala fixa evita que cada tela invente tamanhos diferentes. Na tabela da figura, a coluna “Tamanho / entrelinha” traz primeiro o tamanho da letra e depois a entrelinha (a altura da linha, que define a distância entre uma linha de texto e a seguinte), como em 16 / 24 px.
 
 </div>
 
@@ -383,7 +339,7 @@ A escala é a lista dos tamanhos e pesos de cada tipo de texto. Ter uma escala f
 | Título de seção | Lobster 400 | 24 / 32 px | `#395886` | Salgados e lanches |
 | Título de item | Poppins SemiBold 600 | 18 / 26 px | `#1F2A3D` | Coxinha de frango |
 | Corpo | Poppins Regular 400 | 16 / 24 px | `#1F2A3D` | Sai do hall da UFAM em 10 minutos. |
-| Corpo secundário | Poppins Regular 400 | 14 / 20 px | `#1F2A3D` | Vendido por um colega do ICET. |
+| Corpo secundário | Poppins Regular 400 | 14 / 20 px | `#1F2A3D` | Vendido por um colega de curso. |
 | Botão | Poppins SemiBold 600 | 16 / 24 px | `#FFFFFF` sobre `#395886` | Pedir agora |
 | Preço e ênfase | Poppins Bold 700 | 16 / 24 px | `#1F2A3D` | R$ 4,00 |
 | Legenda e rótulo | Poppins Medium 500 | 12 / 16 px | `#1F2A3D` | Hall da UFAM |
@@ -444,11 +400,36 @@ A palavra **Camp Food** é escrita em **Lobster**, a mesma fonte dos títulos. �
 
 ### Como a tipografia se liga às heurísticas de Nielsen e à acessibilidade
 
+<div align="justify">
+
+As **heurísticas de Nielsen** são 10 regras gerais de usabilidade (facilidade de uso), criadas pelo pesquisador Jakob Nielsen, que servem como lista de verificação para avaliar uma interface. Estas se ligam à tipografia:
+
+</div>
+
 | Heurística | Onde aparece na tipografia |
 | --- | --- |
 | **4. Consistência e padrões** | A mesma fonte tem sempre o mesmo papel em todas as telas: Lobster nos títulos, Poppins no restante. |
 | **8. Design estético e minimalista** | Apenas duas fontes e uma escala fechada de tamanhos, sem excesso de variações. |
 | **Acessibilidade (exigida no enunciado do trabalho)** | Corpo de 16 px, mínimo de 12 px, contraste AA ou AAA e fontes reserva. |
+
+### Como usar nas páginas da web
+
+<div align="justify">
+
+O primeiro trecho abaixo é HTML e carrega as fontes. O segundo é CSS (linguagem que define a aparência de uma página da web: cores, fontes e tamanhos) e diz onde cada fonte é usada.
+
+</div>
+
+```html
+<link href="https://fonts.googleapis.com/css2?family=Lobster&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+```
+
+```css
+h1, h2 { font-family: "Lobster", "Brush Script MT", cursive; font-weight: 400; }
+body   { font-family: "Poppins", "Segoe UI", Arial, sans-serif; }
+```
+
+<p align="center"><a href="#topo">↑ Voltar ao topo</a> &nbsp;·&nbsp; <a href="#menu">☰ Menu geral</a></p>
 
 ---
 
@@ -459,7 +440,7 @@ A palavra **Camp Food** é escrita em **Lobster**, a mesma fonte dos títulos. �
 - [Google Fonts: Lobster](https://fonts.google.com/specimen/Lobster)
 - [Google Fonts: Poppins](https://fonts.google.com/specimen/Poppins)
 - [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/)
-- [Material Design: princípios de acessibilidade](https://m3.material.io/foundations/overview/principles)
+- [Material Design: princípios de acessibilidade](https://m3.material.io/foundations/overview/principles) (Material Design é o sistema de design do Google)
 - [Material Design: tipografia](https://m3.material.io/styles/typography/overview)
 
 UFAM · 2026
