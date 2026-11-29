@@ -36,12 +36,6 @@ A paleta da interface tem **seis azuis** e o **verde `#9DBF8D`**, que vem da log
 | **Logo** | 6 cores | Identidade da marca, herdadas do banner (o verde `#9DBF8D` é compartilhado com a interface) |
 | **Apoio e estados** | 4 cores | Texto, texto sobre escuro, sucesso em verde escuro e erro |
 
-<div align="justify">
-
-> **Versão interativa:** baixe o arquivo [`paleta-de-cores.html`](../assets/paleta-de-cores.html) (uma página da web) e abra no navegador para copiar códigos, testar contrastes e ver a paleta aplicada numa tela.
-
-</div>
-
 ---
 
 ### Cores da interface
@@ -73,7 +67,7 @@ Uma escala de azuis, do mais claro ao mais escuro, e um verde como contraponto n
 
 <div align="justify">
 
-O “Camp” é quase o azul `#395886` e o “Food” é quase o `#628ECB`, o que mantém a logo coerente com as telas. O verde `#9DBF8D` é a mesma cor na logo e no app.
+O “Camp” é o azul `#395886` e o “Food” é o `#628ECB`, o que mantém a logo coerente com as telas. O verde `#9DBF8D` é a mesma cor na logo e no app.
 
 </div>
 
@@ -168,11 +162,11 @@ O contraste (diferença de claridade entre duas cores, geralmente o texto e o fu
 
 <div align="justify">
 
-- **Confiança.** O azul transmite segurança e calma, importantes num app em que colegas compram e vendem entre si.
+- **Confiança.** O azul transmite segurança e calma, importantes num app em que colegas compram e vendem entre si e remete a identidade visual no ICET (Instituto de Ciências Exatas e Tecnologia da UFAM)
 - **Leveza de campus.** Os tons claros dão um clima universitário e descansam a vista em telas usadas várias vezes ao dia.
 - **Coerência.** Uma escala de azuis cria hierarquia (organização visual que mostra o que é mais importante) sem precisar de muitas cores e combina com a logo.
 - **Comida em destaque.** O azul tende a reduzir o apetite, então as fotos dos produtos fazem o papel de cor quente da interface.
-- **Verde que confirma.** O verde `#9DBF8D`, herdado da logo, traz um toque natural ligado à comida fresca e marca o que é positivo: novidades e confirmações.
+- **Verde que confirma.** O verde `#9DBF8D`, herdado da logo, traz um toque natural ligado à comida fresca e marca o que é positivo: novidades e confirmações e remete a identidade visual da UFAM (Universidade Federal do Amazonas)
 
 </div>
 
@@ -412,25 +406,6 @@ As **heurísticas de Nielsen** são 10 regras gerais de usabilidade (facilidade 
 | **8. Design estético e minimalista** | Apenas duas fontes e uma escala fechada de tamanhos, sem excesso de variações. |
 | **Acessibilidade (exigida no enunciado do trabalho)** | Corpo de 16 px, mínimo de 12 px, contraste AA ou AAA e fontes reserva. |
 
-### Como usar nas páginas da web
-
-<div align="justify">
-
-O primeiro trecho abaixo é HTML e carrega as fontes. O segundo é CSS (linguagem que define a aparência de uma página da web: cores, fontes e tamanhos) e diz onde cada fonte é usada.
-
-</div>
-
-```html
-<link href="https://fonts.googleapis.com/css2?family=Lobster&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-```
-
-```css
-h1, h2 { font-family: "Lobster", "Brush Script MT", cursive; font-weight: 400; }
-body   { font-family: "Poppins", "Segoe UI", Arial, sans-serif; }
-```
-
-<p align="center"><a href="#topo">↑ Voltar ao topo</a> &nbsp;·&nbsp; <a href="#menu">☰ Menu geral</a></p>
-
 ---
 
 ## Referências
@@ -443,6 +418,7 @@ body   { font-family: "Poppins", "Segoe UI", Arial, sans-serif; }
 - [Material Design: princípios de acessibilidade](https://m3.material.io/foundations/overview/principles) (Material Design é o sistema de design do Google)
 - [Material Design: tipografia](https://m3.material.io/styles/typography/overview)
 
+<p align="center">
 UFAM · 2026
 
 </div>
