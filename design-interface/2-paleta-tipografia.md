@@ -28,35 +28,14 @@ Este documento usa vários termos técnicos de design e de acessibilidade. Eles 
 
 </div>
 
-### Siglas e nomes do projeto
-
-| Termo | O que significa |
-| --- | --- |
-| **UFAM** | Universidade Federal do Amazonas, a universidade onde o trabalho é feito. |
-| **ICET** | Instituto de Ciências Exatas e Tecnologia, a unidade da UFAM onde fica o curso. |
-| **IHC** | Interação Humano-Computador. É a área que estuda como as pessoas usam sistemas e como projetá-los para serem fáceis e agradáveis de usar. É o nome da disciplina. |
-| **Camp Food** | O nome do aplicativo: uma plataforma para colegas do campus comprarem e venderem comida entre si. |
-| **Figma** | Programa de design online usado para desenhar as telas do aplicativo e montar o protótipo (uma versão navegável, ainda sem programação). |
-| **Interface** | Tudo o que a pessoa vê e toca no aplicativo: telas, botões, textos, cores e imagens. |
-| **Heurísticas de Nielsen** | Lista de 10 regras gerais de usabilidade criada pelo pesquisador Jakob Nielsen. Servem como um “checklist” para avaliar se uma interface é boa de usar. |
-| **Usabilidade** | O quanto o aplicativo é fácil, rápido e agradável de usar. |
-| **Acessibilidade** | A capacidade de o aplicativo ser usado por o maior número possível de pessoas, incluindo quem tem baixa visão, daltonismo ou usa leitor de tela. |
-
 ### Termos sobre cor
 
 | Termo | O que significa |
 | --- | --- |
-| **Paleta de cores** | O conjunto de cores escolhidas para o aplicativo. |
-| **Cor primária (de identidade)** | A cor principal da marca, a que as pessoas associam ao aplicativo. |
-| **Cor secundária** | Cores de apoio, que completam a primária sem competir com ela. |
-| **Cor de acento** | Uma cor usada com moderação para chamar atenção a algo específico (por exemplo, a etiqueta “Novo”). |
-| **Fundo e superfície** | Fundo é a cor atrás de tudo na tela. Superfície é a cor de blocos que ficam sobre o fundo, como cards e campos de texto. |
-| **Estado** | A situação em que algo está: sucesso, erro, selecionado. As cores ajudam a comunicar o estado. |
 | **Código hexadecimal (hex)** | A forma de escrever uma cor com 6 letras e números depois de um `#`, como `#395886`. Os 2 primeiros caracteres controlam o vermelho, os 2 do meio o verde e os 2 últimos o azul. |
 | **RGB** | Sigla de Red, Green, Blue (vermelho, verde e azul em inglês). É a mesma cor escrita com 3 números de 0 a 255, como `57, 88, 134`. |
 | **Contraste** | A diferença de claridade entre duas cores, geralmente o texto e o fundo. Quanto maior, mais fácil de ler. |
 | **Razão de contraste** | O contraste medido em número, de `1:1` (cores iguais, não se lê nada) até `21:1` (preto sobre branco, o máximo). |
-| **Daltonismo** | Dificuldade de distinguir certas cores, principalmente vermelho e verde. Por isso nenhuma informação deve depender só da cor. |
 | **Psicologia das cores** | Estudo de como as cores costumam provocar sensações (por exemplo, o azul passa calma e confiança). |
 
 ### Termos sobre acessibilidade e contraste
@@ -66,44 +45,22 @@ Este documento usa vários termos técnicos de design e de acessibilidade. Eles 
 | **WCAG** | Web Content Accessibility Guidelines, em português “Diretrizes de Acessibilidade para Conteúdo Web”. É o padrão mundial de acessibilidade, publicado pela organização W3C. É a referência dos números de contraste deste documento. |
 | **Nível AA** | O nível mínimo recomendado pela WCAG: razão de **4,5:1** para texto normal e **3:1** para texto grande e componentes de interface. |
 | **Nível AAA** | O nível mais exigente da WCAG: razão de **7:1** para texto normal. |
-| **Texto grande** | Para a WCAG, texto a partir de 24 px, ou 18,5 px quando em negrito. Como é mais fácil de ler, aceita contraste menor. |
 | **WebAIM Contrast Checker** | Ferramenta gratuita na internet que calcula a razão de contraste entre duas cores. WebAIM vem de Web Accessibility In Mind (acessibilidade na web em mente). |
 | **Material Design** | Sistema de design do Google, com guias de cores, tipografia e acessibilidade usado como referência. |
-| **Texto alternativo (`alt`)** | Descrição em texto de uma imagem, lida em voz alta por leitores de tela para quem não enxerga a imagem. |
 
 ### Termos sobre tipografia
 
 | Termo | O que significa |
 | --- | --- |
-| **Tipografia** | A escolha e o uso das letras: quais fontes, em que tamanho, com que espaçamento. |
-| **Fonte (família tipográfica)** | Um conjunto completo de letras, números e símbolos com o mesmo desenho, como Lobster ou Poppins. |
-| **Fonte primária e secundária** | A primária é usada nos títulos e dá personalidade. A secundária é usada no texto corrido e no que é interativo, e prioriza a leitura. |
 | **Par tipográfico** | A combinação de duas fontes que funcionam bem juntas. |
 | **Peso** | A espessura do traço da letra. Vai do fino ao grosso: Regular (400), Medium (500), SemiBold (600) e Bold (700). Os números são a escala padrão usada em programação. |
-| **Negrito e itálico** | Negrito é o peso mais grosso e itálico é a versão inclinada. Algumas fontes não têm esses estilos prontos, e quando o programa os “inventa” o resultado fica distorcido (negrito ou itálico falso). |
 | **Serifa** | Os pequenos “pés” nas pontas de algumas letras (como na fonte Times). **Sem serifa** são as letras de traço limpo, sem esses pés. |
 | **Fonte script** | Fonte que imita letra manuscrita, com letras ligadas e traço contínuo. |
-| **Fonte decorativa (display)** | Fonte feita para chamar atenção em tamanhos grandes, como títulos e letreiros, e não para textos longos. |
-| **Caixa alta** | Escrever tudo em letras maiúsculas. |
-| **Legibilidade** | A facilidade de reconhecer cada letra e cada palavra rapidamente. |
 | **Hierarquia visual** | A organização de tamanhos, pesos e cores para mostrar o que é mais importante, de modo que o olhar saiba por onde começar. |
 | **Entrelinha** | O espaço entre uma linha de texto e a seguinte. |
 | **Tamanho / entrelinha (ex.: 16 / 24 px)** | O primeiro número é o tamanho da letra e o segundo é a altura total da linha. |
 | **px e rem** | `px` (pixel) é um ponto da tela, uma medida fixa. `rem` é uma medida relativa ao tamanho de fonte que a pessoa configurou no aparelho (normalmente 1 rem = 16 px), por isso o texto cresce quando ela aumenta a fonte do sistema. |
 | **Fonte reserva (fallback)** | Fonte substituta que aparece se a fonte principal não carregar, para o texto continuar legível. |
-| **Google Fonts** | Biblioteca gratuita de fontes do Google, que podem ser usadas em sites e no Figma. |
-| **Logotipo (logo)** | O nome da marca desenhado de um jeito próprio. No Camp Food, é o nome escrito em Lobster. |
-
-### Termos sobre a tela do aplicativo
-
-| Termo | O que significa |
-| --- | --- |
-| **Card** | Caixa que agrupa as informações de um item, como um produto e o preço. |
-| **Chip** | Botãozinho arredondado usado como filtro (por exemplo, “Salgados”, “Doces”). |
-| **Selo** | Etiqueta pequena que destaca algo, como o “Novo”. |
-| **Hover** | O estado de quando o cursor do mouse passa por cima de um elemento. |
-| **HTML** | Linguagem em que as páginas da web são escritas. Um arquivo `.html` abre no navegador. |
-| **CSS** | Linguagem que define a aparência de uma página da web: cores, fontes e tamanhos. |
 
 <p align="center"><a href="#topo">↑ Voltar ao topo</a> &nbsp;·&nbsp; <a href="#menu">☰ Menu geral</a></p>
 
@@ -126,8 +83,6 @@ A paleta da interface tem **seis azuis** e o **verde `#9DBF8D`**, que vem da log
 | **Apoio e estados** | 4 cores | Texto, texto sobre escuro, sucesso em verde escuro e erro |
 
 <div align="justify">
-
-> **Versão interativa:** baixe o arquivo [`paleta-de-cores.html`](../assets/paleta-de-cores.html) e abra no navegador para copiar códigos, testar contrastes e ver a paleta aplicada numa tela.
 
 </div>
 
@@ -162,7 +117,7 @@ Uma escala de azuis, do mais claro ao mais escuro, e um verde como contraponto n
 
 <div align="justify">
 
-O “Camp” é quase o azul `#395886` e o “Food” é quase o `#628ECB`, o que mantém a logo coerente com as telas. O verde `#9DBF8D` é a mesma cor na logo e no app.
+O “Camp” é o azul `#395886` e o “Food” é o `#628ECB`, o que mantém a logo coerente com as telas. O verde `#9DBF8D` é a cor na logo e no app.
 
 </div>
 
@@ -193,7 +148,7 @@ O “Camp” é quase o azul `#395886` e o “Food” é quase o `#628ECB`, o qu
 
 <div align="justify">
 
-Os estados **sempre levam ícone e texto**, para não depender só da cor (daltonismo).
+Os estados **sempre levam ícone e texto**, para não depender só da cor (Acessibilidade para daltonismo).
 
 </div>
 
@@ -257,11 +212,11 @@ Razões calculadas pela fórmula do WCAG, a mesma do [WebAIM Contrast Checker](h
 
 <div align="justify">
 
-- **Confiança.** O azul transmite segurança e calma, importantes num app em que colegas compram e vendem entre si.
+- **Confiança.** O azul transmite segurança e calma, importantes num app em que colegas compram e vendem entre si e remete a identidade visual do Instituto de Ciências Exatas e Tecnologia da UFAM (ICET).
 - **Leveza de campus.** Os tons claros dão um clima universitário e descansam a vista em telas usadas várias vezes ao dia.
 - **Coerência.** Uma escala de azuis cria hierarquia sem precisar de muitas cores e combina com a logo.
 - **Comida em destaque.** O azul tende a reduzir o apetite, então as fotos dos produtos fazem o papel de cor quente da interface.
-- **Verde que confirma.** O verde `#9DBF8D`, herdado da logo, traz um toque natural ligado à comida fresca e marca o que é positivo: novidades e confirmações.
+- **Verde que confirma.** O verde `#9DBF8D`, herdado da logo, traz um toque natural ligado à comida fresca e marca o que é positivo: novidades e confirmações e remete a identidade visual da Universidade Federal do Amazonas (UFAM).
 
 </div>
 
@@ -494,19 +449,6 @@ A palavra **Camp Food** é escrita em **Lobster**, a mesma fonte dos títulos. �
 | **4. Consistência e padrões** | A mesma fonte tem sempre o mesmo papel em todas as telas: Lobster nos títulos, Poppins no restante. |
 | **8. Design estético e minimalista** | Apenas duas fontes e uma escala fechada de tamanhos, sem excesso de variações. |
 | **Acessibilidade (exigida no enunciado do trabalho)** | Corpo de 16 px, mínimo de 12 px, contraste AA ou AAA e fontes reserva. |
-
-### Como usar nas páginas da web
-
-```html
-<link href="https://fonts.googleapis.com/css2?family=Lobster&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-```
-
-```css
-h1, h2 { font-family: "Lobster", "Brush Script MT", cursive; font-weight: 400; }
-body   { font-family: "Poppins", "Segoe UI", Arial, sans-serif; }
-```
-
-<p align="center"><a href="#topo">↑ Voltar ao topo</a> &nbsp;·&nbsp; <a href="#menu">☰ Menu geral</a></p>
 
 ---
 
