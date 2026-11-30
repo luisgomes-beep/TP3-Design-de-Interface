@@ -99,7 +99,7 @@ Um ícone comunica **a mesma coisa em todas as telas**, e uma mesma ideia nunca 
 | Favoritos | <img src="/assets/icones/heart.svg" width="40" alt="heart"> <img src="/assets/icones/heart-filled.svg" width="40" alt="heart-filled"> | Coração. Contorno = não salvo ou aba inativa, preenchido = salvo ou aba ativa. |
 | Notificações | <img src="/assets/icones/bell.svg" width="40" alt="bell"> | Sino, na barra inferior e no menu do Perfil. |
 | Editar | <img src="/assets/icones/pencil.svg" width="40" alt="pencil"> <img src="/assets/icones/pencil-line.svg" width="40" alt="pencil-line"> | Lápis, no Perfil e no cardápio. O traço embaixo indica uma edição de lista. |
-| Avançar | <img src="/assets/icones/chevron-right.svg" width="40" alt="chevron-right"> <img src="/assets/icones/arrow-right.svg" width="40" alt="arrow-right"> | Seta ou chevron à direita: o item abre outra tela. |
+| Avançar | <img src="/assets/icones/chevron-right.svg" width="40" alt="chevron-right"> | Seta ou chevron à direita: o item abre outra tela. |
 | Produtos | <img src="/assets/icones/bag.svg" width="40" alt="bag"> <img src="/assets/icones/package-plus.svg" width="40" alt="package-plus"> | Sacola para ver produtos, caixa com “+” para publicar um novo. |
 | Resultado de uma ação | <img src="/assets/icones/check-circle.svg" width="40" alt="check-circle"> <img src="/assets/icones/x-circle.svg" width="40" alt="x-circle"> | Sempre o mesmo par: check para sucesso, X para erro. |
 
