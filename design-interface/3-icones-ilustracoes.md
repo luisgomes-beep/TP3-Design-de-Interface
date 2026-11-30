@@ -46,8 +46,7 @@ Ao tono no Camp Food são: **26 ícones** que cobrem a navegação, as ações, 
 | <img src="/assets/icones/bell.svg" width="40" alt="bell"> | **Notificações** | Avisos do aplicativo | Barra inferior e menu do Perfil |
 | <img src="/assets/icones/settings.svg" width="40" alt="settings"> | **Configurações** | Ajustar o aplicativo | Barra inferior |
 | <img src="/assets/icones/chevron-left.svg" width="40" alt="chevron-left"> | **Voltar** | Retornar à tela anterior | Cabeçalho das telas internas |
-| <img src="/assets/icones/chevron-right.svg" width="40" alt="chevron-right"> | **Abrir** | O item leva a outra tela | Painel do vendedor |
-| <img src="/assets/icones/arrow-right.svg" width="40" alt="arrow-right"> | **Seguir** | Entrar numa opção da lista | Menu do Perfil |
+| <img src="/assets/icones/chevron-right.svg" width="40" alt="chevron-right"> | **Abrir** | O item leva a outra tela | Painel do vendedor e Menu do Perfil |
 
 <p align="center">
   <img src="/assets/icones/icones-navegacao.svg" alt="Barra de navegação com cinco ícones e o item Favoritos ativo" width="70%">
