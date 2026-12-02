@@ -4,7 +4,7 @@
 
 # Ícones e ilustrações — Camp Food
 
-**Poucos traços, sempre os mesmos significados: ícones que a gente entende sem ler**  
+**Poucos traços, sempre os mesmos significados: ícones que a gente entende sem le**  
 Interação Humano-Computador · Universidade Federal do Amazonas (UFAM)
 
 [Estilo](#-estilo-dos-ícones) · [Catálogo](#-catálogo-de-ícones) · [Consistência](#-consistência-semântica) · [Comunicabilidade](#-comunicabilidade) · [Acessibilidade](#-acessibilidade) · [Ilustrações](#-ilustrações) · [Paleta de cores](paleta-de-cores.md) · [Voltar ao README](/README.md)
