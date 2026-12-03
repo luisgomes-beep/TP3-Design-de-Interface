@@ -48,7 +48,6 @@ O traço verde aparece e o robô surge devagar, de transparente a visível, e fi
 
 </div>
 
-<p align="center"><a href="#topo">↑ Voltar ao topo</a> &nbsp;·&nbsp; <a href="#menu">☰ Menu geral</a></p>
 
 ---
 
@@ -66,7 +65,6 @@ Além dos ícones, o Camp Food tem três animações maiores, para a logo e para
 | Logo situacional | 173 | 9,1 s | [logo-situacional-animada.gif](../assets/animacoes/logo-situacional-animada.gif) |
 | Ilustração interior | 138 | 5,5 s | [ilustracao-interior-animada.gif](../assets/animacoes/ilustracao-interior-animada.gif) |
 
-<p align="center"><a href="#topo">↑ Voltar ao topo</a> &nbsp;·&nbsp; <a href="#menu">☰ Menu geral</a></p>
 
 ---
 
