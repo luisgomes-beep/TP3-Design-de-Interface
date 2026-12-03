@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lobster&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#F5F8FD;--c1:#F0F3FA;--c2:#D5DEEF;--c3:#B1C9EF;--c4:#8AAEE0;--c5:#628ECB;--c6:#395886;--ink:#1F2A3D;--ok:#2E7D32;--er:#C62828}
+:root{--bg:#F5F8FD;--c1:#F0F3FA;--c2:#D5DEEF;--c3:#B1C9EF;--c4:#8AAEE0;--c5:#628ECB;--c6:#395886;--ink:#1F2A3D;--ok:#9DBF8D;--er:#C62828}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.7 Poppins,"Segoe UI",Arial,sans-serif}
@@ -63,10 +63,10 @@ select{padding:9px 10px;border:2px solid var(--c3);border-radius:12px;background
 .ratio small{font-size:1rem;font-weight:700;color:#4A5870}
 ul.bd{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 .bd li{display:flex;align-items:center;gap:10px;padding:9px 14px;border-radius:12px;font:700 .95rem Poppins,sans-serif}
-.bd .ok{background:#E3F1E4;color:#1B5E20}
+.bd .ok{background:#9DBF8D;color:#1F2A3D}
 .bd .no{background:#FBE7E7;color:#8E1B1B}
 .bd b{width:22px;height:22px;display:grid;place-items:center;border-radius:50%;color:#fff;font-size:.8rem}
-.bd .ok b{background:var(--ok)}.bd .no b{background:var(--er)}
+.bd .ok b{background:#1F2A3D}.bd .no b{background:var(--er)}
 table{width:100%;border-collapse:collapse;margin-top:30px;font:600 .95rem Poppins,sans-serif}
 th{text-align:left;padding:10px 12px;border-bottom:3px solid var(--c6);color:var(--c6)}
 td{padding:10px 12px;border-bottom:1px solid var(--c2)}
@@ -178,9 +178,8 @@ h1,h2,.ph-h{font-family:Lobster,"Brush Script MT",cursive;font-weight:400;letter
         <li><i style="background:#B1C9EF"></i><span>Filtro selecionado<small>#B1C9EF</small></span></li>
         <li><i style="background:#395886"></i><span>Botão principal<small>#395886, texto branco 7,21:1</small></span></li>
         <li><i style="background:#9DBF8D"></i><span>Selo “Novo” e confirmação<small>#9DBF8D, texto #1F2A3D 7,05:1</small></span></li>
-        <li><i style="background:#2E7D32"></i><span>Texto e ícone de sucesso<small>#2E7D32 sobre fundo claro, 4,62:1</small></span></li>
       </ul>
-      <div class="st"><span style="background:#9DBF8D;color:#1F2A3D">✓ Sucesso · fundo #9DBF8D</span><span style="background:#2E7D32">✓ Sucesso · #2E7D32</span><span style="background:#C62828">✕ Erro · #C62828</span></div>
+      <div class="st"><span style="background:#9DBF8D;color:#1F2A3D">✓ Sucesso · fundo #9DBF8D</span><span style="background:#C62828">✕ Erro · #C62828</span></div>
       <p class="hint" style="margin-top:12px">Estados sempre levam ícone e texto, para não depender só da cor (daltonismo).</p>
     </div>
   </div>
@@ -218,7 +217,7 @@ const copy=h=>{(navigator.clipboard?navigator.clipboard.writeText(h):Promise.rej
 // pílulas
 const G1=[...P,['#9DBF8D','#9DBF8D','Acento (verde da logo)','Selos, destaques positivos e fundo de confirmações, sempre com texto #1F2A3D']];
 const G2=[['#2F4D83','#2F4D83','Logo: palavra “Camp”','Texto e botões. Equivale ao #395886'],['#6799D8','#6799D8','Logo: palavra “Food”','Elementos grandes e ícones. Equivale ao #628ECB'],['#1D3156','#1D3156','Logo: contorno e visor do mascote','Texto escuro alternativo ao #1F2A3D'],['#76A4E0','#76A4E0','Logo: corpo e cúpula do mascote','Ilustrações e detalhes decorativos'],['#9DBF8D','#9DBF8D','Logo: traço verde ao lado do nome','A mesma cor da interface: também é o acento verde do app'],['#F5F8FD','#F5F8FD','Logo: fundo do banner','Fundo de banners e da própria página']];
-const G3=[['#1F2A3D','#1F2A3D','Texto do corpo','Texto sobre fundos claros e sobre #9DBF8D'],['#FFFFFF','Branco','Texto sobre escuro','Texto e ícones sobre #395886, #2F4D83 e #2E7D32'],['#2E7D32','#2E7D32','Sucesso (verde escuro)','Texto e ícones de sucesso sobre fundo claro, sempre com ✓'],['#C62828','#C62828','Erro','Alertas e campos inválidos, sempre com ícone ✕ e texto']];
+const G3=[['#1F2A3D','#1F2A3D','Texto do corpo','Texto sobre fundos claros e sobre #9DBF8D'],['#FFFFFF','Branco','Texto sobre escuro','Texto e ícones sobre #395886 e #2F4D83'],['#C62828','#C62828','Erro','Alertas e campos inválidos, sempre com ícone ✕ e texto']];
 const GR=[['Interface','seis azuis e o verde da logo',G1,4],['Logo','cores do banner',G2,4],['Apoio e estados','neutros e feedback',G3,2]];
 const card=(p,on)=>`<div class="pill${on?' on':''}" role="button" tabindex="0" aria-label="${p[1]==p[0]?p[0]:p[1]+' '+p[0]}" style="background:${p[0]};color:${ink(p[0])}"><span class="v">${p[0]}</span><div class="d"><h3>${p[2]}</h3><p>${p[3]}</p><p class="cd">${p[0]} · RGB ${rgb(p[0])}</p><button class="cp" type="button" data-h="${p[0]}">Copiar ${p[0]}</button></div></div>`;
 $('#groups').innerHTML=GR.map(g=>`<h3 class="gh">${g[0]}<small>${g[1]}</small></h3><div class="pills">${g[2].map((p,k)=>card(p,k==g[3])).join('')}</div>`).join('');
@@ -236,7 +235,7 @@ $('#bd').innerHTML=T.map(t=>{const ok=r>=t[1];return `<li class="${ok?'ok':'no'}
 $('#fg').onchange=$('#bg').onchange=upd;
 $('#sw').onclick=()=>{const a=$('#fg').value;$('#fg').value=$('#bg').value;$('#bg').value=a;upd()};
 upd();
-const C=[['#1F2A3D','#F0F3FA','Texto do corpo'],['#395886','#F0F3FA','Títulos e links'],['#FFFFFF','#395886','Botão principal'],['#395886','#D5DEEF','Texto em card'],['#1F2A3D','#B1C9EF','Item selecionado'],['#FFFFFF','#628ECB','Branco sobre #628ECB'],['#1F2A3D','#628ECB','Texto escuro sobre #628ECB'],['#FFFFFF','#2E7D32','Mensagem de sucesso'],['#FFFFFF','#C62828','Mensagem de erro'],['#1F2A3D','#9DBF8D','Texto escuro sobre o verde (selo, confirmação)'],['#FFFFFF','#9DBF8D','Branco sobre o verde #9DBF8D'],['#9DBF8D','#F0F3FA','Verde #9DBF8D como ícone ou texto sobre #F0F3FA'],['#2E7D32','#F0F3FA','Texto e ícone de sucesso'],['#FFFFFF','#2F4D83','Branco sobre #2F4D83']];
+const C=[['#1F2A3D','#F0F3FA','Texto do corpo'],['#395886','#F0F3FA','Títulos e links'],['#FFFFFF','#395886','Botão principal'],['#395886','#D5DEEF','Texto em card'],['#1F2A3D','#B1C9EF','Item selecionado'],['#FFFFFF','#628ECB','Branco sobre #628ECB'],['#1F2A3D','#628ECB','Texto escuro sobre #628ECB'],['#FFFFFF','#C62828','Mensagem de erro'],['#1F2A3D','#9DBF8D','Texto escuro sobre o verde (selo, confirmação)'],['#FFFFFF','#9DBF8D','Branco sobre o verde #9DBF8D'],['#9DBF8D','#F0F3FA','Verde #9DBF8D como ícone ou texto sobre #F0F3FA'],['#FFFFFF','#2F4D83','Branco sobre #2F4D83']];
 const lvl=r=>r>=7?'AAA':r>=4.5?'AA':r>=3?'Só texto grande':'Não passa';
 $('#tb').innerHTML=C.map(c=>{const r=R(c[0],c[1]);return `<tr><td><span class="aa" style="background:${c[1]};color:${c[0]}">Aa</span></td><td>${c[2]}<br><small>${c[0]} sobre ${c[1]}</small></td><td>${f(r)}:1</td><td>${lvl(r)}</td></tr>`}).join('');
 // logo

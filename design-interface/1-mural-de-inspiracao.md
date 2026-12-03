@@ -1,7 +1,19 @@
+<a id="topo"></a>
+
 <p align="center"><img src="../assets/banner-1-mural-de-inspiracao.png" alt="Banner — Mural de Inspiração" width="100%"></p>
 
 
 # Mural de Inspiração — Camp Food
+
+<a id="menu"></a>
+
+<div align="center">
+
+[1 · Apresentação](#1-apresentação) · [2 · Mural](#2-mural-de-inspiração) · [3 · Aplicativos](#3-aplicativos-selecionados-como-referência) · [4 · Acessibilidade](#4-referências-de-acessibilidade) · [5 · Identidade visual](#5-referências-de-identidade-visual) · [6 · Personas](#6-relação-geral-com-as-personas) · [7 · HTAs](#7-relação-com-os-mapas-de-objetivos-e-as-htas) · [8 · Critérios](#8-critérios-de-seleção-das-referências) · [9 · Considerações finais](#9-considerações-finais)
+
+</div>
+
+---
 
 ## 1. Apresentação
 
@@ -11,6 +23,10 @@ A seleção dos elementos considerou as informações levantadas durante a etapa
 
 O mural reúne referências de aplicativos de alimentação e serviços relacionados, além de elementos visuais, cores, tipografia, ícones e componentes de interface. Essas referências foram utilizadas como inspiração para orientar as decisões de design do Camp Food, respeitando as necessidades dos diferentes perfis de usuários.
 
+<p align="center"><a href="#topo">↑ Voltar ao topo</a> &nbsp;·&nbsp; <a href="#menu">☰ Menu geral</a></p>
+
+---
+
 ## 2. Mural de Inspiração
 
 A imagem a seguir apresenta o mural desenvolvido pela equipe, reunindo as principais referências visuais, funcionais e estéticas consideradas durante o processo de ideação do Camp Food.
@@ -18,6 +34,10 @@ A imagem a seguir apresenta o mural desenvolvido pela equipe, reunindo as princi
 <img width="4160" height="2453" alt="mural de inspiração oficial" src="https://github.com/user-attachments/assets/a6256011-14a5-42b8-97f0-1eaa5a154084" />
 
 ***Figura 1— Mural de Inspiração do Camp Food.***
+
+<p align="center"><a href="#topo">↑ Voltar ao topo</a> &nbsp;·&nbsp; <a href="#menu">☰ Menu geral</a></p>
+
+---
 
 ## 3. Aplicativos selecionados como referência
 
@@ -29,10 +49,10 @@ O iFood foi selecionado como referência por apresentar soluções relacionadas 
 
 As telas selecionadas foram:
 
-**Lista de restaurantes:** apresenta diferentes estabelecimentos e informações que auxiliam o usuário na exploração e comparação das opções disponíveis.
-**Categorias e exploração:** demonstra como as categorias podem facilitar a navegação e a descoberta de estabelecimentos e produtos.
-**Estabelecimento e produtos:** apresenta a página de um estabelecimento, utilizando como exemplo o Brownie da Ale, com informações sobre a loja e os produtos disponibilizados.
-**Recurso de acessibilidade:** apresenta a utilização de leitura em voz alta sobre uma tela do iFood. É importante destacar que o recurso demonstrado pertence ao sistema operacional do celular, e não ao próprio aplicativo.
+- **Lista de restaurantes:** apresenta diferentes estabelecimentos e informações que auxiliam o usuário na exploração e comparação das opções disponíveis.
+- **Categorias e exploração:** demonstra como as categorias podem facilitar a navegação e a descoberta de estabelecimentos e produtos.
+- **Estabelecimento e produtos:** apresenta a página de um estabelecimento, utilizando como exemplo o Brownie da Ale, com informações sobre a loja e os produtos disponibilizados.
+- **Recurso de acessibilidade:** apresenta a utilização de leitura em voz alta sobre uma tela do iFood. É importante destacar que o recurso demonstrado pertence ao sistema operacional do celular, e não ao próprio aplicativo.
 
 **Relação com as personas:**
 
@@ -46,10 +66,10 @@ O Leva Já foi selecionado como referência por apresentar diferentes possibilid
 
 As telas selecionadas foram:
 
-**Tela inicial:** apresenta categorias de acesso rápido, destaques e opções para iniciar a exploração dos produtos.
-**Busca e categorias:** demonstra sugestões de pesquisa, categorias e estabelecimentos sugeridos, como Burger King, facilitando a descoberta de opções.
-**Exploração de produtos por categorias:** apresenta outras possibilidades de organização e navegação entre diferentes tipos de produtos.
-**Detalhes do produto:** utiliza como exemplo uma Coca-Cola, apresentando informações como nome, estabelecimento responsável, avaliação, preço e descrição.
+- **Tela inicial:** apresenta categorias de acesso rápido, destaques e opções para iniciar a exploração dos produtos.
+- **Busca e categorias:** demonstra sugestões de pesquisa, categorias e estabelecimentos sugeridos, como Burger King, facilitando a descoberta de opções.
+- **Exploração de produtos por categorias:** apresenta outras possibilidades de organização e navegação entre diferentes tipos de produtos.
+- **Detalhes do produto:** utiliza como exemplo uma Coca-Cola, apresentando informações como nome, estabelecimento responsável, avaliação, preço e descrição.
 
 **Relação com as personas:**
 
@@ -63,15 +83,19 @@ O Leva Já Lojas foi selecionado como referência complementar para a experiênc
 
 As telas selecionadas apresentam três etapas de um processo de cadastro:
 
-**Dados da loja:** apresenta informações relacionadas ao estabelecimento, como nome, área e endereço/localização.
-**Responsável:** apresenta informações de identificação do responsável e credenciais de acesso.
-**Plano:** demonstra a apresentação e a seleção de um plano comercial.
+- **Dados da loja:** apresenta informações relacionadas ao estabelecimento, como nome, área e endereço/localização.
+- **Responsável:** apresenta informações de identificação do responsável e credenciais de acesso.
+- **Plano:** demonstra a apresentação e a seleção de um plano comercial.
 
 **Relação com a persona:**
 
 Essa referência permite observar como informações de um estabelecimento e de seu responsável podem ser organizadas durante um processo de cadastro. Dessa maneira, contribui para a análise de possíveis soluções visuais para a experiência da vendedora no Camp Food.
 
 Entretanto, as etapas apresentadas pertencem ao aplicativo de referência e não devem ser consideradas automaticamente funcionalidades do Camp Food. Elementos como planos comerciais e determinadas informações de cadastro precisam respeitar o escopo definido para o projeto.
+
+<p align="center"><a href="#topo">↑ Voltar ao topo</a> &nbsp;·&nbsp; <a href="#menu">☰ Menu geral</a></p>
+
+---
 
 ## 4. Referências de acessibilidade
 
@@ -85,29 +109,41 @@ No contexto do Camp Food, essa observação está especialmente relacionada à p
 
 A referência pode orientar a avaliação da compatibilidade do Camp Food com recursos já disponíveis nos dispositivos ou, futuramente, a possibilidade de desenvolver soluções próprias de acessibilidade.
 
+<p align="center"><a href="#topo">↑ Voltar ao topo</a> &nbsp;·&nbsp; <a href="#menu">☰ Menu geral</a></p>
+
+---
+
 ## 5. Referências de identidade visual
 
 Além das interfaces funcionais, foram utilizados aplicativos como referências complementares para a construção da identidade visual do Camp Food.
 
 Entre eles estão:
 
-**Aplicativo de figurinhas (Sticker):** utilizado como referência visual para a seleção de cores e elementos estéticos.
-**iScreen:** aplicativo de personalização e colagens, utilizado como inspiração para escolhas visuais.
-**Telegram:** utilizado como referência complementar para aspectos da identidade visual.
+- **Aplicativo de figurinhas (Sticker):** utilizado como referência visual para a seleção de cores e elementos estéticos.
+- **iScreen:** aplicativo de personalização e colagens, utilizado como inspiração para escolhas visuais.
+- **Telegram:** utilizado como referência complementar para aspectos da identidade visual.
 
 Essas referências contribuíram para a análise de combinações de cores e elementos visuais que poderiam ser adaptados à identidade do Camp Food.
 
 A escolha desses aplicativos não está relacionada diretamente às funcionalidades de compra e venda do sistema, mas ao processo de construção de sua apresentação visual.
 
+<p align="center"><a href="#topo">↑ Voltar ao topo</a> &nbsp;·&nbsp; <a href="#menu">☰ Menu geral</a></p>
+
+---
+
 ## 6. Relação geral com as personas
 
 A seleção das referências buscou contemplar as diferentes necessidades identificadas nas três personas do projeto:
 
-**Mariana — Vendedora:** as referências do iFood e, principalmente, do Leva Já Lojas contribuem para compreender a organização dos estabelecimentos, a apresentação dos produtos e os processos relacionados ao cadastro da loja.
-**Gabriel — Comprador:** as interfaces do iFood e do Leva Já oferecem referências para descoberta de estabelecimentos, pesquisa, exploração de categorias, seleção de produtos e consulta de informações.
-**Camila — Compradora com necessidades de acessibilidade:** as referências de organização das informações, clareza visual e leitura em voz alta ajudam a identificar possibilidades para tornar a navegação e a consulta de produtos mais acessíveis.
+- **Mariana — Vendedora:** as referências do iFood e, principalmente, do Leva Já Lojas contribuem para compreender a organização dos estabelecimentos, a apresentação dos produtos e os processos relacionados ao cadastro da loja.
+- **Gabriel — Comprador:** as interfaces do iFood e do Leva Já oferecem referências para descoberta de estabelecimentos, pesquisa, exploração de categorias, seleção de produtos e consulta de informações.
+- **Camila — Compradora com necessidades de acessibilidade:** as referências de organização das informações, clareza visual e leitura em voz alta ajudam a identificar possibilidades para tornar a navegação e a consulta de produtos mais acessíveis.
 
 Dessa maneira, o mural considera tanto a experiência de quem disponibiliza os produtos quanto a experiência de quem precisa encontrá-los e consultá-los, levando em consideração também as necessidades específicas de acessibilidade.
+
+<p align="center"><a href="#topo">↑ Voltar ao topo</a> &nbsp;·&nbsp; <a href="#menu">☰ Menu geral</a></p>
+
+---
 
 ## 7. Relação com os mapas de objetivos e as HTAs
 
@@ -129,21 +165,29 @@ Essa relação permite compreender como as referências visuais podem contribuir
 
 É importante destacar que a associação com uma HTA indica uma relação de inspiração e análise, não a confirmação de que todos os elementos apresentados nas telas externas serão implementados no Camp Food.
 
+<p align="center"><a href="#topo">↑ Voltar ao topo</a> &nbsp;·&nbsp; <a href="#menu">☰ Menu geral</a></p>
+
+---
+
 ## 8. Critérios de seleção das referências
 
 Durante a organização do mural, foram priorizadas capturas de tela que apresentassem informações e elementos funcionais relevantes para o projeto.
 
 Foram considerados os seguintes critérios:
 
- Relação entre a interface e os objetivos das personas;
- Organização e hierarquia das informações;
- Facilidade de localização e consulta de produtos;
- Apresentação de estabelecimentos e seus respectivos itens;
- Presença de recursos que possam contribuir para a acessibilidade;
- Possibilidade de utilizar as referências como inspiração para as atividades  previstas nas HTAs;
- Contribuição dos elementos visuais para a identidade do Camp Food.
+- Relação entre a interface e os objetivos das personas;
+- Organização e hierarquia das informações;
+- Facilidade de localização e consulta de produtos;
+- Apresentação de estabelecimentos e seus respectivos itens;
+- Presença de recursos que possam contribuir para a acessibilidade;
+- Possibilidade de utilizar as referências como inspiração para as atividades  previstas nas HTAs;
+- Contribuição dos elementos visuais para a identidade do Camp Food.
 
 Também foram removidas capturas repetidas de busca e de detalhes de produtos, mantendo apenas imagens distintas e que acrescentassem informações relevantes à análise.
+
+<p align="center"><a href="#topo">↑ Voltar ao topo</a> &nbsp;·&nbsp; <a href="#menu">☰ Menu geral</a></p>
+
+---
 
 ## 9. Considerações finais
 
@@ -155,3 +199,4 @@ Além dos aspectos funcionais, as referências visuais também auxiliaram na con
 
 Mais do que reproduzir interfaces existentes, o objetivo foi identificar elementos que pudessem servir de referência para o desenvolvimento do aplicativo, considerando as necessidades de Mariana, Gabriel e Camila e mantendo coerência com os objetivos e as tarefas definidos para o projeto.
 
+<p align="center"><a href="#topo">↑ Voltar ao topo</a> &nbsp;·&nbsp; <a href="#menu">☰ Menu geral</a></p>
