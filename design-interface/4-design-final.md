@@ -19,11 +19,6 @@ O design final apresenta a identidade visual e as interfaces do sistema, conside
 
 ---
 
-## Protótipo interativo
-O protótipo foi desenvolvido no Figma Design, permitindo a navegação entre as telas e a simulação dos principais fluxos de utilização do aplicativo.
-
-Link do protótipo: [INSERIR LINK DO FIGMA]
-
 ## Telas do sistema
 
 Tela inicial;
