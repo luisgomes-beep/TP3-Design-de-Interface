@@ -35,7 +35,6 @@ A imagem a seguir apresenta o mural desenvolvido pela equipe, reunindo as princi
 
 ***Figura 1— Mural de Inspiração do Camp Food.***
 
-<p align="center"><a href="#topo">↑ Voltar ao topo</a> &nbsp;·&nbsp; <a href="#menu">☰ Menu geral</a></p>
 
 ---
 
@@ -93,7 +92,6 @@ Essa referência permite observar como informações de um estabelecimento e de 
 
 Entretanto, as etapas apresentadas pertencem ao aplicativo de referência e não devem ser consideradas automaticamente funcionalidades do Camp Food. Elementos como planos comerciais e determinadas informações de cadastro precisam respeitar o escopo definido para o projeto.
 
-<p align="center"><a href="#topo">↑ Voltar ao topo</a> &nbsp;·&nbsp; <a href="#menu">☰ Menu geral</a></p>
 
 ---
 
@@ -109,7 +107,6 @@ No contexto do Camp Food, essa observação está especialmente relacionada à p
 
 A referência pode orientar a avaliação da compatibilidade do Camp Food com recursos já disponíveis nos dispositivos ou, futuramente, a possibilidade de desenvolver soluções próprias de acessibilidade.
 
-<p align="center"><a href="#topo">↑ Voltar ao topo</a> &nbsp;·&nbsp; <a href="#menu">☰ Menu geral</a></p>
 
 ---
 
@@ -127,7 +124,6 @@ Essas referências contribuíram para a análise de combinações de cores e ele
 
 A escolha desses aplicativos não está relacionada diretamente às funcionalidades de compra e venda do sistema, mas ao processo de construção de sua apresentação visual.
 
-<p align="center"><a href="#topo">↑ Voltar ao topo</a> &nbsp;·&nbsp; <a href="#menu">☰ Menu geral</a></p>
 
 ---
 
@@ -141,7 +137,6 @@ A seleção das referências buscou contemplar as diferentes necessidades identi
 
 Dessa maneira, o mural considera tanto a experiência de quem disponibiliza os produtos quanto a experiência de quem precisa encontrá-los e consultá-los, levando em consideração também as necessidades específicas de acessibilidade.
 
-<p align="center"><a href="#topo">↑ Voltar ao topo</a> &nbsp;·&nbsp; <a href="#menu">☰ Menu geral</a></p>
 
 ---
 
@@ -165,7 +160,6 @@ Essa relação permite compreender como as referências visuais podem contribuir
 
 É importante destacar que a associação com uma HTA indica uma relação de inspiração e análise, não a confirmação de que todos os elementos apresentados nas telas externas serão implementados no Camp Food.
 
-<p align="center"><a href="#topo">↑ Voltar ao topo</a> &nbsp;·&nbsp; <a href="#menu">☰ Menu geral</a></p>
 
 ---
 
@@ -185,7 +179,6 @@ Foram considerados os seguintes critérios:
 
 Também foram removidas capturas repetidas de busca e de detalhes de produtos, mantendo apenas imagens distintas e que acrescentassem informações relevantes à análise.
 
-<p align="center"><a href="#topo">↑ Voltar ao topo</a> &nbsp;·&nbsp; <a href="#menu">☰ Menu geral</a></p>
 
 ---
 
