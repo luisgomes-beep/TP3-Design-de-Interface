@@ -37,7 +37,7 @@ A identidade do Camp Food nasceu em etapas, e esta parte segue a **ordem da idea
 | **3. Rascunho V1** | <img src="../assets/ilustracoes/3-rascunho-v1.png" width="90" alt=""> | A forma do robô e a bandeja com tampa | Krita |
 | **4. Rascunho V2** | <img src="../assets/ilustracoes/4-rascunho-v2.png" width="90" alt=""> | O chapéu de chef e o ícone de chef no peito | Krita |
 | **5. Base final** | <img src="../assets/ilustracoes/5-concepcao-base-final.png" width="90" alt=""> | Cores, composição e nome em duas linhas | Krita |
-| **Versões finais** | <img src="../assets/ilustracoes/logo-principal.jpeg" width="90" alt=""> | Alta resolução, fonte Lobster e quatro variações de uso | IA generativa de imagens (Gemini) |
+| **Versões finais** | <img src="../assets/ilustracoes/logo-principal.jpeg" width="90" alt=""> | Alta resolução, fonte Lobster e quatro variações de uso | Desenvolvimento com ajuda de ferramentas de IA para o polimento estético porém majoritariamente feito a mão em softwares como o Krita. |
 
 ---
 
@@ -52,7 +52,7 @@ A identidade do Camp Food nasceu em etapas, e esta parte segue a **ordem da idea
 
 **O que mostra.** Um robô de cabeça grande, visor escuro e antenas, carregando sacolas sobre um fundo azul, dentro de um modelo de tela de aplicativo.
 
-**O que ajudou a decidir.** Duas ideias: usar um **mascote** (personagem que representa a marca) no lugar de um símbolo abstrato, porque um robô lembra tecnologia e é fácil de animar; e usar o **azul** como cor principal, por passar confiança.
+**O que ajudou a decidir.** Duas ideias: usar um **mascote** (personagem que representa a marca) no lugar de um símbolo abstrato, porque um robô lembra tecnologia e é fácil de animar; e usar o **azul** como cor principal, por passar confiança e remeter a Identidade da Intituição.
 
 **Ferramenta e por quê.** IA generativa de imagens (Gemini). Ela permite explorar várias direções visuais em poucos minutos, antes de gastar tempo desenhando. Foi usada só como referência: nada dessa imagem vai para o produto final sem ter sido redesenhado.
 
@@ -92,7 +92,7 @@ A identidade do Camp Food nasceu em etapas, e esta parte segue a **ordem da idea
 
 **O que ajudou a decidir.** A forma do personagem, sem a distração da cor. Um **rascunho** (desenho rápido para testar uma ideia) é a etapa em que mudar custa menos. Aqui nasceu a bandeja, que passou a ser o símbolo de "servir".
 
-**Ferramenta e por quê.** Krita (programa gratuito de desenho digital). Ele tem pincéis que imitam o traço à mão, camadas para corrigir sem apagar o resto, e é o mesmo programa das animações, o que facilita reaproveitar os desenhos.
+**Ferramenta e por quê.** Paint e Krita (programa gratuito de desenho digital). Ele tem pincéis que imitam o traço à mão, camadas para corrigir sem apagar o resto, e é o mesmo programa das animações, o que facilita reaproveitar os desenhos.
 
 </div>
 
@@ -111,7 +111,7 @@ A identidade do Camp Food nasceu em etapas, e esta parte segue a **ordem da idea
 
 **O que ajudou a decidir.** Na V1 o robô podia ser qualquer robô. O chapéu liga o personagem à cozinha e à comida logo no primeiro olhar, e passou a ser o detalhe que mais identifica o Camp Food.
 
-**Ferramenta e por quê.** Krita, pelos mesmos motivos: refazer o rascunho por cima do anterior, em outra camada, mantém o que já estava bom.
+**Ferramenta e por quê.** Paint e Krita, pelos mesmos motivos: refazer o rascunho por cima do anterior, em outra camada, mantém o que já estava bom.
 
 </div>
 
@@ -160,7 +160,7 @@ O desenho da etapa 5 foi mantido e levado para **alta resolução (HD)**, com o 
 
 <div align="justify">
 
-**Ferramenta e por quê.** IA generativa de imagens (Gemini) para aumentar a qualidade e aplicar a fonte Lobster mantendo o desenho original. O objetivo era ter arquivos nítidos em qualquer tamanho sem redesenhar tudo à mão, e conferir depois que o desenho continuasse igual ao da etapa 5.
+**Ferramenta e por quê.** Krita por ser um software de desenho familiar e que supria todas as exigências e IA generativa de imagens (Gemini) para aumentar a qualidade e aplicar a fonte Lobster mantendo o desenho original. O objetivo era ter arquivos nítidos em qualquer tamanho sem redesenhar tudo à mão, e conferir depois que o desenho continuasse igual ao da etapa 5.
 
 </div>
 
@@ -177,7 +177,7 @@ O conceito visual é como a logo **parece**; o conceito semântico é o que ela 
 | Elemento | Como é | O que comunica |
 | --- | --- | --- |
 | **Nome** | “Camp” e “Food”, uma palavra de cada cor | Junta *campus* e *comida* (food, em inglês): comida feita para quem vive o campus |
-| **Mascote** | Robô de corpo branco, visor escuro e olhos sorridentes | Tecnologia (é um app) com simpatia (atendimento acolhedor) |
+| **Mascote** | Robô de corpo branco, visor escuro e olhos sorridentes | Tecnologia (é um app/Software) com simpatia (atendimento acolhedor) |
 | **Chapéu e bandeja** | Chapéu de chef e cloche | Comida e o ato de servir |
 | **Cor** | Azul-marinho, azuis claros e um traço verde `#9DBF8D` | Confiança (azul) e frescor (verde), as mesmas cores da interface |
 | **Forma** | Curvas, cantos arredondados e contorno grosso azul-marinho | Amigável, leve e fácil de reconhecer em tamanho pequeno |
@@ -238,7 +238,7 @@ Um **quadro** é cada imagem parada que, passada em sequência, cria a ilusão d
 
 **Por que assim.** É a animação de abertura: a ordem de aparição conta a logo na mesma ordem em que ela foi pensada (nome, personagem, comida).
 
-**Ferramenta e por quê.** Krita, porque o efeito de "escrever" o nome exige desenhar quadro a quadro.
+**Ferramenta e por quê.** Krita, porque o efeito de "escrever" o nome exige melhor seleção de quadros.
 
 </div>
 
@@ -257,7 +257,7 @@ Um **quadro** é cada imagem parada que, passada em sequência, cria a ilusão d
 
 **Por que assim.** O robô "espiando" deixa a logo mais simpática e chama o olhar para o nome.
 
-**Ferramenta e por quê.** Krita, pelo mesmo motivo da logo principal: movimentos de desenho precisam ser feitos quadro a quadro.
+**Ferramenta e por quê.** Krita, pelo mesmo motivo da logo principal: movimentos de desenho precisam de melhores opções de confeccção.
 
 </div>
 
@@ -320,7 +320,7 @@ Um **quadro** é cada imagem parada que, passada em sequência, cria a ilusão d
 
 <div align="justify">
 
-Os cinco GIFs somam cerca de 24 MB, então podem demorar alguns segundos para carregar no GitHub.
+Os cinco GIFs somam cerca de 24 MB
 
 </div>
 
