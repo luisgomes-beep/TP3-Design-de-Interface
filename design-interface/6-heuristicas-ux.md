@@ -117,14 +117,30 @@ Nas telas do Camp Food, os signos metalinguísticos orientam o uso e comunicam e
 
 - Ícones e símbolos que explicam ações: O gesto manual com seta curva (tela Onboarding 03) instrui como tocar e deslizar; os botões A- e A+ indicam a diminuição e o aumento da fonte; e o círculo verde com sinal de verificação (check na tela Acessibilidade 02) confirma a conclusão da configuração.
 
-<p align="center"><sub><b>Figura 4 </b> — Tela Onboarding 03.</sub></p>
+
 <p align="center"><sub><b> <img width="565" height="777" alt="Captura de tela 2026-12-03 100602" src="https://github.com/user-attachments/assets/dc46f8a1-9d40-42fb-bd23-455f24a7330e" />
+<p align="center"><sub><b>Figura 4 </b> — Tela Onboarding 03.</sub></p>
 
-<p align="center"><sub><b>Figura 5 </b> — tela Acessibilidade.</sub></p>
+
 <p align="center"><sub><b> <img width="408" height="742" alt="Captura de tela 2026-12-03 101235" src="https://github.com/user-attachments/assets/5f624f17-f704-490a-ac48-d80f206ac0cb" />
+<p align="center"><sub><b>Figura 5 </b> — tela Acessibilidade.</sub></p>
 
 
-  
+
+  - Textos instrucionais e placeholders: Frases explicativas ("Toque pra ver detalhes, deslize para avançar", "O Camp Food é compatível com o leitor de tela...", "Visualize os vendedores cadastrados...") e dicas dentro dos campos ("Buscar comidas...", "Conte como foi a sua experiência", "Exemplo: Brownie R$ 6,00") ensinam como interagir com cada recurso.
+
+<p align="center"><sub><b> <img width="565" height="777" alt="Captura de tela 2026-12-03 100602" src="https://github.com/user-attachments/assets/dc46f8a1-9d40-42fb-bd23-455f24a7330e" />
+<p align="center"><sub><b>Figura 6 </b> — Tela Onboarding 03.</sub></p>
+
+<p align="center"><sub><b> <img width="408" height="742" alt="Captura de tela 2026-12-03 101235" src="https://github.com/user-attachments/assets/5f624f17-f704-490a-ac48-d80f206ac0cb" />
+<p align="center"><sub><b>Figura 7 </b> — tela Acessibilidade.</sub></p>
+
+<p align="center"><sub><b>  <img width="747" height="750" alt="Captura de tela 2026-12-03 102328" src="https://github.com/user-attachments/assets/bf810d15-ff4e-4856-aff7-3ee1eef68d5a" />
+<p align="center"><sub><b>Figura 8 </b> — tela: Avaliações e Tela : Explorar/vendedores.</sub></p>
+
+
+
+
 
 
 
