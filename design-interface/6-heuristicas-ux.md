@@ -3,6 +3,8 @@
 <p align="center"><img src="../assets/banner-6-heuristicas-ux.png" alt="Banner — Heurísticas e UX" width="100%"></p>
 
 # Heurísticas e UX
+Consiste na análise das telas do aplicativo com base em critérios de usabilidade, experiência do usuário (UX), comunicabilidade e acessibilidade, identificando como a interface facilita a navegação, a compreensão das informações, a interação e o acesso dos usuários às funcionalidades do sistema.
+
 
 <a id="menu"></a>
 
@@ -11,7 +13,7 @@
 
 ## 6.1 Metodologia de construção
 
-xxxxxxxxx
+A construção da análise foi realizada com base nos conhecimentos adquiridos por meio dos documentos disponibilizados na disciplina de Interação Humano-Computador (IHC). Foram utilizados os conceitos de heurísticas de UX, usabilidade, comunicabilidade e acessibilidade para avaliar as telas do aplicativo Camp Food. A partir desses conhecimentos, foram identificados e analisados os elementos presentes na interface, considerando seus critérios, funcionalidades e a forma como contribuem para a experiência e interação dos usuários com o aplicativo.
 
 
 
