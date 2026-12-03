@@ -4,14 +4,7 @@
 
 # Heurísticas e UX
 
-[Usabilidade, comunicabilidade e coerência visual](#usabilidade-comunicabilidade-e-coerência-visual) · [Heurísticas de Nielsen](#heurísticas-de-nielsen) · [Acessibilidade](#acessibilidade) · [Signos metalinguísticos](#signos-metalinguísticos) 
-
-<div align="center">
-
 <a id="menu"></a>
-
-
-[Usabilidade, comunicabilidade e coerência visual](#usabilidade-comunicabilidade-e-coerência-visual) · [Heurísticas de Nielsen](#heurísticas-de-nielsen) · [Acessibilidade](#acessibilidade) · [Signos metalinguísticos](#signos-metalinguísticos)
 
 
 # 6. heuristicas-ux/ telas e explicação dos critérios
@@ -65,7 +58,4 @@ xxxxxxxxx
 
 <p align="center"><a href="#topo">↑ Voltar ao topo</a> &nbsp;·&nbsp; <a href="#menu">☰ Menu geral</a></p>
 
----
-[Usabilidade, comunicabilidade e coerência visual](#usabilidade-comunicabilidade-e-coerência-visual) · [Heurísticas de Nielsen](#heurísticas-de-nielsen) · [Acessibilidade](#acessibilidade) · [Signos metalinguísticos](#signos-metalinguísticos) 
 
-<div align="center">
