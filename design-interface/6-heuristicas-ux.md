@@ -31,7 +31,7 @@ xxxxxxxxx
 
 - Contraste e legibilidade: Textos secundários em cinza claro sobre cards cinza-azulados (como "Conte como foi a sua experiência", "Ótimo atendimento!" e "Hambúrguer, sanduíches e hot-dogs") possuem baixo contraste, dificultando a leitura rápida.
 
-2. Comunicabilidade (Engenharia Semiótica)
+### 6.2.2 Comunicabilidade (Engenharia Semiótica)
 
 - Signos estáticos claros: Os títulos diretos ("Avaliações", "Olá! O que vamos pedir hoje?", "Vendedores do Campus"), os cards de lojas com logotipo, nome e local de entrega ("Retirada no hall") comunicam bem o que cada área oferece e como funciona a logística no campus.
 
@@ -40,13 +40,8 @@ xxxxxxxxx
   - O placeholder "Buscar comidas..." na barra de pesquisa e "Conte como foi a sua experiência" no campo de comentário orientam o usuário sobre o tipo de dado esperado em cada entrada.
   - O subtítulo "Visualize os vendedores cadastrados no Camp Food" e o contador "3 opções encontradas" explicam o escopo e o resultado da listagem na tela da direita.
 
-- Possíveis rupturas de comunicação (MAC):
-  
-  - "E agora?" / "Como faz?" (Tela de Avaliações): A ausência de estrelas clicáveis para o usuário atribuir sua própria nota e de um botão de confirmação pode gerar hesitação na hora de publicar o comentário.
-  - "O que é isto?" (Menu inferior): Ícones isolados (especialmente o terceiro ícone de engrenagem/flor e o quarto de sino sem etiqueta) podem gerar dúvida sobre a função exata antes do toque.
-  - Selo de escassez no banner: O aviso "APENAS 3 UNIDADES" no banner do brownie funciona como um signo dinâmico/informativo eficaz de urgência e disponibilidade.
 
-3. Coerência Visual (Consistência e Padrões de Interface)
+### 6.2.3. Coerência Visual (Consistência e Padrões de Interface)
 
 - Paleta e fundo: Uso uniforme do fundo azul-claro suave em todas as telas, criando identidade visual calma e padronizada com o fluxo de onboarding.
 
