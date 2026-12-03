@@ -25,6 +25,9 @@
 
 > 
 
+<img width="4160" height="2453" alt="mural de inspiração oficial" src= <img width="1152" height="528" alt="Captura de tela 2026-12-03 081217" src="https://github.com/user-attachments/assets/a7671709-ed66-4315-bc0b-dacf8d45f468" />
+/>
+
 
 ---
 
