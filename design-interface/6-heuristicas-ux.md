@@ -18,7 +18,6 @@
 
 > 
 
-<p align="center"><a href="#topo">↑ Voltar ao topo</a> &nbsp;·&nbsp; <a href="#menu">☰ Menu geral</a></p>
 
 ---
 
@@ -26,7 +25,6 @@
 
 > 
 
-<p align="center"><a href="#topo">↑ Voltar ao topo</a> &nbsp;·&nbsp; <a href="#menu">☰ Menu geral</a></p>
 
 ---
 
@@ -34,7 +32,6 @@
 
 > 
 
-<p align="center"><a href="#topo">↑ Voltar ao topo</a> &nbsp;·&nbsp; <a href="#menu">☰ Menu geral</a></p>
 
 ---
 
