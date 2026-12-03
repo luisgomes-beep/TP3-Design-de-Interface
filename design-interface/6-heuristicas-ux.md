@@ -10,7 +10,7 @@
 
 [Usabilidade, comunicabilidade e coerência visual](#usabilidade-comunicabilidade-e-coerência-visual) · [Heurísticas de Nielsen](#heurísticas-de-nielsen) · [Acessibilidade](#acessibilidade) · [Signos metalinguísticos](#signos-metalinguísticos)
 
-# 6. heuristicas-ux/ telas e explicação dos critérios
+# 6.heuristicas-ux/ telas e explicação dos critérios
 
 ## 6.1 Metodologia de construção
 
