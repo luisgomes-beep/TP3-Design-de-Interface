@@ -2,6 +2,9 @@
 <h1 align="center">Design de Interface — TP3</h1>
 
 <p align="center">
+  <img src="../assets/animacoes/logo-final-animada.gif" alt="Animação da logo principal: o nome é escrito, o robô aparece e a bandeja e o traço verde completam a logo" width="45%"><br>
+
+<p align="center">
   <b>Do mural de inspiração ao protótipo interativo do Camp Food</b><br>
   Interação Humano-Computador · Universidade Federal do Amazonas (UFAM)
 </p>
