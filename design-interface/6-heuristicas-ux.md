@@ -23,6 +23,10 @@
 
 ## Heurísticas de Nielsen
 
+
+<img width="1149" height="862" alt=<img width="1152" height="528" alt="Captura de tela 2026-12-03 081217" src="https://github.com/user-attachments/assets/e6bdd4b8-2e78-497e-b762-f2432ce1f7df" />
+
+
 > 
 
 
