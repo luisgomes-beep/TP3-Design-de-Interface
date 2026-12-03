@@ -1,11 +1,3 @@
-<p align="center">
-  <img src="../assets/animacoes/logo-final-animada.gif" alt="Animação da logo principal: o nome é escrito, o robô aparece e a bandeja e o traço verde completam a logo" width="45%"><br>
-  <sub><em>Figura 11: Logo principal animada (Krita, 190 quadros, 7,6 s)</em></sub>
-</p>
-<p align="center">
- 
-  <img src="assets/banner-readme.png" alt="TP3 — Design de Interface" width="100%">
-</p>
 
 <h1 align="center">Design de Interface — TP3</h1>
 
