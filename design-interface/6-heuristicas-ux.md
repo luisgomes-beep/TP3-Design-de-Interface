@@ -26,6 +26,7 @@
 
 
 <img width="1152" height="528" alt="Captura de tela 2026-12-03 081217" src="https://github.com/user-attachments/assets/f34023f0-d917-45ba-bfa7-a5b74605479a" />
+***Figura 1— Onboarding 01  a 04.***
 
 > 
 
