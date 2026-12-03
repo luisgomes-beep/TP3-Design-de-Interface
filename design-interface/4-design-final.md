@@ -6,7 +6,7 @@ Esta seção reúne as telas exportadas do projeto **Camp Food**, aplicativo que
 
 - **Arquivo de design:** [Abrir o projeto no Figma](https://www.figma.com/design/iQFmXtbBbQhEOIgDlqkHz7/Camp-Food---Design-de-Interface--TP3-?node-id=0-1&p=f)
 - **Link de apresentação do protótipo:** inserir o link de compartilhamento em modo *Prototype* do Figma, caso seja diferente do arquivo de design.
-- **Onboarding:** o fluxo inicial está representado na captura da seção 1. Para apresentar sua navegação separadamente, disponibilize também o link específico do fluxo no Figma.
+- **Onboarding:** o tutorial inicial (4 telas) está na captura `00` da seção 1. Para apresentar sua navegação separadamente, disponibilize também o link específico do fluxo no Figma.
 
 > As imagens deste diretório são evidências visuais das telas. A navegação e as transições devem ser demonstradas pelo protótipo interativo no Figma; imagens estáticas, isoladamente, não comprovam o funcionamento das interações.
 
@@ -14,7 +14,7 @@ Esta seção reúne as telas exportadas do projeto **Camp Food**, aplicativo que
 
 | Seção | Conteúdo |
 |---|---|
-| 1. Integração e acesso | Boas-vindas, login, escolha de perfil e cadastro |
+| 1. Integração e acesso | Onboarding, boas-vindas, login, escolha de perfil e cadastro |
 | 2. Cadastro e acessibilidade | Preferências de leitura, contraste e leitor de tela |
 | 3. Exploração e navegação | Busca, categorias, vendedores, lojas e avaliações |
 | 4. Processo de compra | Detalhes de produto, confirmação e acompanhamento |
@@ -24,6 +24,12 @@ Esta seção reúne as telas exportadas do projeto **Camp Food**, aplicativo que
 | 8. Perfil e configurações | Edição de perfil e opções da conta |
 
 ## 1. Integração e acesso
+
+### 00 onboarding tutorial inicial
+
+Tutorial inicial em quatro telas: Boas-vindas, Funcionalidades (comprar ou vender no campus), Interações (toque, deslize, menu e acessibilidade) e Início. O usuário pode pular o tutorial, voltar entre as etapas e acompanhar o progresso pelos indicadores.
+
+![Onboarding em quatro telas: boas-vindas, funcionalidades, interações e início.](../assets/design-final/01-integracao-e-acesso/00-onboarding-tutorial-inicial.png)
 
 ### 01 fluxo inicial boas vindas login e perfil
 
