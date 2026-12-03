@@ -59,8 +59,21 @@ xxxxxxxxx
 
 ---
 
-## Heurísticas de Nielsen
+## 6.3 Heurísticas de Nielsen
 
+### 6.3.1. Heurísticas de Nielsen Aplicadas
+
+- Heurística 1 – Visibilidade do estado do sistema: Uso dos indicadores de progresso (quatro pontos abaixo do texto) que destacam em azul escuro a tela atual, mostrando em qual etapa do onboarding o usuário está.
+
+- Heurística 2 – Compatibilidade entre o sistema e o mundo real: Uso de linguagem cotidiana e próxima ao contexto universitário ("Comida boa pertinho de você!", "Compre ou venda no Campus", "Salgados, Doces e Bebidas"), acompanhada de ilustrações familiares (personagens cozinheiros e gesto manual).
+
+- Heurística 3 – Controle e liberdade do usuário: Presença da opção "Pular" no topo da tela 01 e da seta de retorno (<) nas telas 02, 03 e 04 para voltar às etapas anteriores.
+
+- Heurística 4 – Consistência e padrões: Padronização da estrutura visual em todas as telas, mantendo ilustração na parte superior, título centralizado em negrito, texto explicativo abaixo, indicador de paginação e botão de ação arredondado fixo na base ("Começar", "Próximo", "Iniciar").
+
+- Heurística 8 – Design estético e minimalista: Apresentação de uma mensagem principal objetiva por tela, com textos curtos e amplo espaçamento livre ao redor dos elementos.
+
+- Heurística 10 – Ajuda e documentação: Inclusão da tela 03 ("Como Interagir"), que funciona como um guia rápido inicial ensinando os gestos básicos de navegação e a existência do menu de acessibilidade.
 
 
 <img width="1152" height="528" alt="Captura de tela 2026-12-03 081217" src="https://github.com/user-attachments/assets/f34023f0-d917-45ba-bfa7-a5b74605479a" />
