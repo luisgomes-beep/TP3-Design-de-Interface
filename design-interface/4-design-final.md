@@ -6,7 +6,7 @@ Esta seção reúne as telas exportadas do projeto **Camp Food**, aplicativo que
 
 - **Arquivo de design:** [Abrir o projeto no Figma](https://www.figma.com/design/iQFmXtbBbQhEOIgDlqkHz7/Camp-Food---Design-de-Interface--TP3-?node-id=0-1&p=f)
 - **Link de apresentação do protótipo:** inserir o link de compartilhamento em modo *Prototype* do Figma, caso seja diferente do arquivo de design.
-- **Onboarding:** o tutorial inicial (4 telas) está na captura `00` da seção 1. Para apresentar sua navegação separadamente, disponibilize também o link específico do fluxo no Figma.
+- **Onboarding:** o tutorial inicial (4 telas) está na captura `00` da seção 1. No figma esse elemento se encontra em um fluxo único para melhor visualização.
 
 > As imagens deste diretório são evidências visuais das telas. A navegação e as transições devem ser demonstradas pelo protótipo interativo no Figma; imagens estáticas, isoladamente, não comprovam o funcionamento das interações.
 
