@@ -1,5 +1,8 @@
+
 <p align="center">
+  
   <img src="../assets/animacoes/logo-final-animada.gif" alt="Animação da logo principal: o nome é escrito, o robô aparece e a bandeja e o traço verde completam a logo" width="45%"><br>
+  
   <sub><em>Figura 11: Logo principal animada (Krita, 190 quadros, 7,6 s)</em></sub>
 </p>
 
