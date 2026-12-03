@@ -19,7 +19,7 @@ O design final apresenta a identidade visual e as interfaces do sistema, conside
 
 ---
 
-# SUMÁRIO GERAL – CAMP FOOD
+# Sumário geral – CAMP FOOD
 ### Organização das telas e funcionalidades do aplicativo
 
 **1. ONBOARDING E ACESSO**
