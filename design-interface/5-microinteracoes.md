@@ -55,7 +55,7 @@ O traço verde aparece e o robô surge devagar, de transparente a visível, e fi
 
 <div align="justify">
 
-Esta seção mostra as microinterações do protótipo do Camp Food no Figma, gravadas no modo de apresentação. Cada GIF recorta a tela do celular e mostra um toque (o círculo cinza indica onde o dedo toca) e a resposta do app. Os arquivos estão em [`assets/microinteracoes`](../assets/microinteracoes/).
+Esta seção mostra as microinterações do protótipo do Camp Food no Figma, gravadas no modo de apresentação. Cada GIF mostra a tela inteira da gravação, com um toque (o círculo cinza indica onde o dedo toca) e a resposta do app. Os arquivos estão em [`assets/microinteracoes`](../assets/microinteracoes/).
 
 </div>
 
@@ -75,7 +75,7 @@ Esta seção mostra as microinterações do protótipo do Camp Food no Figma, gr
 ### 1. Cadastro do comprador: aceitar os termos
 
 <p align="center">
-  <img src="../assets/microinteracoes/01-cadastro-comprador-termos.gif" alt="Cadastro do comprador: aceitar os termos" width="30%"><br>
+  <img src="../assets/microinteracoes/01-cadastro-comprador-termos.gif" alt="Cadastro do comprador: aceitar os termos" width="80%"><br>
   <sub><em>Figura 3: Cadastro do comprador: aceitar os termos</em></sub>
 </p>
 
@@ -90,7 +90,7 @@ Na tela *Cadastro comprador*, o toque na caixa de seleção dos termos de uso a 
 ### 2. Criar conta e tela de sucesso
 
 <p align="center">
-  <img src="../assets/microinteracoes/02-conta-criada-comprador.gif" alt="Criar conta e tela de sucesso" width="30%"><br>
+  <img src="../assets/microinteracoes/02-conta-criada-comprador.gif" alt="Criar conta e tela de sucesso" width="80%"><br>
   <sub><em>Figura 4: Criar conta e tela de sucesso</em></sub>
 </p>
 
@@ -105,7 +105,7 @@ Ao tocar em *Criar minha conta*, a tela de formulário é substituída por uma t
 ### 3. Começar a navegar
 
 <p align="center">
-  <img src="../assets/microinteracoes/03-comecar-a-navegar.gif" alt="Começar a navegar" width="30%"><br>
+  <img src="../assets/microinteracoes/03-comecar-a-navegar.gif" alt="Começar a navegar" width="80%"><br>
   <sub><em>Figura 5: Começar a navegar</em></sub>
 </p>
 
@@ -120,7 +120,7 @@ O toque em *Começar a navegar* leva da tela de sucesso para a tela inicial do c
 ### 4. Confirmar pedido
 
 <p align="center">
-  <img src="../assets/microinteracoes/04-confirmar-pedido.gif" alt="Confirmar pedido" width="30%"><br>
+  <img src="../assets/microinteracoes/04-confirmar-pedido.gif" alt="Confirmar pedido" width="80%"><br>
   <sub><em>Figura 6: Confirmar pedido</em></sub>
 </p>
 
@@ -135,7 +135,7 @@ Ao adicionar o produto, abre uma janela *Confirmar pedido?* com o resumo (item e
 ### 5. Detalhes do produto: escolher retirada e pagamento
 
 <p align="center">
-  <img src="../assets/microinteracoes/05-detalhes-suco-selecao-de-opcoes.gif" alt="Detalhes do produto: escolher retirada e pagamento" width="30%"><br>
+  <img src="../assets/microinteracoes/05-detalhes-suco-selecao-de-opcoes.gif" alt="Detalhes do produto: escolher retirada e pagamento" width="80%"><br>
   <sub><em>Figura 7: Detalhes do produto: escolher retirada e pagamento</em></sub>
 </p>
 
@@ -150,7 +150,7 @@ Nos detalhes do *Suco de Laranja*, cada toque marca uma opção de *Forma de ret
 ### 6. Detalhes do produto: seleção e quantidade
 
 <p align="center">
-  <img src="../assets/microinteracoes/06-detalhes-xburguer-selecao-e-quantidade.gif" alt="Detalhes do produto: seleção e quantidade" width="30%"><br>
+  <img src="../assets/microinteracoes/06-detalhes-xburguer-selecao-e-quantidade.gif" alt="Detalhes do produto: seleção e quantidade" width="80%"><br>
   <sub><em>Figura 8: Detalhes do produto: seleção e quantidade</em></sub>
 </p>
 
@@ -165,7 +165,7 @@ Mesma interação aplicada a outro produto (*X-Burguer*), agora com o controle d
 ### 7. Vendedor: ajustar a quantidade do cardápio
 
 <p align="center">
-  <img src="../assets/microinteracoes/07-ajuste-de-quantidade-cardapio.gif" alt="Vendedor: ajustar a quantidade do cardápio" width="30%"><br>
+  <img src="../assets/microinteracoes/07-ajuste-de-quantidade-cardapio.gif" alt="Vendedor: ajustar a quantidade do cardápio" width="80%"><br>
   <sub><em>Figura 9: Vendedor: ajustar a quantidade do cardápio</em></sub>
 </p>
 
@@ -180,7 +180,7 @@ Na tela *Gerencie seu cardápio*, os botões de menos e de mais mudam o número 
 ### 8. Vendedor: marcar o que está disponível
 
 <p align="center">
-  <img src="../assets/microinteracoes/08-disponibilidade-interruptores.gif" alt="Vendedor: marcar o que está disponível" width="30%"><br>
+  <img src="../assets/microinteracoes/08-disponibilidade-interruptores.gif" alt="Vendedor: marcar o que está disponível" width="80%"><br>
   <sub><em>Figura 10: Vendedor: marcar o que está disponível</em></sub>
 </p>
 
@@ -195,7 +195,7 @@ Na tela *Disponibilidade*, cada produto tem um interruptor que passa de desligad
 ### 9. Voltar do cadastro à escolha de perfil
 
 <p align="center">
-  <img src="../assets/microinteracoes/09-voltar-para-escolha-de-perfil.gif" alt="Voltar do cadastro à escolha de perfil" width="30%"><br>
+  <img src="../assets/microinteracoes/09-voltar-para-escolha-de-perfil.gif" alt="Voltar do cadastro à escolha de perfil" width="80%"><br>
   <sub><em>Figura 11: Voltar do cadastro à escolha de perfil</em></sub>
 </p>
 
@@ -210,7 +210,7 @@ Ao tocar na seta de voltar no *Cadastro vendedor*, o app retorna à tela *Como v
 ### 10. Vendedor: ver e recusar um pedido
 
 <p align="center">
-  <img src="../assets/microinteracoes/10-recusar-pedido.gif" alt="Vendedor: ver e recusar um pedido" width="30%"><br>
+  <img src="../assets/microinteracoes/10-recusar-pedido.gif" alt="Vendedor: ver e recusar um pedido" width="80%"><br>
   <sub><em>Figura 12: Vendedor: ver e recusar um pedido</em></sub>
 </p>
 
@@ -248,7 +248,7 @@ Além dos ícones, o Camp Food tem três animações maiores, para a logo e para
 | **Anim GIF Studio** | Os dois ícones animados (app e interior) | Simples: junta quadros e define o tempo de cada um, o que basta para piscar e surgir |
 | **Krita** | A logo principal, a logo situacional e a ilustração interior | Gratuito e com linha do tempo de animação, que permite desenhar quadro a quadro |
 | **Figma (modo de apresentação)** | As microinterações do protótipo (seção acima) | O protótipo interativo já executa os toques e as transições entre telas, então a gravação mostra o comportamento real do app |
-| **Gravação de tela e conversão em GIF** | Os 10 GIFs das microinterações do protótipo | A gravação foi recortada no celular e convertida em GIF para abrir direto no GitHub |
+| **Gravação de tela e conversão em GIF** | Os 10 GIFs das microinterações do protótipo | A gravação de tela foi convertida em GIF, sem recorte, para abrir direto no GitHub |
 | **GIF** (formato de imagem animada) | Todas as animações | Abre direto na página do GitHub, sem player de vídeo e sem precisar baixar nada |
 
 <p align="center"><a href="#topo">↑ Voltar ao topo</a> &nbsp;·&nbsp; <a href="#menu">☰ Menu geral</a></p>
