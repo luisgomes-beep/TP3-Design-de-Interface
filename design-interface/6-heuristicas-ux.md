@@ -91,6 +91,21 @@ xxxxxxxxx
 
 ## Acessibilidade
 
+Nas configurações de acessibilidade do CampFood estão presentes:
+
+- Ajuste de tamanho de fonte com pré-visualização imediata: Presença dos botões A- (diminuir fonte) e A+ (aumentar fonte), acompanhados de um campo de amostra em tempo real ("Exemplo: Brownie R$ 6,00"), permitindo que o usuário ajuste a legibilidade do texto conforme sua necessidade visual.
+
+- Alternância de modo de contraste (Normal / Alto contraste): Disponibilização de seletor explícito com os botões "Normal" e "Alto contraste". Na tela A04, o modo alto contraste aplica fundo escuro (preto/azul muito escuro), textos principais em branco e destaques em amarelo vibrante e azul saturado, maximizando a razão de contraste e indicando visualmente qual opção está selecionada.
+
+- Compatibilidade explícita com leitores de tela e texto alternativo: Seção informativa dedicada ("Leitor de tela") que comunica diretamente ao usuário que o aplicativo é compatível com o leitor de tela do aparelho e informa que as imagens possuem descrição em texto ("As imagens trazem descrição em texto").
+
+- Tamanho e espaçamento das áreas de toque: Uso de botões largos, altos e bem espaçados entre si (como A-, A+, "Normal", "Alto contraste" e os botões inferiores "Concluir" e "Continuar"), facilitando o acionamento preciso na tela.
+
+- Feedback claro de conclusão (visual e textual): Na tela Acessibilidade 02, o ícone circular verde com sinal de verificação (check) acompanha a mensagem textual "Acessibilidade Configurada" e "Tudo pronto! Pode continuar a aproveitar o Camp Food", confirmando de forma redundante (cor, ícone e texto) o sucesso da configuração.
+
+<img width="1117" height="696" alt="Captura de tela 2026-12-03 094934" src="https://github.com/user-attachments/assets/a6ad610f-cf73-4c8d-af2c-b5443af0880c" />
+<p align="center"><sub><b>Figura 1.</b> Figura 2— Onboarding Acessibilidade..</sub></p>
+
 > 
 
 
