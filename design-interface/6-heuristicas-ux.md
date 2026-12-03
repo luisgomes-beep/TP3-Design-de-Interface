@@ -6,13 +6,13 @@
 
 <a id="menu"></a>
 
-<div align="center">
 
-Usabilidade, comunicabilidade e coerência visual · Heurísticas de Nielsen · Acessibilidade · Signos metalinguísticos
+[Usabilidade, comunicabilidade e coerência visual](#usabilidade-comunicabilidade-e-coerência-visual) · [Heurísticas de Nielsen](#heurísticas-de-nielsen) · [Acessibilidade](#acessibilidade) · [Signos metalinguísticos](#signos-metalinguísticos)
 
-6. Heurísticas de UX / Telas e explicação dos critérios
 
-6.1 Metodologia de construção
+# 6. heuristicas-ux/ telas e explicação dos critérios
+
+## 6.1 Metodologia de construção
 
 xxxxxxxxx
 
