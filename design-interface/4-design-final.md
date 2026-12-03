@@ -1,185 +1,212 @@
-<p align="center">
-  <img src="../assets/banner-4-design-final.png" alt="Design final" width="100%">
-</p>
+# Design final — Camp Food
 
-# Design final
+Esta seção reúne as telas exportadas do projeto **Camp Food**, aplicativo que aproxima compradores e vendedores dentro do campus universitário. As imagens foram organizadas por fluxo e funcionalidade, preservando as capturas originais. Quando uma captura reúne mais de uma tela, isso é indicado na descrição.
 
-Esta etapa reúne as telas finais do **Camp Food**, aplicativo que conecta compradores e vendedores dentro do campus. O protótipo foi desenvolvido no **Figma Design** e cobre dois perfis de uso: o **comprador**, que explora vendedores, faz e acompanha pedidos, e o **vendedor**, que publica produtos, controla a disponibilidade e responde às solicitações. As telas seguem a identidade visual definida na [etapa 2](2-paleta-tipografia.md) e os artefatos do [TP2](https://github.com/luisgomes-beep/Design-IHC) (HTAs, diagramas MoLIC e sketches).
+O material contempla os fluxos de comprador e vendedor, além de recursos de acessibilidade, gestão de produtos, pedidos e configurações.
 
-Cada seção abaixo traz um bloco com as telas principais, na ordem em que aparecem no fluxo. As telas de confirmação e as variações do mesmo fluxo para outros produtos estão completas no protótipo.
+## Protótipo no Figma
 
----
+- **Arquivo de design:** [Abrir o projeto no Figma](https://www.figma.com/design/iQFmXtbBbQhEOIgDlqkHz7/Camp-Food---Design-de-Interface--TP3-?node-id=0-1&p=f)
+- **Link de apresentação do protótipo:** inserir o link de compartilhamento em modo *Prototype* do Figma, caso seja diferente do arquivo de design.
+- **Onboarding:** o fluxo inicial está representado na captura da seção 1. Para apresentar sua navegação separadamente, disponibilize também o link específico do fluxo no Figma.
 
-## ● Protótipo no Figma
+> As imagens deste diretório são evidências visuais das telas. A navegação e as transições devem ser demonstradas pelo protótipo interativo no Figma; imagens estáticas, isoladamente, não comprovam o funcionamento das interações.
 
-| | |
+## Organização das telas
+
+| Seção | Conteúdo |
 |---|---|
-| **Arquivo do projeto** | [Abrir no Figma](https://www.figma.com/design/iQFmXtbBbQhEOIgDlqkHz7/Camp-Food---Design-de-Interface--TP3-?node-id=0-1&p=f) |
-| **Protótipo interativo** | [COLE AQUI O LINK DO PROTÓTIPO](COLE-AQUI-O-LINK-DO-PROTOTIPO) |
-| **Fluxo do tutorial (onboarding)** | [COLE AQUI O LINK DO ONBOARDING](COLE-AQUI-O-LINK-DO-ONBOARDING) |
+| 1. Integração e acesso | Boas-vindas, login, escolha de perfil e cadastro |
+| 2. Cadastro e acessibilidade | Preferências de leitura, contraste e leitor de tela |
+| 3. Exploração e navegação | Busca, categorias, vendedores, lojas e avaliações |
+| 4. Processo de compra | Detalhes de produto, confirmação e acompanhamento |
+| 5. Categorias e produtos | Listagem de bebidas |
+| 6. Gestão do vendedor | Publicação, cardápio, estoque e disponibilidade |
+| 7. Gerenciamento de pedidos | Solicitações e detalhes de pedidos |
+| 8. Perfil e configurações | Edição de perfil e opções da conta |
 
-> Para navegar, abra o link do protótipo e use o modo de apresentação do Figma. As telas estão em formato de celular (393 × 852).
+## 1. Integração e acesso
 
----
+### 01 fluxo inicial boas vindas login e perfil
 
-## ● Fluxos principais
+Boas-vindas, acesso/login e escolha do perfil de uso, reunidos na captura.
 
-**Comprador:** Boas-vindas e tutorial → Login → Escolha do tipo de usuário → Cadastro → Explorar → Perfil da loja → Detalhes do produto → Confirmar pedido → Pedido enviado → Meus pedidos.
+![Boas-vindas, acesso/login e escolha do perfil de uso, reunidos na captura.](../assets/design-final/01-integracao-e-acesso/01-fluxo-inicial-boas-vindas-login-e-perfil.png)
 
-**Vendedor:** Login → Escolha do tipo de usuário → Cadastro → Gerenciar produtos → Publicar produto / Atualizar disponibilidade / Gerenciar cardápio → Solicitações → Detalhes do pedido → Pedido aceito ou recusado.
+### 02 cadastro e confirmacao vendedor
 
-**Acessibilidade e conta:** Configuração de acessibilidade (tamanho do texto, alto contraste e leitor de tela) → Confirmação, e Configurações → Editar perfil, Notificações, Ajuda e suporte e Sair da conta.
+Cadastro do vendedor e retorno de conta criada.
 
----
+![Cadastro do vendedor e retorno de conta criada.](../assets/design-final/01-integracao-e-acesso/02-cadastro-e-confirmacao-vendedor.png)
 
-## ● 1. Integração e acesso
+### 03 cadastro e confirmacao comprador
 
-Primeiro contato do usuário com o Camp Food: tutorial inicial (onboarding), login e escolha do perfil de uso.
+Cadastro do comprador e retorno de conta criada.
 
-<p align="center">
-  <img src="../assets/design-final/bloco-1-integracao-e-acesso.png" alt="Telas da seção integração e acesso: tela de boas-vindas do onboarding, tela de login, tela de escolha do tipo de usuário" width="100%">
-</p>
+![Cadastro do comprador e retorno de conta criada.](../assets/design-final/01-integracao-e-acesso/03-cadastro-e-confirmacao-comprador.png)
 
-Telas do bloco, da esquerda para a direita:
+## 2. Cadastro e acessibilidade
 
-1. **1.1 Tela de boas-vindas**: Primeira tela do tutorial, que dá as boas-vindas ao Camp Food.
-2. **1.5 Login**: Login com e-mail e senha e atalho "Criar cadastro" para quem ainda não tem conta.
-3. **1.6 Escolha do tipo de usuário**: Pergunta "Como você quer usar o Camp Food?" para separar comprador e vendedor.
+### 04 configuracoes de acessibilidade
 
-Também no protótipo: 1.2 Apresentação do Camp Food; 1.3 Orientações de interação; 1.4 Finalização do onboarding; Entrada com opção de acessibilidade.
+Ajustes de tamanho do texto, contraste e informação sobre leitor de tela.
 
----
+![Ajustes de tamanho do texto, contraste e informação sobre leitor de tela.](../assets/design-final/02-cadastro-e-acessibilidade/04-configuracoes-de-acessibilidade.png)
 
-## ● 2. Cadastro e acessibilidade
+## 3. Exploração e navegação
 
-Criação de conta para comprador e vendedor e configuração de recursos de acessibilidade.
+### 05 explorar e vendedores do campus
 
-<p align="center">
-  <img src="../assets/design-final/bloco-2-cadastro-e-acessibilidade.png" alt="Telas da seção cadastro e acessibilidade: tela de cadastro de comprador, tela de cadastro de vendedor, tela de configuração de acessibilidade, tela de acessibilidade com alto contraste" width="100%">
-</p>
+Tela inicial do comprador e listagem de vendedores.
 
-Telas do bloco, da esquerda para a direita:
+![Tela inicial do comprador e listagem de vendedores.](../assets/design-final/03-exploracao-e-navegacao/05-explorar-e-vendedores-do-campus.png)
 
-1. **2.1 Cadastro de comprador**: Formulário com nome completo, curso, e-mail acadêmico e senha.
-2. **2.3 Cadastro de vendedor**: Formulário com nome do negócio, o que vende, local de retirada e confirmação de que vende na universidade.
-3. **2.5 Configuração de acessibilidade**: Ajuste do tamanho do texto (A+ / A−) com exemplo visual, contraste e informação sobre compatibilidade com leitor de tela.
-4. **2.6 Modo de alto contraste**: Mesma tela com a opção de alto contraste ativada.
+### 06 exploracao avaliacoes e destaque
 
-Também no protótipo: 2.2 Confirmação de cadastro do comprador; 2.4 Confirmação de cadastro do vendedor; 2.7 Confirmação das configurações de acessibilidade.
+Captura composta com exploração, avaliações e destaque de produto.
 
----
+![Captura composta com exploração, avaliações e destaque de produto.](../assets/design-final/03-exploracao-e-navegacao/06-exploracao-avaliacoes-e-destaque.png)
 
-## ● 3. Exploração e navegação
+### 07 tela inicial explorar
 
-Área do comprador para descobrir vendedores, produtos e avaliações.
+Busca, categorias e vendedores em destaque.
 
-<p align="center">
-  <img src="../assets/design-final/bloco-3-exploracao-e-navegacao.png" alt="Telas da seção exploração e navegação: tela inicial de exploração, tela de busca com produtos em alta, tela de avaliações dos vendedores, lista de vendedores disponíveis, perfil da loja Lanche da Ju com cardápio" width="100%">
-</p>
+![Busca, categorias e vendedores em destaque.](../assets/design-final/03-exploracao-e-navegacao/07-tela-inicial-explorar.png)
 
-Telas do bloco, da esquerda para a direita:
+### 08 perfil da loja lanche da ju
 
-1. **3.1 Tela inicial – Explorar**: Início com busca, categorias (Bebidas, Salgados, Doces) e vendedores em destaque.
-2. **3.2 Busca de produtos e vendedores · 3.4 Produtos em destaque**: Campo de busca com a seção "Em alta", que destaca produtos populares.
-3. **3.5 Avaliação geral · 3.6 Avaliações dos vendedores**: Avaliação geral, avaliações recentes e campo para o usuário avaliar.
-4. **3.7 Lista de vendedores disponíveis · 4.1 Seleção do vendedor**: Vendedores do campus com o local de retirada de cada um.
-5. **3.8 Perfil da loja e produtos disponíveis · 4.2 Visualização dos produtos**: Perfil do Lanche da Ju com nota, tempo de retirada, cardápio e mais pedidos.
+Perfil da loja Lanche da Ju e seus produtos.
 
-Também no protótipo: 3.3 Categorias de produtos.
+![Perfil da loja Lanche da Ju e seus produtos.](../assets/design-final/03-exploracao-e-navegacao/08-perfil-da-loja-lanche-da-ju.png)
 
----
+### 09 busca e categoria salgados
 
-## ● 4. Processo de compra
+Busca de produtos e listagem da categoria Salgados.
 
-Fluxo do comprador, da escolha do produto até o acompanhamento do pedido (exemplo com o X-Burguer do Lanche da Ju).
+![Busca de produtos e listagem da categoria Salgados.](../assets/design-final/03-exploracao-e-navegacao/09-busca-e-categoria-salgados.png)
 
-<p align="center">
-  <img src="../assets/design-final/bloco-4-processo-de-compra.png" alt="Telas da seção processo de compra: tela de detalhes do produto X-Burguer, tela de confirmação do pedido, tela de pedido enviado, tela Meus pedidos" width="100%">
-</p>
+### 10 explorar e avaliacoes
 
-Telas do bloco, da esquerda para a direita:
+Captura composta com exploração e avaliações.
 
-1. **4.3 Detalhes do produto · 4.4 Quantidade · 4.5 Forma de retirada · 4.6 Forma de pagamento · 4.7 Observações**: Uma única tela reúne descrição, preço, observações opcionais, quantidade, retirada (no hall ou em ponto específico) e pagamento.
-2. **4.8 Confirmação do pedido**: Pergunta "Confirmar pedido?" com o item e o total antes do envio.
-3. **4.9 Pedido realizado com sucesso**: Feedback "Pedido realizado!" com número do pedido e status aguardando resposta.
-4. **4.10 Acompanhamento do pedido · 4.11 Meus pedidos**: Lista de pedidos em andamento com status "Aguardando".
+![Captura composta com exploração e avaliações.](../assets/design-final/03-exploracao-e-navegacao/10-explorar-e-avaliacoes.png)
 
-O mesmo fluxo (detalhes, confirmação, pedido enviado e meus pedidos) foi replicado no Figma para os demais produtos: X-Salada, X-Bacon, Suco de Laranja, Refrigerante em Lata, Suco de Maracujá, Bolo de Cenoura, Copo da Felicidade, Combo Artesanal, Enroladinho de Salsicha e Empada de Frango.
+## 4. Processo de compra
 
----
+### 11 detalhes e confirmacao de produto
 
-## ● 5. Categorias e produtos
+Detalhes do produto e confirmação do pedido.
 
-Entradas por categoria e por vendedor, e o detalhamento e a confirmação de pedido de produtos diferentes.
+![Detalhes do produto e confirmação do pedido.](../assets/design-final/04-processo-de-compra/11-detalhes-e-confirmacao-de-produto.png)
 
-<p align="center">
-  <img src="../assets/design-final/bloco-5-categorias-e-produtos.png" alt="Telas da seção categorias e produtos: tela de lançamento Brownie recheado com ninho, tela da categoria Bebidas, perfil do vendedor Sabor no Campus" width="100%">
-</p>
+### 12 meus pedidos e pedido realizado
 
-Telas do bloco, da esquerda para a direita:
+Lista de pedidos e feedback de pedido realizado.
 
-1. **5.1 Lançamentos**: Produto em destaque (Brownie recheado com ninho, da Cantina Kadesh) aberto a partir do banner.
-2. **5.2 Bebidas**: Lista de bebidas com nome, descrição e preço.
-3. **5.3 Doces**: Perfil do Sabor no Campus, vendedor de doces, com cardápio e mais pedidos.
+![Lista de pedidos e feedback de pedido realizado.](../assets/design-final/04-processo-de-compra/12-meus-pedidos-e-pedido-realizado.png)
 
-Também no protótipo: 5.4 Produtos específicos dos vendedores; 5.5 Detalhamento e confirmação de pedido de bebidas e doces.
+### 13 detalhes produto brownie
 
----
+Detalhes do brownie, retirada, pagamento e observações.
 
-## ● 6. Gestão do vendedor
+![Detalhes do brownie, retirada, pagamento e observações.](../assets/design-final/04-processo-de-compra/13-detalhes-produto-brownie.png)
 
-Área do vendedor para publicar produtos e controlar disponibilidade e cardápio.
+### 14 detalhes produto suco de laranja
 
-<p align="center">
-  <img src="../assets/design-final/bloco-6-gestao-do-vendedor.png" alt="Telas da seção gestão do vendedor: painel de gerenciamento do vendedor, formulário de publicação de produto, tela de gerenciamento de disponibilidade, tela de gerenciamento de cardápio, tela de alteração de estoque" width="100%">
-</p>
+Detalhes do suco de laranja.
 
-Telas do bloco, da esquerda para a direita:
+![Detalhes do suco de laranja.](../assets/design-final/04-processo-de-compra/14-detalhes-produto-suco-de-laranja.png)
 
-1. **6.1 Painel de gerenciamento**: Ponto de partida para cadastrar, editar e acompanhar produtos.
-2. **6.2 Publicação de novos produtos**: Formulário com nome, descrição, preço, fabricação, validade, quantidade, peso líquido e foto.
-3. **6.4 Gerenciamento de disponibilidade**: Lista "O que está disponível hoje?" com chave Disponível/Indisponível por produto.
-4. **6.6 Gerenciamento de cardápio**: Cardápio com preço e quantidade em estoque de cada item.
-5. **6.7 Alteração de itens em estoque**: Controle de quantidade (+ / −) do item selecionado.
+## 5. Categorias e produtos
 
-Também no protótipo: 6.3 Confirmação de publicação; 6.5 Atualização de disponibilidade dos produtos; 6.8 Confirmação das alterações.
+### 15 categoria bebidas
 
----
+Lista de produtos da categoria Bebidas.
 
-## ● 7. Gerenciamento de pedidos
+![Lista de produtos da categoria Bebidas.](../assets/design-final/05-categorias-e-produtos/15-categoria-bebidas.png)
 
-Recebimento e resposta do vendedor aos pedidos dos compradores.
+## 6. Gestão do vendedor
 
-<p align="center">
-  <img src="../assets/design-final/bloco-7-gerenciamento-de-pedidos.png" alt="Telas da seção gerenciamento de pedidos: lista de solicitações recebidas, tela de detalhes do pedido, tela de pedido aceito, tela de pedido recusado" width="100%">
-</p>
+### 16 painel gerenciar produtos
 
-Telas do bloco, da esquerda para a direita:
+Painel de gerenciamento do vendedor.
 
-1. **7.1 Solicitações recebidas**: Pedidos novos com número, item, valor e horário.
-2. **7.2 Detalhes do pedido**: Comprador, itens, resumo e total, com aviso de que o comprador será notificado ao aceitar.
-3. **7.3 Aceite do pedido · 7.5 Confirmação do processamento**: Feedback "Pedido aceito!" com status "Em preparo" e aviso de que o comprador recebeu atualização.
-4. **7.4 Recusa do pedido**: Feedback "Pedido recusado!" com status "Recusado" e aviso ao comprador.
+![Painel de gerenciamento do vendedor.](../assets/design-final/06-gestao-do-vendedor/16-painel-gerenciar-produtos.png)
 
----
+### 17 publicar produto e confirmacao
 
-## ● 8. Perfil e configurações
+Formulário de publicação e confirmação.
 
-Dados da conta, notificações, ajuda e saída do aplicativo.
+![Formulário de publicação e confirmação.](../assets/design-final/06-gestao-do-vendedor/17-publicar-produto-e-confirmacao.png)
 
-<p align="center">
-  <img src="../assets/design-final/bloco-8-perfil-e-configuracoes.png" alt="Telas da seção perfil e configurações: tela de configurações, tela de edição de perfil, tela de notificações, tela de ajuda e suporte, tela de confirmação para sair da conta" width="100%">
-</p>
+### 18 gerenciar cardapio e estoque
 
-Telas do bloco, da esquerda para a direita:
+Captura de gerenciamento do cardápio e estoque.
 
-1. **8.1 Tela de configurações**: Perfil do usuário com acesso a Editar perfil, Notificações, Acessibilidade, Ajuda e suporte e Sair da conta.
-2. **8.2 Edição de perfil · 8.3 Troca de foto · 8.4 Atualização de dados pessoais**: Edição de nome, idade, curso, telefone e e-mail, com a opção "Alterar foto".
-3. **8.5 Notificações**: Avisos de pedido confirmado, pedido a caminho e promoções.
-4. **8.6 Ajuda e suporte**: Busca por dúvidas e perguntas frequentes.
-5. **8.7 Sair da conta**: Pergunta de confirmação com as opções "Sim, sair" e "Cancelar".
+![Captura de gerenciamento do cardápio e estoque.](../assets/design-final/06-gestao-do-vendedor/18-gerenciar-cardapio-e-estoque.png)
 
-Também no protótipo: 8.8 Confirmação de saída; 8.9 Confirmação de alterações salvas.
+### 19 painel de gestao do vendedor
+
+Painel com publicação, cardápio, disponibilidade e solicitações.
+
+![Painel com publicação, cardápio, disponibilidade e solicitações.](../assets/design-final/06-gestao-do-vendedor/19-painel-de-gestao-do-vendedor.png)
+
+### 20 disponibilidade e confirmacao
+
+Controle de disponibilidade e retorno da atualização.
+
+![Controle de disponibilidade e retorno da atualização.](../assets/design-final/06-gestao-do-vendedor/20-disponibilidade-e-confirmacao.png)
+
+## 7. Gerenciamento de pedidos
+
+### 21 fluxo de solicitacoes e resposta
+
+Captura composta do fluxo de solicitações e resposta.
+
+![Captura composta do fluxo de solicitações e resposta.](../assets/design-final/07-gerenciamento-de-pedidos/21-fluxo-de-solicitacoes-e-resposta.png)
+
+### 22 solicitacoes e detalhes do pedido
+
+Lista de solicitações e detalhes do pedido.
+
+![Lista de solicitações e detalhes do pedido.](../assets/design-final/07-gerenciamento-de-pedidos/22-solicitacoes-e-detalhes-do-pedido.png)
+
+## 8. Perfil e configurações
+
+### 23 perfil edicao e configuracoes
+
+Edição de perfil, notificações e configurações.
+
+![Edição de perfil, notificações e configurações.](../assets/design-final/08-perfil-e-configuracoes/23-perfil-edicao-e-configuracoes.png)
+
+## Heurísticas de usabilidade e comunicabilidade observáveis
+
+As observações abaixo foram feitas a partir das telas fornecidas. Elas descrevem evidências visuais; a validação completa depende de testar o protótipo com usuários.
+
+| Heurística de Nielsen | Evidência nas telas |
+|---|---|
+| **1. Visibilidade do estado do sistema** | Telas de confirmação de cadastro, publicação, atualização de disponibilidade e pedido realizado comunicam o resultado de ações por mensagens e ícones de sucesso. As telas de pedido também exibem estados como “Aguardando”. |
+| **3. Controle e liberdade do usuário** | Há ações de retorno e navegação entre etapas. Na saída da conta, a interface apresenta opções para confirmar ou cancelar. |
+| **5. Prevenção de erros** | A confirmação do pedido apresenta um resumo antes do envio; a saída da conta também solicita confirmação antes de concluir a ação. |
+| **6. Reconhecimento em vez de memorização** | Categorias, busca, listas de produtos e opções de gerenciamento deixam caminhos e ações visíveis, reduzindo a necessidade de memorizar comandos. |
+| **Consistency and standards (4)** | Cabeçalhos, cartões, botões e padrões de confirmação são reutilizados nos fluxos de comprador e vendedor. |
+
+## Acessibilidade
+
+A interface apresenta uma área específica de configuração de acessibilidade, com controles de tamanho do texto, opção de contraste e indicação de compatibilidade com leitor de tela. Esses recursos são comunicados ao usuário na própria interface.
+
+Para a entrega, recomenda-se validar também: (a) contraste real entre texto e fundo; (b) tamanho e espaçamento das áreas de toque; (c) ordem de foco e nomes acessíveis dos controles; e (d) textos alternativos para imagens relevantes. A presença visual de uma opção não comprova, por si só, que o recurso esteja implementado no protótipo ou no aplicativo.
+
+## Signos metalinguísticos e feedbacks
+
+- **Ícones de confirmação e cores de sucesso:** reforçam visualmente que uma ação foi concluída.
+- **Rótulos e estados textuais:** mensagens como “Conta criada com sucesso”, “Pedido realizado” e “Atualização feita” explicam o resultado sem depender apenas da cor ou do ícone.
+- **Ícones e rótulos de navegação:** ajudam a reconhecer áreas como explorar, pedidos e gerenciamento.
+- **Estados de disponibilidade e pedido:** tornam explícita a situação atual de produtos e solicitações.
+
+## Observação sobre o material
+
+Foram incluídas as 23 capturas recebidas, agrupadas conforme o conteúdo visível. Algumas são composições com várias telas e, por isso, foram mantidas como imagens únicas para não recortar ou alterar o material original. Não foram criadas telas que não estavam nos arquivos enviados.
 
 ---
 
