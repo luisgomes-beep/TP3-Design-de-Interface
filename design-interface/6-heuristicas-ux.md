@@ -118,7 +118,7 @@ Nas telas do Camp Food, os signos metalinguísticos orientam o uso e comunicam e
 - Ícones e símbolos que explicam ações: O gesto manual com seta curva (tela Onboarding 03) instrui como tocar e deslizar; os botões A- e A+ indicam a diminuição e o aumento da fonte; e o círculo verde com sinal de verificação (check na tela Acessibilidade 02) confirma a conclusão da configuração.
 
 <p align="center"><sub><b>Figura 3 </b> — Tela Onboarding 03..</sub></p>
-<img width="565" height="777" alt="Captura de tela 2026-12-03 100602" src="https://github.com/user-attachments/assets/dc46f8a1-9d40-42fb-bd23-455f24a7330e" />
+<p align="center"><sub><b> <img width="565" height="777" alt="Captura de tela 2026-12-03 100602" src="https://github.com/user-attachments/assets/dc46f8a1-9d40-42fb-bd23-455f24a7330e" />
 
   
 
