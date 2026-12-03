@@ -204,9 +204,6 @@ Para a entrega, recomenda-se validar também: (a) contraste real entre texto e f
 - **Ícones e rótulos de navegação:** ajudam a reconhecer áreas como explorar, pedidos e gerenciamento.
 - **Estados de disponibilidade e pedido:** tornam explícita a situação atual de produtos e solicitações.
 
-## Observação sobre o material
-
-Foram incluídas as 23 capturas recebidas, agrupadas conforme o conteúdo visível. Algumas são composições com várias telas e, por isso, foram mantidas como imagens únicas para não recortar ou alterar o material original. Não foram criadas telas que não estavam nos arquivos enviados.
 
 ---
 
