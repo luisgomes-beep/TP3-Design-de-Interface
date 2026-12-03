@@ -111,7 +111,7 @@ O trabalho dá continuidade ao [repositório do TP2](https://github.com/luisgome
 Foram usadas ferramentas de inteligência artificial (IA) neste trabalho, de duas formas:
 
 - **IA generativa de imagens (Gemini):** para criar as imagens de inspiração da ideação do mascote (etapas 1 e 2) e para gerar as versões finais da logo em alta resolução, mantendo o desenho definido pela equipe;
-- **Claude (IA da Anthropic):** para apoiar a escrita e a organização dos documentos do repositório, desenhar os ícones em SVG, gerar as amostras de cor e calcular os contrastes pela fórmula do WCAG.
+- **Claude (IA da Anthropic):** para apoiar a escrita e a organização dos documentos do repositório, transicionar os ícones em SVG, gerar as amostras de cor e calcular os contrastes pela fórmula do WCAG.
 
 As decisões de design (referências, paleta, tipografia, nome, mascote, ícones e animações), os rascunhos e a revisão final foram feitos pela equipe.
 
