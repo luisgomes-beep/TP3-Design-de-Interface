@@ -50,7 +50,7 @@ xxxxxxxxx
 - Geometria dos componentes: Padrão consistente de cantos arredondados nos cards de listagem, nos botões de categoria e na barra de busca.
 
 <img width="1145" height="723" alt="Captura de tela 2026-12-03 093652" src="https://github.com/user-attachments/assets/8daa24e0-0809-4d70-935e-2c401500a934" />
-<p align="center"><sub><b>Figura 1 </b> — Onboarding B01  a B03..</sub></p>
+<p align="center"><sub><b>Figura 1 </b> — Onboarding B01  a B03.</sub></p>
 
 
 
@@ -77,7 +77,7 @@ xxxxxxxxx
 
 
 <img width="1152" height="528" alt="Captura de tela 2026-12-03 081217" src="https://github.com/user-attachments/assets/f34023f0-d917-45ba-bfa7-a5b74605479a" />
-<p align="center"><sub><b>Figura 2 </b> — Onboarding 01  a 04..</sub></p>
+<p align="center"><sub><b>Figura 2 </b> — Onboarding 01  a 04.</sub></p>
 
 
 
@@ -104,7 +104,7 @@ xxxxxxxxx
 - Feedback claro de conclusão (visual e textual): Na tela Acessibilidade 02, o ícone circular verde com sinal de verificação (check) acompanha a mensagem textual "Acessibilidade Configurada" e "Tudo pronto! Pode continuar a aproveitar o Camp Food", confirmando de forma redundante (cor, ícone e texto) o sucesso da configuração.
 
 <img width="1117" height="696" alt="Captura de tela 2026-12-03 094934" src="https://github.com/user-attachments/assets/a6ad610f-cf73-4c8d-af2c-b5443af0880c" />
-<p align="center"><sub><b>Figura 3 </b> — Onboarding Acessibilidade..</sub></p>
+<p align="center"><sub><b>Figura 3 </b> — Onboarding Acessibilidade.</sub></p>
 
 > 
 
@@ -117,8 +117,12 @@ Nas telas do Camp Food, os signos metalinguísticos orientam o uso e comunicam e
 
 - Ícones e símbolos que explicam ações: O gesto manual com seta curva (tela Onboarding 03) instrui como tocar e deslizar; os botões A- e A+ indicam a diminuição e o aumento da fonte; e o círculo verde com sinal de verificação (check na tela Acessibilidade 02) confirma a conclusão da configuração.
 
-<p align="center"><sub><b>Figura 3 </b> — Tela Onboarding 03..</sub></p>
+<p align="center"><sub><b>Figura 4 </b> — Tela Onboarding 03.</sub></p>
 <p align="center"><sub><b> <img width="565" height="777" alt="Captura de tela 2026-12-03 100602" src="https://github.com/user-attachments/assets/dc46f8a1-9d40-42fb-bd23-455f24a7330e" />
+
+<p align="center"><sub><b>Figura 5 </b> — tela Acessibilidade.</sub></p>
+<p align="center"><sub><b> <img width="408" height="742" alt="Captura de tela 2026-12-03 101235" src="https://github.com/user-attachments/assets/5f624f17-f704-490a-ac48-d80f206ac0cb" />
+
 
   
 
