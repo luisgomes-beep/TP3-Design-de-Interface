@@ -26,10 +26,10 @@
 
 
 <img width="1152" height="528" alt="Captura de tela 2026-12-03 081217" src="https://github.com/user-attachments/assets/f34023f0-d917-45ba-bfa7-a5b74605479a" />
-<p align="center"><sub><b>Figura 1.</b> ***Figura 1— Onboarding 01  a 04.***.</sub></p>
+<p align="center"><sub><b>Figura 1.</b> Figura 1— Onboarding 01  a 04..</sub></p>
 
 
-***Figura 1— Onboarding 01  a 04.***
+
 
 > 
 
