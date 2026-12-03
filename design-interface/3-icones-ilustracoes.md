@@ -1,5 +1,7 @@
 <a id="topo"></a>
 
+<p align="center"><img src="../assets/banner-3-icones-ilustracoes.png" alt="Banner — Ícones e Ilustrações" width="100%"></p>
+
 <p align="center">
   <img src="../assets/icones/icones-hero.svg" alt="Sete ícones do Camp Food: início, busca, favoritos, notificações, configurações, pedidos e editar" width="100%"><br>
   <sub><em>Figura 1: Alguns dos ícones do Camp Food</em></sub>
@@ -37,7 +39,7 @@ A identidade do Camp Food nasceu em etapas, e esta parte segue a **ordem da idea
 | **3. Rascunho V1** | <img src="../assets/ilustracoes/3-rascunho-v1.png" width="90" alt=""> | A forma do robô e a bandeja com tampa | Krita |
 | **4. Rascunho V2** | <img src="../assets/ilustracoes/4-rascunho-v2.png" width="90" alt=""> | O chapéu de chef e o ícone de chef no peito | Krita |
 | **5. Base final** | <img src="../assets/ilustracoes/5-concepcao-base-final.png" width="90" alt=""> | Cores, composição e nome em duas linhas | Krita |
-| **Versões finais** | <img src="../assets/ilustracoes/logo-principal.jpeg" width="90" alt=""> | Alta resolução, fonte Lobster e quatro variações de uso | Desenvolvimento com ajuda de ferramentas de IA para o polimento estético porém majoritariamente feito a mão em softwares como o Krita. |
+| **Versões finais** | <img src="../assets/ilustracoes/logo-principal.jpeg" width="90" alt=""> | Alta resolução, fonte Lobster e quatro variações de uso | Krita (desenho) e IA generativa (polimento e HD) |
 
 ---
 
@@ -52,7 +54,7 @@ A identidade do Camp Food nasceu em etapas, e esta parte segue a **ordem da idea
 
 **O que mostra.** Um robô de cabeça grande, visor escuro e antenas, carregando sacolas sobre um fundo azul, dentro de um modelo de tela de aplicativo.
 
-**O que ajudou a decidir.** Duas ideias: usar um **mascote** (personagem que representa a marca) no lugar de um símbolo abstrato, porque um robô lembra tecnologia e é fácil de animar; e usar o **azul** como cor principal, por passar confiança e remeter a Identidade da Intituição.
+**O que ajudou a decidir.** Duas ideias: usar um **mascote** (personagem que representa a marca) no lugar de um símbolo abstrato, porque um robô lembra tecnologia e é fácil de animar; e usar o **azul** como cor principal, por passar confiança e remeter à identidade da instituição.
 
 **Ferramenta e por quê.** IA generativa de imagens (Gemini). Ela permite explorar várias direções visuais em poucos minutos, antes de gastar tempo desenhando. Foi usada só como referência: nada dessa imagem vai para o produto final sem ter sido redesenhado.
 
@@ -257,7 +259,7 @@ Um **quadro** é cada imagem parada que, passada em sequência, cria a ilusão d
 
 **Por que assim.** O robô "espiando" deixa a logo mais simpática e chama o olhar para o nome.
 
-**Ferramenta e por quê.** Krita, pelo mesmo motivo da logo principal: movimentos de desenho precisam de melhores opções de confeccção.
+**Ferramenta e por quê.** Krita, pelo mesmo motivo da logo principal: movimentos de desenho precisam de mais controle na confecção dos quadros.
 
 </div>
 
@@ -320,7 +322,7 @@ Um **quadro** é cada imagem parada que, passada em sequência, cria a ilusão d
 
 <div align="justify">
 
-Os cinco GIFs somam cerca de 24 MB
+Os cinco GIFs somam cerca de 24 MB, por isso ficam em `assets/animacoes` e são carregados direto na página.
 
 </div>
 
@@ -367,16 +369,16 @@ Os ícones do Camp Food são **26 ícones** que cobrem a navegação, as ações
 | --- | --- | --- | --- |
 | <img src="../assets/icones/home.svg" width="40" alt="home"> | **Início** | Voltar à tela principal | Barra inferior |
 | <img src="../assets/icones/search.svg" width="40" alt="search"> | **Buscar** | Procurar produtos e vendedores | Barra inferior e campo de busca |
-| <img src="../assets/icones/heart.svg" width="40" alt="heart"> | **Favoritos** (inativo) | Itens salvos para depois | Barra inferior |
-| <img src="../assets/icones/heart-filled.svg" width="40" alt="heart-filled"> | **Favoritos** (ativo) | Preenchido indica seleção ativa | Barra inferior e “Meus favoritos” no Perfil |
+| <img src="../assets/icones/heart.svg" width="40" alt="heart"> | **Favoritos** (inativo) | Itens salvos para depois | Reservado a favoritos (fora da barra inferior atual) |
+| <img src="../assets/icones/heart-filled.svg" width="40" alt="heart-filled"> | **Favoritos** (ativo) | Preenchido indica seleção ativa | Itens salvos e “Meus favoritos” no Perfil |
 | <img src="../assets/icones/bell.svg" width="40" alt="bell"> | **Notificações** | Avisos do aplicativo | Barra inferior e menu do Perfil |
 | <img src="../assets/icones/settings.svg" width="40" alt="settings"> | **Configurações** | Ajustar o aplicativo | Barra inferior |
 | <img src="../assets/icones/chevron-left.svg" width="40" alt="chevron-left"> | **Voltar** | Retornar à tela anterior | Cabeçalho das telas internas |
 | <img src="../assets/icones/chevron-right.svg" width="40" alt="chevron-right"> | **Abrir** | O item leva a outra tela | Painel do vendedor e menu do Perfil |
 
 <p align="center">
-  <img src="../assets/icones/icones-navegacao.svg" alt="Barra de navegação com cinco ícones e o item Favoritos ativo" width="70%"><br>
-  <sub><em>Figura 17: Barra de navegação, com o item Favoritos ativo</em></sub>
+  <img src="../assets/icones/icones-navegacao.svg" alt="Barra de navegação com ícones e o item Favoritos ativo" width="70%"><br>
+  <sub><em>Figura 17: Exemplo de barra de navegação com o estado ativo (a barra do protótipo final usa Início, Busca, Configurações e Notificações)</em></sub>
 </p>
 
 #### Ações

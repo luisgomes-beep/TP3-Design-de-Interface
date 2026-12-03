@@ -1,5 +1,7 @@
 <a id="topo"></a>
 
+<p align="center"><img src="../assets/banner-2-paleta-tipografia.png" alt="Banner — Paleta e Tipografia" width="100%"></p>
+
 <p align="center">
   <img src="../assets/paleta/hero-interface.svg" alt="Sete pílulas de cor: #F0F3FA, #D5DEEF, #B1C9EF, #8AAEE0, #628ECB, #395886 e #9DBF8D" width="100%"><br>
   <sub><em>Figura 1: Paleta da interface, com seis azuis e um verde</em></sub>
@@ -42,7 +44,7 @@ A paleta da interface tem **seis azuis** e o **verde `#9DBF8D`**, que vem da log
 
 <div align="justify">
 
-Uma escala de azuis, do mais claro ao mais escuro, e um verde como contraponto natural. A coluna RGB mostra a mesma cor em três números de 0 a 255, que são as quantidades de vermelho, verde e azul (do inglês Red, Green, Blue).
+Uma escala de azuis, do mais claro ao mais escuro, e um verde como contraponto natural. Há também uma [página com a paleta](../assets/paleta-de-cores.html) para abrir no navegador. A coluna RGB mostra a mesma cor em três números de 0 a 255, que são as quantidades de vermelho, verde e azul (do inglês Red, Green, Blue).
 
 </div>
 
@@ -159,11 +161,11 @@ O contraste (diferença de claridade entre duas cores, geralmente o texto e o fu
 
 <div align="justify">
 
-- **Confiança.** O azul transmite segurança e calma, importantes num app em que colegas compram e vendem entre si e remete a identidade visual no ICET (Instituto de Ciências Exatas e Tecnologia da UFAM)
+- **Confiança.** O azul transmite segurança e calma, importantes num app em que colegas compram e vendem entre si e remete à identidade visual do ICET (Instituto de Ciências Exatas e Tecnologia da UFAM).
 - **Leveza de campus.** Os tons claros dão um clima universitário e descansam a vista em telas usadas várias vezes ao dia.
 - **Coerência.** Uma escala de azuis cria hierarquia (organização visual que mostra o que é mais importante) sem precisar de muitas cores e combina com a logo.
 - **Comida em destaque.** O azul tende a reduzir o apetite, então as fotos dos produtos fazem o papel de cor quente da interface.
-- **Verde que confirma.** O verde `#9DBF8D`, herdado da logo, traz um toque natural ligado à comida fresca e marca o que é positivo: novidades e confirmações e remete a identidade visual da UFAM (Universidade Federal do Amazonas)
+- **Verde que confirma.** O verde `#9DBF8D`, herdado da logo, traz um toque natural ligado à comida fresca e marca o que é positivo (novidades e confirmações), além de remeter à identidade visual da UFAM (Universidade Federal do Amazonas).
 
 </div>
 
@@ -275,7 +277,7 @@ Em vez de usar muitas fontes, a hierarquia é criada pela combinação de **uma 
 <div align="justify">
 
 - O texto corrido tem **16 px** e a menor letra do aplicativo tem **12 px**, nunca menos que isso.
-- As cores de texto foram escolhidas junto com a paleta e passam no nível AA ou AAA da WCAG (tabela mais abaixo).
+- As cores de texto foram escolhidas junto com a paleta e passam no nível AA ou AAA da WCAG (tabela abaixo, em *Cores do texto*).
 - Botões e mensagens de estado usam letras em Poppins SemiBold, que é mais legível em tamanho pequeno do que o Lobster.
 - Os tamanhos devem ser aplicados em unidades que acompanham a configuração de fonte do aparelho (`rem`, unidade de medida em que 1 rem normalmente equivale a 16 px e que cresce quando a pessoa aumenta a fonte do sistema), para quem precisa de letras maiores.
 
@@ -423,10 +425,9 @@ As **heurísticas de Nielsen** são 10 regras gerais de usabilidade (facilidade 
 - [Material Design: princípios de acessibilidade](https://m3.material.io/foundations/overview/principles) (Material Design é o sistema de design do Google)
 - [Material Design: tipografia](https://m3.material.io/styles/typography/overview)
 
-<p align="center">
-UFAM · 2026
-
 </div>
+
+<p align="center"><sub>UFAM · 2026</sub></p>
 
 <p align="center"><a href="#topo">↑ Voltar ao topo</a> &nbsp;·&nbsp; <a href="#menu">☰ Menu geral</a></p>
 

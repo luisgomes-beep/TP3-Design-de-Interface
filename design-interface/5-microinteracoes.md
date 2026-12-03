@@ -48,7 +48,6 @@ O traço verde aparece e o robô surge devagar, de transparente a visível, e fi
 
 </div>
 
-
 ---
 
 ## Microinterações no protótipo
@@ -60,17 +59,17 @@ Esta seção mostra as microinterações do protótipo do Camp Food no Figma, gr
 </div>
 
 | Nº | Microinteração | Perfil | Heurística de apoio |
-| --- | --- | --- | --- |
-| 01 | Cadastro do comprador: aceitar os termos | Comprador | Visibilidade do estado |
-| 02 | Criar conta e tela de sucesso | Comprador | Feedback |
-| 03 | Começar a navegar | Comprador | Continuidade |
-| 04 | Confirmar pedido | Comprador | Prevenção de erros |
-| 05 | Detalhes do produto: escolher retirada e pagamento | Comprador | Reconhecimento |
-| 06 | Detalhes do produto: seleção e quantidade | Comprador | Consistência |
-| 07 | Vendedor: ajustar a quantidade do cardápio | Vendedor | Visibilidade do estado |
-| 08 | Vendedor: marcar o que está disponível | Vendedor | Visibilidade do estado |
-| 09 | Voltar do cadastro à escolha de perfil | Ambos | Controle e liberdade |
-| 10 | Vendedor: ver e recusar um pedido | Vendedor | Feedback |
+| :-: | --- | :-: | --- |
+| 01 | [Cadastro do comprador: aceitar os termos](#1-cadastro-do-comprador-aceitar-os-termos) | Comprador | Visibilidade do estado |
+| 02 | [Criar conta e tela de sucesso](#2-criar-conta-e-tela-de-sucesso) | Comprador | Feedback |
+| 03 | [Começar a navegar](#3-começar-a-navegar) | Comprador | Continuidade |
+| 04 | [Confirmar pedido](#4-confirmar-pedido) | Comprador | Prevenção de erros |
+| 05 | [Detalhes do produto: escolher retirada e pagamento](#5-detalhes-do-produto-escolher-retirada-e-pagamento) | Comprador | Reconhecimento |
+| 06 | [Detalhes do produto: seleção e quantidade](#6-detalhes-do-produto-seleção-e-quantidade) | Comprador | Consistência |
+| 07 | [Vendedor: ajustar a quantidade do cardápio](#7-vendedor-ajustar-a-quantidade-do-cardápio) | Vendedor | Visibilidade do estado |
+| 08 | [Vendedor: marcar o que está disponível](#8-vendedor-marcar-o-que-está-disponível) | Vendedor | Visibilidade do estado |
+| 09 | [Voltar do cadastro à escolha de perfil](#9-voltar-do-cadastro-à-escolha-de-perfil) | Ambos | Controle e liberdade |
+| 10 | [Vendedor: ver e recusar um pedido](#10-vendedor-ver-e-recusar-um-pedido) | Vendedor | Feedback |
 
 ### 1. Cadastro do comprador: aceitar os termos
 
@@ -238,7 +237,6 @@ Além dos ícones, o Camp Food tem três animações maiores, para a logo e para
 | Logo situacional | 173 | 9,1 s | [logo-situacional-animada.gif](../assets/animacoes/logo-situacional-animada.gif) |
 | Ilustração interior | 138 | 5,5 s | [ilustracao-interior-animada.gif](../assets/animacoes/ilustracao-interior-animada.gif) |
 
-
 ---
 
 ## Ferramentas usadas e por quê
@@ -251,4 +249,4 @@ Além dos ícones, o Camp Food tem três animações maiores, para a logo e para
 | **Gravação de tela e conversão em GIF** | Os 10 GIFs das microinterações do protótipo | A gravação de tela foi convertida em GIF, sem recorte, para abrir direto no GitHub |
 | **GIF** (formato de imagem animada) | Todas as animações | Abre direto na página do GitHub, sem player de vídeo e sem precisar baixar nada |
 
-<p align="center"><a href="#topo">↑ Voltar ao topo</a> &nbsp;·&nbsp; <a href="#menu">☰ Menu geral</a></p>
+<p align="center"><a href="#topo">↑ Voltar ao topo</a> &nbsp;·&nbsp; <a href="#menu">☰ Menu geral</a> &nbsp;·&nbsp; <a href="../README.md">← Voltar ao README</a></p>

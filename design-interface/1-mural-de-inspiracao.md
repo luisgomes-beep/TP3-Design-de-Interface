@@ -2,7 +2,6 @@
 
 <p align="center"><img src="../assets/banner-1-mural-de-inspiracao.png" alt="Banner — Mural de Inspiração" width="100%"></p>
 
-
 # Mural de Inspiração — Camp Food
 
 <a id="menu"></a>
@@ -31,9 +30,10 @@ O mural reúne referências de aplicativos de alimentação e serviços relacion
 
 A imagem a seguir apresenta o mural desenvolvido pela equipe, reunindo as principais referências visuais, funcionais e estéticas consideradas durante o processo de ideação do Camp Food.
 
-<img width="4160" height="2453" alt="mural de inspiração oficial" src="https://github.com/user-attachments/assets/a6256011-14a5-42b8-97f0-1eaa5a154084" />
-
-***Figura 1— Mural de Inspiração do Camp Food.***
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a6256011-14a5-42b8-97f0-1eaa5a154084" alt="Mural de inspiração oficial do Camp Food, com telas de iFood, Leva Já e Leva Já Lojas e referências de identidade visual" width="100%"><br>
+  <sub><em>Figura 1: Mural de inspiração do Camp Food</em></sub>
+</p>
 
 
 ---
@@ -174,7 +174,7 @@ Foram considerados os seguintes critérios:
 - Facilidade de localização e consulta de produtos;
 - Apresentação de estabelecimentos e seus respectivos itens;
 - Presença de recursos que possam contribuir para a acessibilidade;
-- Possibilidade de utilizar as referências como inspiração para as atividades  previstas nas HTAs;
+- Possibilidade de utilizar as referências como inspiração para as atividades previstas nas HTAs;
 - Contribuição dos elementos visuais para a identidade do Camp Food.
 
 Também foram removidas capturas repetidas de busca e de detalhes de produtos, mantendo apenas imagens distintas e que acrescentassem informações relevantes à análise.

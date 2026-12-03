@@ -1,8 +1,13 @@
 
-<h1 align="center">Design de Interface — TP3</h1>
+<p align="center">
+  <img src="assets/banner-readme.png" alt="Banner — Design de Interface: do mural de inspiração ao protótipo interativo" width="100%">
+</p>
 
 <p align="center">
-  <img src="../assets/animacoes/logo-final-animada.gif" alt="Animação da logo principal: o nome é escrito, o robô aparece e a bandeja e o traço verde completam a logo" width="45%"><br>
+  <img src="assets/animacoes/logo-final-animada.gif" alt="Animação da logo principal: o nome é escrito, o robô aparece e a bandeja e o traço verde completam a logo" width="40%">
+</p>
+
+<h1 align="center">Design de Interface — TP3</h1>
 
 <p align="center">
   <b>Do mural de inspiração ao protótipo interativo do Camp Food</b><br>
@@ -10,17 +15,24 @@
 </p>
 
 <p align="center">
-  <a href="#-sobre-o-projeto">Sobre</a> ·
-  <a href="#-etapas-do-trabalho">Etapas</a> ·
-  <a href="#-navegação-rápida">Navegação</a> ·
-  <a href="#-ferramentas">Ferramentas</a> ·
-  <a href="#-equipe">Equipe</a> ·
-  <a href="#-organização-do-repositório">Estrutura</a>
+  <a href="https://www.figma.com/design/iQFmXtbBbQhEOIgDlqkHz7/Camp-Food---Design-de-Interface--TP3-?node-id=0-1&p=f"><img alt="Protótipo no Figma" src="https://img.shields.io/badge/Protótipo-Figma-395886?style=for-the-badge&logo=figma&logoColor=white"></a>
+  <img alt="Entrega" src="https://img.shields.io/badge/Entrega-03%2F12%2F2026-9DBF8D?style=for-the-badge&labelColor=1F2A3D">
+  <img alt="Disciplina" src="https://img.shields.io/badge/Disciplina-IHC%20·%20UFAM-628ECB?style=for-the-badge">
+</p>
+
+<p align="center">
+  <a href="#sobre-o-projeto">Sobre</a> ·
+  <a href="#etapas-do-trabalho">Etapas</a> ·
+  <a href="#navegação-rápida">Navegação</a> ·
+  <a href="#ferramentas">Ferramentas</a> ·
+  <a href="#equipe">Equipe</a> ·
+  <a href="#declaração-de-uso-de-inteligência-artificial">IA</a> ·
+  <a href="#organização-do-repositório">Estrutura</a>
 </p>
 
 ---
 
-## ● Sobre o projeto
+## Sobre o projeto
 
 Este repositório reúne o design completo da interface do **Camp Food**, apresentado por meio de um **protótipo interativo** com foco na qualidade de uso. O protótipo representa não apenas o aspecto visual da solução, mas também os principais fluxos de interação e as respostas do sistema, demonstrando como o usuário realiza as principais tarefas no aplicativo.
 
@@ -37,7 +49,7 @@ O trabalho dá continuidade ao [repositório do TP2](https://github.com/luisgome
 
 ---
 
-## ● Etapas do trabalho
+## Etapas do trabalho
 
 | Etapa | Foco |
 |---|---|
@@ -48,20 +60,20 @@ O trabalho dá continuidade ao [repositório do TP2](https://github.com/luisgome
 
 ---
 
-## ● Navegação rápida
+## Navegação rápida
 
-| # | Arquivo | Conteúdo | 
-|---|---|---|
-| 1 | [Mural de inspiração](design-interface/1-mural-de-inspiracao.md) | Imagens e fontes de referência | 
-| 2 | [Paleta e tipografia](design-interface/2-paleta-tipografia.md) | Cores, fontes e justificativas | 
-| 3 | [Ícones e ilustrações](design-interface/3-icones-ilustracoes.md) | Nome e logotipo, concepção do mascote, animações (GIFs), ícones e ilustrações | 
-| 4 | [Design final](design-interface/4-design-final.md) | Telas exportadas, tutorial e link do protótipo | 
-| 5 | [Microinterações](design-interface/5-microinteracoes.md) | GIFs de microanimações | 
-| 6 | [Heurísticas e UX](design-interface/6-heuristicas-ux.md) | Usabilidade, UX, comunicabilidade e acessibilidade | 
+| # | Arquivo | Conteúdo |
+|:-:|---|---|
+| 🖼️ 1 | [Mural de inspiração](design-interface/1-mural-de-inspiracao.md) | Imagens e fontes de referência |
+| 🎨 2 | [Paleta e tipografia](design-interface/2-paleta-tipografia.md) | Cores, fontes e justificativas |
+| 🧩 3 | [Ícones e ilustrações](design-interface/3-icones-ilustracoes.md) | Nome e logotipo, concepção do mascote, animações (GIFs), ícones e ilustrações |
+| 📱 4 | [Design final](design-interface/4-design-final.md) | Telas exportadas, tutorial e link do protótipo |
+| ✨ 5 | [Microinterações](design-interface/5-microinteracoes.md) | GIFs de microanimações |
+| 🧭 6 | [Heurísticas e UX](design-interface/6-heuristicas-ux.md) | Usabilidade, UX, comunicabilidade e acessibilidade |
 
 ---
 
-## ● Ferramentas
+## Ferramentas
 
 | Ferramenta | Para que serviu | Por que foi escolhida |
 |---|---|---|
@@ -77,7 +89,7 @@ O trabalho dá continuidade ao [repositório do TP2](https://github.com/luisgome
 
 ---
 
-## ● Equipe
+## Equipe
 
 <table>
   <tr>
@@ -94,7 +106,7 @@ O trabalho dá continuidade ao [repositório do TP2](https://github.com/luisgome
 
 ---
 
-## ● Declaração de uso de Inteligência Artificial
+## Declaração de uso de Inteligência Artificial
 
 Foram usadas ferramentas de inteligência artificial (IA) neste trabalho, de duas formas:
 
@@ -103,16 +115,22 @@ Foram usadas ferramentas de inteligência artificial (IA) neste trabalho, de dua
 
 As decisões de design (referências, paleta, tipografia, nome, mascote, ícones e animações), os rascunhos e a revisão final foram feitos pela equipe.
 
-## ● Organização do repositório
+---
+
+## Organização do repositório
 
 ```text
 TP3-IHC/
 ├── README.md
 ├── assets/                          # todas as imagens do repositório
+│   ├── banner-*.png                 # banners de cada documento
+│   ├── design-final/                # telas exportadas do protótipo, por fluxo
+│   ├── microinteracoes/             # GIFs gravados do protótipo no Figma
 │   ├── ilustracoes/                 # ideação do mascote, versões finais da logo e ícones de categoria
 │   ├── animacoes/                   # GIFs da logo, dos ícones e da ilustração
 │   ├── icones/                      # ícones da interface (SVG)
 │   ├── paleta/                      # amostras de cor (SVG)
+│   ├── paleta-de-cores.html         # página da paleta de cores
 │   └── tipografia/                  # imagens das fontes
 └── design-interface/
     ├── 1-mural-de-inspiracao.md     # imagens e fontes de referência
