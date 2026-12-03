@@ -53,7 +53,7 @@ A avaliação foi conduzida por meio de inspeção analítica das interfaces pro
 - **Geometria dos componentes:** cantos arredondados consistentes nos cards de lojas, botões de categoria e campos de entrada.
 
 <p align="center">
-  <img width="100%" alt="Telas B01 a B03: explorar, busca e avaliações" src="https://github.com/user-attachments/assets/8daa24e0-d917-4d70-935e-2c401500a934"><br>
+  <img src="../assets/fig1-telas-b01-b03.png" alt="Telas B01 a B03: explorar, busca e avaliações" width="100%"><br>
   <sub><em>Figura 1: Telas B01 a B03 (Explorar, Busca e Avaliações)</em></sub>
 </p>
 
@@ -79,7 +79,7 @@ A tabela abaixo sintetiza a aplicação das **10 heurísticas de Nielsen** nas t
 | **10** | **Ajuda e documentação** | A tela 03 (*"Como Interagir"*) atua como guia rápido integrado, instruindo sobre os gestos básicos de navegação e apresentando o acesso às configurações de acessibilidade. |
 
 <p align="center">
-  <img width="100%" alt="Telas 01 a 04 do onboarding do Camp Food" src="https://github.com/user-attachments/assets/f34023f0-d917-45ba-bfa7-a5b74605479a"><br>
+  <img src="../assets/fig2-onboarding-01-04.png" alt="Telas 01 a 04 do onboarding do Camp Food" width="100%"><br>
   <sub><em>Figura 2: Onboarding, telas 01 a 04</em></sub>
 </p>
 
@@ -98,7 +98,7 @@ A tabela abaixo sintetiza a aplicação das **10 heurísticas de Nielsen** nas t
 - **Feedback redundante de conclusão:** na tela *Acessibilidade 02*, o ícone circular verde com sinal de verificação (`✓`) acompanha o título *"Acessibilidade Configurada"* e o texto *"Tudo pronto! Pode continuar a aproveitar o Camp Food"*, comunicando o estado por cor, forma e texto simultaneamente.
 
 <p align="center">
-  <img width="100%" alt="Telas de configuração de acessibilidade: tamanho da fonte, contraste e leitor de tela" src="https://github.com/user-attachments/assets/a6ad610f-cf73-4c8d-af2c-b5443af0880c"><br>
+  <img src="../assets/fig3-acessibilidade.png" alt="Telas de configuração de acessibilidade: tamanho da fonte, contraste e leitor de tela" width="100%"><br>
   <sub><em>Figura 3: Telas de acessibilidade</em></sub>
 </p>
 
@@ -119,11 +119,11 @@ Na perspectiva da Engenharia Semiótica, os signos metalinguísticos são elemen
 <table align="center">
   <tr>
     <td align="center" width="50%">
-      <img width="100%" alt="Tela 03 do onboarding, Como interagir, com o gesto de deslizar" src="https://github.com/user-attachments/assets/dc46f8a1-d917-42fb-bd23-455f206ac0cb"><br>
+      <img src="../assets/fig4-onboarding-03-gesto.png" alt="Tela 03 do onboarding, Como interagir, com o gesto de deslizar" width="100%"><br>
       <sub><em>Figura 4: Onboarding 03, com o gesto de deslizar</em></sub>
     </td>
     <td align="center" width="50%">
-      <img width="100%" alt="Tela de acessibilidade com botões A- e A+" src="https://github.com/user-attachments/assets/5f624f17-f704-490a-ac48-d80f206ac0cb"><br>
+      <img src="../assets/fig5-acessibilidade-fonte.png" alt="Tela de acessibilidade com botões A- e A+" width="100%"><br>
       <sub><em>Figura 5: Tela de acessibilidade, com A- e A+</em></sub>
     </td>
   </tr>
@@ -135,7 +135,7 @@ Na perspectiva da Engenharia Semiótica, os signos metalinguísticos são elemen
 - **Preenchimento guiado (*placeholders*):** os textos internos *"Buscar comidas..."* e *"Conte como foi a sua experiência"* orientam o formato e o conteúdo da entrada de dados antes da digitação.
 
 <p align="center">
-  <img width="80%" alt="Telas de Avaliações e de Explorar com vendedores" src="https://github.com/user-attachments/assets/bf810d15-ff4e-4856-aff7-3ee1eef68d5a"><br>
+  <img src="../assets/fig6-avaliacoes-vendedores.png" alt="Telas de Avaliações e de Explorar com vendedores" width="80%"><br>
   <sub><em>Figura 6: Telas de Avaliações e de Explorar/Vendedores</em></sub>
 </p>
 
