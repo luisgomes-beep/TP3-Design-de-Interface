@@ -52,10 +52,8 @@ A avaliação foi conduzida por meio de inspeção analítica das interfaces pro
 - **Hierarquia tipográfica:** títulos em azul-marinho (`#395886`) com peso semibold/bold, alinhados à esquerda ao lado do ícone de voltar (`<`), preservam o mesmo padrão estrutural nas três telas.
 - **Geometria dos componentes:** cantos arredondados consistentes nos cards de lojas, botões de categoria e campos de entrada.
 
-<p align="center">
-  <img src="../assets/fig1-telas-b01-b03.png" alt="Telas B01 a B03: explorar, busca e avaliações" width="100%"><br>
-  <sub><em>Figura 1: Telas B01 a B03 (Explorar, Busca e Avaliações)</em></sub>
-</p>
+![Onboarding B01 a B03: telas de explorar, busca e avaliações](https://github.com/user-attachments/assets/8daa24e0-d917-4d70-935e-2c401500a934)
+*Figura 1: Telas B01 a B03 (Explorar, Busca e Avaliações)*
 
 <p align="center"><a href="#topo">↑ Voltar ao topo</a> &nbsp;·&nbsp; <a href="#menu">☰ Menu geral</a></p>
 
@@ -78,10 +76,8 @@ A tabela abaixo sintetiza a aplicação das **10 heurísticas de Nielsen** nas t
 | **9** | **Ajudar usuários a reconhecer, diagnosticar e recuperar-se de erros** | *Ponto de atenção:* incluir mensagens claras em vermelho/alerta abaixo dos campos de login e busca (ex.: *"Nenhum vendedor encontrado para este termo"*) para orientar a correção. |
 | **10** | **Ajuda e documentação** | A tela 03 (*"Como Interagir"*) atua como guia rápido integrado, instruindo sobre os gestos básicos de navegação e apresentando o acesso às configurações de acessibilidade. |
 
-<p align="center">
-  <img src="../assets/fig2-onboarding-01-04.png" alt="Telas 01 a 04 do onboarding do Camp Food" width="100%"><br>
-  <sub><em>Figura 2: Onboarding, telas 01 a 04</em></sub>
-</p>
+![Telas 01 a 04 do onboarding do Camp Food](https://github.com/user-attachments/assets/f34023f0-d917-45ba-bfa7-a5b74605479a)
+*Figura 2: Onboarding, telas 01 a 04*
 
 <p align="center"><a href="#topo">↑ Voltar ao topo</a> &nbsp;·&nbsp; <a href="#menu">☰ Menu geral</a></p>
 
@@ -97,10 +93,8 @@ A tabela abaixo sintetiza a aplicação das **10 heurísticas de Nielsen** nas t
 - **Áreas de toque acessíveis:** botões amplos e bem espaçados (`A-`, `A+`, *"Normal"*, *"Alto contraste"*, *"Concluir"* e *"Continuar"*) reduzem erros de toque em telas móveis.
 - **Feedback redundante de conclusão:** na tela *Acessibilidade 02*, o ícone circular verde com sinal de verificação (`✓`) acompanha o título *"Acessibilidade Configurada"* e o texto *"Tudo pronto! Pode continuar a aproveitar o Camp Food"*, comunicando o estado por cor, forma e texto simultaneamente.
 
-<p align="center">
-  <img src="../assets/fig3-acessibilidade.png" alt="Telas de configuração de acessibilidade: tamanho da fonte, contraste e leitor de tela" width="100%"><br>
-  <sub><em>Figura 3: Telas de acessibilidade</em></sub>
-</p>
+![Telas de configuração de acessibilidade: tamanho da fonte, contraste e leitor de tela](https://github.com/user-attachments/assets/a6ad610f-cf73-4c8d-af2c-b5443af0880c)
+*Figura 3: Telas de acessibilidade*
 
 <p align="center"><a href="#topo">↑ Voltar ao topo</a> &nbsp;·&nbsp; <a href="#menu">☰ Menu geral</a></p>
 
@@ -116,29 +110,25 @@ Na perspectiva da Engenharia Semiótica, os signos metalinguísticos são elemen
 - **Controles `A-` e `A+` (Acessibilidade):** simbolizam de forma universal a redução e a ampliação da escala tipográfica.
 - **Ícone de confirmação em verde (Acessibilidade 02):** sinaliza o encerramento bem-sucedido da configuração antes do retorno ao fluxo principal.
 
-<table align="center">
-  <tr>
-    <td align="center" width="50%">
-      <img src="../assets/fig4-onboarding-03-gesto.png" alt="Tela 03 do onboarding, Como interagir, com o gesto de deslizar" width="100%"><br>
-      <sub><em>Figura 4: Onboarding 03, com o gesto de deslizar</em></sub>
-    </td>
-    <td align="center" width="50%">
-      <img src="../assets/fig5-acessibilidade-fonte.png" alt="Tela de acessibilidade com botões A- e A+" width="100%"><br>
-      <sub><em>Figura 5: Tela de acessibilidade, com A- e A+</em></sub>
-    </td>
-  </tr>
-</table>
+| Onboarding 03 | Acessibilidade (A- e A+) |
+| :---: | :---: |
+| ![Tela 03 do onboarding, Como interagir, com o gesto de deslizar](https://github.com/user-attachments/assets/dc46f8a1-d917-42fb-bd23-455f206ac0cb) | ![Tela de acessibilidade com botões A- e A+](https://github.com/user-attachments/assets/5f624f17-f704-490a-ac48-d80f206ac0cb) |
+| *Figura 4: Onboarding 03, com o gesto de deslizar* | *Figura 5: Tela de acessibilidade, com A- e A+* |
 
 ### Textos instrucionais e *placeholders*
 
 - **Dicas de interação:** frases como *"Toque pra ver detalhes, deslize para avançar"* e *"Visualize os vendedores cadastrados no Camp Food"* explicam diretamente o comportamento esperado em cada tela.
 - **Preenchimento guiado (*placeholders*):** os textos internos *"Buscar comidas..."* e *"Conte como foi a sua experiência"* orientam o formato e o conteúdo da entrada de dados antes da digitação.
 
-<p align="center">
-  <img src="../assets/fig6-avaliacoes-vendedores.png" alt="Telas de Avaliações e de Explorar com vendedores" width="80%"><br>
-  <sub><em>Figura 6: Telas de Avaliações e de Explorar/Vendedores</em></sub>
-</p>
+![Telas de Avaliações e de Explorar com vendedores](https://github.com/user-attachments/assets/bf810d15-ff4e-4856-aff7-3ee1eef68d5a)
+*Figura 6: Telas de Avaliações e de Explorar/Vendedores*
 
 ---
 
 <p align="center"><a href="#topo">↑ Voltar ao topo</a> &nbsp;·&nbsp; <a href="#menu">☰ Menu geral</a> &nbsp;·&nbsp; <a href="../README.md">← Voltar ao README</a></p>
+```[cite: 12]
+
+**Por que isso resolve:**
+1. Restaura os exatos 6 links `https://github.com/user-attachments/assets/...` do seu arquivo original[cite: 12].
+2. Troca as tags `<img>` dentro de `<p align="center">` e `<table>` por sintaxe Markdown nativa (`![alt](url)` e tabela Markdown `| ... |`), que o proxy de imagens (`camo.githubusercontent.com`) do GitHub processa sem falhar.
+3. Se mesmo com Markdown nativo alguma das 6 URLs continuar quebrada no GitHub, significa que o upload original daquela imagem específica expirou no servidor do GitHub — nesse caso, basta abrir o arquivo `.md` no editor web do GitHub, arrastar apenas a imagem que falhou para dentro do texto e o próprio GitHub gera uma URL nova na hora.
