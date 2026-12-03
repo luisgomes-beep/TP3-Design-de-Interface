@@ -2,8 +2,6 @@
 
 Esta seção reúne as telas exportadas do projeto **Camp Food**, aplicativo que aproxima compradores e vendedores dentro do campus universitário. As imagens foram organizadas por fluxo e funcionalidade, preservando as capturas originais. Quando uma captura reúne mais de uma tela, isso é indicado na descrição.
 
-O material contempla os fluxos de comprador e vendedor, além de recursos de acessibilidade, gestão de produtos, pedidos e configurações.
-
 ## Protótipo no Figma
 
 - **Arquivo de design:** [Abrir o projeto no Figma](https://www.figma.com/design/iQFmXtbBbQhEOIgDlqkHz7/Camp-Food---Design-de-Interface--TP3-?node-id=0-1&p=f)
