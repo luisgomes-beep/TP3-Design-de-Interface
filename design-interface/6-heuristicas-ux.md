@@ -48,7 +48,7 @@ xxxxxxxxx
 - Tipografia e cabeçalhos: Títulos principais em azul-marinho escuro com peso semibold/bold alinhados à esquerda ao lado da seta (<), mantendo a mesma hierarquia tipográfica nas três telas.
 
 - Geometria dos componentes: Padrão consistente de cantos arredondados nos cards de listagem, nos botões de categoria e na barra de busca.
-- 
+
 <img width="1145" height="723" alt="Captura de tela 2026-12-03 093652" src="https://github.com/user-attachments/assets/8daa24e0-0809-4d70-935e-2c401500a934" />
 <p align="center"><sub><b>Figura 1.</b> Figura 1— Onboarding B01  a B03..</sub></p>
 
