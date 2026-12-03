@@ -1,46 +1,81 @@
+<a id="topo"></a>
+
 <p align="center"><img src="../assets/banner-5-microinteracoes.png" alt="Banner — Microinterações" width="100%"></p>
 
 # Microinterações
 
-## Detalhamento das Microanimações
+<a id="menu"></a>
 
-### 1. Tela Inicial e Opções de Acesso (`VID-20261202-WA0216.mp4`)
-* **Gatilho / Interação:** Toque no botão *"Começar a usar"* ou no atalho inferior *"Usuário com acessibilidade? Configurar acessibilidade"* na tela *"Seja bem-vindo!"*.
-* **Comportamento / Transição:** Resposta visual imediata ao toque na área interativa e transição de tela para o fluxo escolhido (navegação padrão ou configuração de acessibilidade).
-* **Justificativa em IHC:** Reforça a *affordance* das ações principais e oferece um caminho rápido e visível para ajustes de acessibilidade logo na entrada do aplicativo (*Visibilidade do estado do sistema*; *Flexibilidade e eficiência de uso*).
+<div align="center">
 
-### 2. Recusa de Pedido (`VID-20261202-WA0217.mp4`)
-* **Gatilho / Interação:** Acionamento da ação de recusar na tela *"Detalhes do pedido"* (`#CF1024`).
-* **Comportamento / Transição:** Transição para a tela de estado negativo com ícone circular vermelho de negação (*"X"*), título *"Pedido recusado!"*, código do pedido (`#CF1024`) e botão *"Voltar ao início"*.
-* **Justificativa em IHC:** Comunica de forma inequívoca que a solicitação não foi aceita por meio de signo metalinguístico visual (cor vermelha + ícone de negação), evitando ambiguidades (*Visibilidade do estado do sistema*).
+[Microinterações](#microinterações-1) · [Animações da marca](#animações-da-marca) · [Ferramentas](#ferramentas-usadas-e-por-quê)
 
-### 3. Aceite de Pedido (`VID-20261202-WA0218.mp4`)
-* **Gatilho / Interação:** Toque no botão de aceitar na tela *"Detalhes do pedido"* (`#CF1024`).
-* **Comportamento / Transição:** Transição para a tela de confirmação positiva com ícone circular verde de *check*, mensagem *"Pedido aceito!"*, aviso de notificação enviada ao comprador e resumo do pedido (`#CF1024`).
-* **Justificativa em IHC:** Fornece retorno imediato de sucesso ao vendedor e evidencia a mudança de estado no fluxo de atendimento (*Visibilidade do estado do sistema*).
+</div>
 
-### 4. Atualização de Disponibilidade de Produtos (`VID-20261202-WA0219.mp4`)
-* **Gatilho / Interação:** Alternância dos interruptores (*toggles*) na tela *"Disponibilidade"* (*"O que está disponível hoje?"*) e toque em *"Salvar alterações"*.
-* **Comportamento / Transição:** Mudança visual instantânea no estado de cada *toggle* (ativo/inativo) e transição para a tela de confirmação com ícone verde e mensagem *"Atualização feita"* (*"Seu cardápio foi atualizado com sucesso"*), retornando à tela *"Gerenciar produtos"*.
-* **Justificativa em IHC:** Combina o feedback local de cada seletor com a confirmação global do salvamento no cardápio (*Visibilidade do estado do sistema*; *Prevenção de erros*).
+---
 
-### 5. Configuração de Acessibilidade (`VID-20261202-WA0220.mp4`)
-* **Gatilho / Interação:** Ajuste nos botões de tamanho de fonte (`A-` / `A+` com pré-visualização em *"Exemplo: Brownie R$ 5,00"*), alternância de contraste (*Normal* / *Alto contraste*), verificação de suporte a *Leitor de tela* e toque em *"Concluir"*.
-* **Comportamento / Transição:** Atualização visual das preferências na tela *"Configurar Acessibilidade"* e transição para a tela de confirmação com ícone verde e mensagem *"Acessibilidade Configurada"* (*"Tudo pronto! Pode continuar a aproveitar o Camp Food"*).
-* **Justificativa em IHC:** Permite adaptar a apresentação visual com prévia imediata e confirma a aplicação das escolhas antes de prosseguir (*Flexibilidade e eficiência de uso*; *Estética e design minimalista*).
+## Microinterações
 
-### 6. Cadastro de Vendedor (`VID-20261202-WA0221.mp4`)
-* **Gatilho / Interação:** Preenchimento dos dados na tela *"Cadastro vendedor"* (*"Seu negócio no campus"*: nome, e-mail, senha, o que vende e local de entrega) e toque no botão de conclusão.
-* **Comportamento / Transição:** Transição para a tela de confirmação com ícone verde e mensagem *"Conta criada com sucesso!"*, informando que o usuário já pode vender no Camp Food.
-* **Justificativa em IHC:** Valida visualmente o envio do formulário e sinaliza a prontidão da conta para o próximo fluxo (*Visibilidade do estado do sistema*).
+<div align="justify">
 
-### 7. Detalhes do Produto e Confirmação (`VID-20261202-WA0222.mp4`)
-* **Gatilho / Interação:** Consulta da tela *"Detalhes do produto"* (*"X-Burguer"*) e avanço para a etapa de confirmação (*"Confirma pedido?"*).
-* **Comportamento / Transição:** Transição para a etapa de confirmação com destaque para o valor (`R$ 16,00`) e opções de confirmar ou cancelar.
-* **Justificativa em IHC:** Apresenta um resumo claro do item e do valor antes da efetivação, reduzindo ações acidentais (*Prevenção de erros*; *Visibilidade do estado do sistema*).
+Microinterações são pequenas respostas visuais do aplicativo a uma situação, como piscar, aparecer ou deslizar. Elas mostram que o app está "vivo" e respondendo, o que apoia a heurística de Nielsen de **visibilidade do estado do sistema** (o usuário sempre percebe o que está acontecendo). As duas microanimações abaixo são os ícones do Camp Food em movimento.
 
-### 8. Publicação de Novo Produto (`VID-20261202-WA0223.mp4`)
-* **Gatilho / Interação:** Preenchimento dos campos na tela *"Publicar novo produto"* (foto, nome, descrição, preço, peso líquido, fabricação, validade e quantidade) e toque em *"Publicar produto"*.
-* **Comportamento / Transição:** Transição para a tela de feedback positivo com ícone verde de verificação e mensagem *"Produto publicado com sucesso!"* (*"Seu produto está disponível para compra"*).
-* **Justificativa em IHC:** Confirma que o item foi publicado e está visível para os compradores no catálogo (*Visibilidade do estado do sistema*).
+</div>
 
+### Ícone do app
+
+<p align="center">
+  <img src="../assets/animacoes/icone-app-animado.gif" alt="O robô do ícone do app pisca e as faíscas verdes acendem" width="25%"><br>
+  <sub><em>Figura 1: Ícone do app animado (120 quadros, 4,0 s)</em></sub>
+</p>
+
+<div align="justify">
+
+O robô pisca (os olhos sorridentes viram pontos e voltam) e as faíscas verdes acendem e apagam. Piscar é o movimento mais simples e mais humano: mostra vida sem tirar o foco do ícone.
+
+</div>
+
+### Ícone interior
+
+<p align="center">
+  <img src="../assets/animacoes/icone-interior-animado.gif" alt="O traço verde aparece e o robô surge devagar" width="35%"><br>
+  <sub><em>Figura 2: Ícone interior animado (83 quadros, 4,7 s)</em></sub>
+</p>
+
+<div align="justify">
+
+O traço verde aparece e o robô surge devagar, de transparente a visível, e fica sorrindo. A entrada suave combina com as telas internas, onde o ícone aparece muitas vezes e não pode chamar atenção demais.
+
+</div>
+
+<p align="center"><a href="#topo">↑ Voltar ao topo</a> &nbsp;·&nbsp; <a href="#menu">☰ Menu geral</a></p>
+
+---
+
+## Animações da marca
+
+<div align="justify">
+
+Além dos ícones, o Camp Food tem três animações maiores, para a logo e para a ilustração das páginas internas. Elas seguem a mesma regra das microinterações: aparecer, parar e, no máximo, piscar. O passo a passo de cada uma, com as imagens, está na [Parte 2 de Ícones e ilustrações](3-icones-ilustracoes.md#parte-2-animações).
+
+</div>
+
+| Animação | Quadros | Duração | Arquivo |
+| --- | --- | --- | --- |
+| Logo principal | 190 | 7,6 s | [logo-final-animada.gif](../assets/animacoes/logo-final-animada.gif) |
+| Logo situacional | 173 | 9,1 s | [logo-situacional-animada.gif](../assets/animacoes/logo-situacional-animada.gif) |
+| Ilustração interior | 138 | 5,5 s | [ilustracao-interior-animada.gif](../assets/animacoes/ilustracao-interior-animada.gif) |
+
+<p align="center"><a href="#topo">↑ Voltar ao topo</a> &nbsp;·&nbsp; <a href="#menu">☰ Menu geral</a></p>
+
+---
+
+## Ferramentas usadas e por quê
+
+| Ferramenta | Onde foi usada | Por que foi escolhida |
+| --- | --- | --- |
+| **Anim GIF Studio** | Os dois ícones animados (app e interior) | Simples: junta quadros e define o tempo de cada um, o que basta para piscar e surgir |
+| **Krita** | A logo principal, a logo situacional e a ilustração interior | Gratuito e com linha do tempo de animação, que permite desenhar quadro a quadro |
+| **GIF** (formato de imagem animada) | Todas as animações | Abre direto na página do GitHub, sem player de vídeo e sem precisar baixar nada |
+
+<p align="center"><a href="#topo">↑ Voltar ao topo</a> &nbsp;·&nbsp; <a href="#menu">☰ Menu geral</a></p>

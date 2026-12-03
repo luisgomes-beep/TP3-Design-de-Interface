@@ -26,7 +26,7 @@ Interação Humano-Computador · Universidade Federal do Amazonas (UFAM)
 
 <div align="justify">
 
-A paleta da interface tem **seis azuis** e o **verde `#9DBF8D`**, que vem da logo e é usado também no app como cor de acento (uma cor usada com moderação para destacar algo). A isso se somam as **demais cores da logo** e **quatro cores de apoio e estados** (cores que comunicam situações como sucesso e erro). A cor de identidade é o azul **`#628ECB`**. Cada cor é identificada pelo código hexadecimal (um `#` seguido de 6 letras e números, que indicam as quantidades de vermelho, verde e azul), que é o valor usado no Figma (programa de design em que as telas do aplicativo são desenhadas).
+A paleta da interface tem **seis azuis** e o **verde `#9DBF8D`**, que vem da logo e é usado também no app como cor de acento (uma cor usada com moderação para destacar algo). A isso se somam as **demais cores da logo** e **três cores de apoio e estados** (cores que comunicam situações como sucesso e erro). A cor de identidade é o azul **`#628ECB`**. Cada cor é identificada pelo código hexadecimal (um `#` seguido de 6 letras e números, que indicam as quantidades de vermelho, verde e azul), que é o valor usado no Figma (programa de design em que as telas do aplicativo são desenhadas).
 
 </div>
 
@@ -34,7 +34,7 @@ A paleta da interface tem **seis azuis** e o **verde `#9DBF8D`**, que vem da log
 | --- | --- | --- |
 | **Interface** | 6 azuis + 1 verde | Fundos, superfícies (blocos que ficam sobre o fundo, como os cards, caixas que agrupam as informações de um produto), destaques, botões, texto e acento verde |
 | **Logo** | 6 cores | Identidade da marca, herdadas do banner (o verde `#9DBF8D` é compartilhado com a interface) |
-| **Apoio e estados** | 4 cores | Texto, texto sobre escuro, sucesso em verde escuro e erro |
+| **Apoio e estados** | 3 cores | Texto, texto sobre escuro e erro (o sucesso usa o único verde da paleta, o `#9DBF8D`) |
 
 ---
 
@@ -85,20 +85,19 @@ O “Camp” é o azul `#395886` e o “Food” é o `#628ECB`, o que mantém a 
 ### Apoio e estados
 
 <p align="center">
-  <img src="../assets/paleta/hero-apoio.svg" alt="Quatro cores de apoio: #1F2A3D, Branco, #2E7D32 e #C62828" width="70%"><br>
+  <img src="../assets/paleta/hero-apoio.svg" alt="Três cores de apoio: #1F2A3D, Branco e #C62828" width="70%"><br>
   <sub><em>Figura 3: Cores de apoio e de estados</em></sub>
 </p>
 
 | Cor | Código | Função | Uso |
 | --- | --- | --- | --- |
 | <img src="../assets/paleta/cor-1F2A3D.svg" width="64" alt="#1F2A3D"> | `#1F2A3D` | Texto do corpo | Texto sobre fundos claros e sobre o verde `#9DBF8D` |
-| <img src="../assets/paleta/cor-FFFFFF.svg" width="64" alt="#FFFFFF"> | `#FFFFFF` | Texto sobre escuro | Texto e ícones sobre `#395886`, `#2F4D83` e `#2E7D32` |
-| <img src="../assets/paleta/cor-2E7D32.svg" width="64" alt="#2E7D32"> | `#2E7D32` | Sucesso (verde escuro) | Texto e ícones de sucesso sobre fundo claro, sempre com ícone ✓ |
+| <img src="../assets/paleta/cor-FFFFFF.svg" width="64" alt="#FFFFFF"> | `#FFFFFF` | Texto sobre escuro | Texto e ícones sobre `#395886` e `#2F4D83` |
 | <img src="../assets/paleta/cor-C62828.svg" width="64" alt="#C62828"> | `#C62828` | Erro | Alertas e campos inválidos, sempre com ícone ✕ e texto |
 
 <div align="justify">
 
-Os estados **sempre levam ícone e texto**, para não depender só da cor, já que quem tem daltonismo (dificuldade de distinguir certas cores, como vermelho e verde) pode não perceber a diferença.
+O **sucesso não tem uma cor própria**: usa o verde `#9DBF8D`, o único verde da paleta, que é o mesmo da logo. O círculo verde leva um check escuro `#1F2A3D` e um contorno `#1D3156`, porque o verde sozinho tem pouco contraste com o fundo. Os estados **sempre levam ícone e texto**, para não depender só da cor, já que quem tem daltonismo (dificuldade de distinguir certas cores, como vermelho e verde) pode não perceber a diferença.
 
 </div>
 
@@ -124,9 +123,8 @@ O contraste (diferença de claridade entre duas cores, geralmente o texto e o fu
 | <img src="../assets/paleta/amostra-8.svg" width="48" alt="Aa"> | Texto escuro sobre o verde (selo e confirmação)<br><sub>`#1F2A3D` sobre `#9DBF8D`</sub> | 7,05:1 | AAA |
 | <img src="../assets/paleta/amostra-9.svg" width="48" alt="Aa"> | Branco sobre o verde `#9DBF8D`<br><sub>`#FFFFFF` sobre `#9DBF8D`</sub> | 2,04:1 | Não passa |
 | <img src="../assets/paleta/amostra-10.svg" width="48" alt="Aa"> | Verde `#9DBF8D` como ícone ou texto sobre `#F0F3FA`<br><sub>`#9DBF8D` sobre `#F0F3FA`</sub> | 1,84:1 | Não passa |
-| <img src="../assets/paleta/amostra-11.svg" width="48" alt="Aa"> | Texto e ícone de sucesso<br><sub>`#2E7D32` sobre `#F0F3FA`</sub> | 4,62:1 | AA |
-| <img src="../assets/paleta/amostra-12.svg" width="48" alt="Aa"> | Mensagem de erro<br><sub>`#FFFFFF` sobre `#C62828`</sub> | 5,62:1 | AA |
-| <img src="../assets/paleta/amostra-13.svg" width="48" alt="Aa"> | Branco sobre `#2F4D83`<br><sub>`#FFFFFF` sobre `#2F4D83`</sub> | 8,37:1 | AAA |
+| <img src="../assets/paleta/amostra-11.svg" width="48" alt="Aa"> | Mensagem de erro<br><sub>`#FFFFFF` sobre `#C62828`</sub> | 5,62:1 | AA |
+| <img src="../assets/paleta/amostra-12.svg" width="48" alt="Aa"> | Branco sobre `#2F4D83`<br><sub>`#FFFFFF` sobre `#2F4D83`</sub> | 8,37:1 | AAA |
 
 <div align="justify">
 
@@ -135,7 +133,7 @@ O contraste (diferença de claridade entre duas cores, geralmente o texto e o fu
 - O azul **`#628ECB`** não chega a 4,5:1 nem com branco nem com texto escuro. Ele fica em cabeçalhos, ícones e elementos grandes (mínimo de 3:1), e texto sobre ele deve ser grande: a partir de 24 px, ou 18,5 px em negrito.
 - O **botão principal** usa o azul `#395886` com texto branco (**7,21:1**, AAA).
 - O verde **`#9DBF8D`** é usado como **fundo**, sempre com **texto `#1F2A3D`** (**7,05:1**, AAA). Texto branco sobre ela não passa (2,04:1), e como texto ou ícone sobre fundo claro ela também não passa (1,84:1).
-- Por isso, **texto e ícones de sucesso** sobre fundo claro usam o verde escuro **`#2E7D32`**, a versão escura do `#9DBF8D` (4,62:1 sobre `#F0F3FA`, AA).
+- Por isso, o **ícone de sucesso** é um círculo verde `#9DBF8D` com **check escuro `#1F2A3D`** (7,05:1, AAA) e contorno `#1D3156`, e não precisa de um segundo verde: o único verde da paleta é o `#9DBF8D`.
 - Os azuis **`#6799D8`**, **`#76A4E0`**, **`#B1C9EF`** e **`#8AAEE0`** nunca são usados como cor de texto sobre fundo claro, por falta de contraste.
 
 </div>
@@ -152,8 +150,7 @@ O contraste (diferença de claridade entre duas cores, geralmente o texto e o fu
 | Filtro selecionado | Azul suave | `#B1C9EF` |
 | Ilustrações e miniaturas | Azul secundário | `#8AAEE0` |
 | Botão principal | Azul escuro, com texto branco | `#395886` |
-| Selo “Novo” e confirmação de pedido | Verde, com texto escuro e ícone ✓ | `#9DBF8D` |
-| Texto e ícone de sucesso sobre fundo claro | Verde escuro, com ícone ✓ | `#2E7D32` |
+| Selo “Novo”, ícone de sucesso e confirmação de pedido | Verde, com texto ou check escuro e ícone ✓ | `#9DBF8D` |
 | Mensagem de erro | Vermelho, com ícone ✕ e texto | `#C62828` |
 
 ---
@@ -169,6 +166,14 @@ O contraste (diferença de claridade entre duas cores, geralmente o texto e o fu
 - **Verde que confirma.** O verde `#9DBF8D`, herdado da logo, traz um toque natural ligado à comida fresca e marca o que é positivo: novidades e confirmações e remete a identidade visual da UFAM (Universidade Federal do Amazonas)
 
 </div>
+
+### Ferramentas usadas na paleta e por quê
+
+| Ferramenta | Para que serviu | Por que foi escolhida |
+| --- | --- | --- |
+| **twine.net** | Referência da escala de seis azuis | Mostra tons de uma mesma cor lado a lado, o que ajuda a escolher uma escala que combina entre si |
+| **WebAIM Contrast Checker** | Conferir os contrastes | É a ferramenta indicada no enunciado e usa a fórmula oficial do WCAG |
+| **Claude (IA da Anthropic)** | Calcular as razões de contraste pela mesma fórmula e gerar as amostras de cor em SVG (formato de imagem vetorial, que não perde nitidez ao ampliar) | Calcula todas as combinações de uma vez, sem erro de conta, e gera imagens leves que carregam rápido no GitHub |
 
 <p align="center"><a href="#topo">↑ Voltar ao topo</a> &nbsp;·&nbsp; <a href="#menu">☰ Menu geral</a></p>
 

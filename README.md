@@ -54,20 +54,27 @@ O trabalho dá continuidade ao [repositório do TP2](https://github.com/luisgome
 | # | Arquivo | Conteúdo | 
 |---|---|---|
 | 1 | [Mural de inspiração](design-interface/1-mural-de-inspiracao.md) | Imagens e fontes de referência | 
-| 2 | [Paleta e tipografia](design-interface/2-paleta-tipografia.md) | Cores, fontes, nome e logotipo, justificativas | 
-| 3 | [Ícones e ilustrações](design-interface/3-icones-ilustracoes.md) | Exemplos e explicações | 
+| 2 | [Paleta e tipografia](design-interface/2-paleta-tipografia.md) | Cores, fontes e justificativas | 
+| 3 | [Ícones e ilustrações](design-interface/3-icones-ilustracoes.md) | Nome e logotipo, concepção do mascote, animações (GIFs), ícones e ilustrações | 
 | 4 | [Design final](design-interface/4-design-final.md) | Telas exportadas, tutorial e link do protótipo | 
-| 5 | [Microinterações](design-interface/5-microinteracoes.md) | Vídeos ou GIFs de microanimações | 
+| 5 | [Microinterações](design-interface/5-microinteracoes.md) | GIFs de microanimações | 
 | 6 | [Heurísticas e UX](design-interface/6-heuristicas-ux.md) | Usabilidade, UX, comunicabilidade e acessibilidade | 
 
 ---
 
 ## ● Ferramentas
 
-- **GitHub** — organização e documentação do projeto;
-- **Markdown** — elaboração dos documentos;
-- **Figma Design** — design final e protótipo interativo (uso obrigatório);
-- ** outras
+| Ferramenta | Para que serviu | Por que foi escolhida |
+|---|---|---|
+| **GitHub** | Organização e documentação do projeto | Exigido no enunciado e guarda o histórico de cada alteração |
+| **Markdown** | Escrita dos documentos | Fica legível direto na página do repositório |
+| **Figma Design** | Design final e protótipo interativo | Uso obrigatório no enunciado; permite configurar as interações e transições |
+| **Krita** | Rascunhos do mascote e animações da logo e da ilustração | Gratuito, com pincéis de desenho e linha do tempo para animar quadro a quadro |
+| **Anim GIF Studio** | Animações curtas dos ícones | Simples de usar: junta os quadros e define o tempo de cada um |
+| **IA generativa de imagens (Gemini)** | Imagens de inspiração do mascote e versões finais da logo em HD | Explora várias direções em pouco tempo e aumenta a qualidade sem redesenhar tudo |
+| **Claude (IA da Anthropic)** | Ícones em SVG, amostras de cor, contrastes e organização dos documentos | Gera arquivos consistentes e leves e calcula os contrastes pela fórmula do WCAG |
+| **Google Fonts** | Fontes Lobster e Poppins | Gratuitas e fáceis de usar no Figma e nos documentos |
+| **WebAIM Contrast Checker** | Conferência dos contrastes de cor | Indicado no enunciado e usa a fórmula oficial do WCAG |
 
 ---
 
@@ -90,7 +97,12 @@ O trabalho dá continuidade ao [repositório do TP2](https://github.com/luisgome
 
 ## ● Declaração de uso de Inteligência Artificial
 
-IA? queh isso, num sei, que chique, coisa de playboy, tsk tsk, vish, sei não, nunca vi
+Foram usadas ferramentas de inteligência artificial (IA) neste trabalho, de duas formas:
+
+- **IA generativa de imagens (Gemini):** para criar as imagens de inspiração da ideação do mascote (etapas 1 e 2) e para gerar as versões finais da logo em alta resolução, mantendo o desenho definido pela equipe;
+- **Claude (IA da Anthropic):** para apoiar a escrita e a organização dos documentos do repositório, desenhar os ícones em SVG, gerar as amostras de cor e calcular os contrastes pela fórmula do WCAG.
+
+As decisões de design (referências, paleta, tipografia, nome, mascote, ícones e animações), os rascunhos e a revisão final foram feitos pela equipe.
 
 ## ● Organização do repositório
 
@@ -98,12 +110,17 @@ IA? queh isso, num sei, que chique, coisa de playboy, tsk tsk, vish, sei não, n
 TP3-IHC/
 ├── README.md
 ├── assets/                          # todas as imagens do repositório
+│   ├── ilustracoes/                 # ideação do mascote, versões finais da logo e ícones de categoria
+│   ├── animacoes/                   # GIFs da logo, dos ícones e da ilustração
+│   ├── icones/                      # ícones da interface (SVG)
+│   ├── paleta/                      # amostras de cor (SVG)
+│   └── tipografia/                  # imagens das fontes
 └── design-interface/
     ├── 1-mural-de-inspiracao.md     # imagens e fontes de referência
     ├── 2-paleta-tipografia.md       # cores, fontes e justificativas
-    ├── 3-icones-ilustracoes.md      # exemplos e explicações
+    ├── 3-icones-ilustracoes.md      # concepção da logo, animações, ícones e ilustrações
     ├── 4-design-final.md            # telas exportadas e link para o protótipo
-    ├── 5-microinteracoes.md         # vídeos ou GIFs de microanimações
+    ├── 5-microinteracoes.md         # GIFs de microanimações
     └── 6-heuristicas-ux.md          # telas e explicação dos critérios (usabilidade, UX, comunicabilidade e acessibilidade)
 ```
 
