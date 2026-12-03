@@ -21,7 +21,7 @@ xxxxxxxxx
 
 ---
 
-## Usabilidade, comunicabilidade e coerência visual
+## 6.2 Usabilidade, comunicabilidade e coerência visual
 
 > 
 
