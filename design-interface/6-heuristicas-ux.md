@@ -89,9 +89,9 @@ xxxxxxxxx
 
 ---
 
-## Acessibilidade
+## 6.4 Acessibilidade
 
-Nas configurações de acessibilidade do CampFood estão presentes:
+### 6.4.1 Configurações de acessibilidade do CampFood:
 
 - Ajuste de tamanho de fonte com pré-visualização imediata: Presença dos botões A- (diminuir fonte) e A+ (aumentar fonte), acompanhados de um campo de amostra em tempo real ("Exemplo: Brownie R$ 6,00"), permitindo que o usuário ajuste a legibilidade do texto conforme sua necessidade visual.
 
@@ -111,7 +111,18 @@ Nas configurações de acessibilidade do CampFood estão presentes:
 
 ---
 
-## Signos metalinguísticos
+## 6.5 Signos metalinguísticos
+
+Nas telas do Camp Food, os signos metalinguísticos orientam o uso e comunicam estados da interface através de elementos visuais e textuais:
+
+- Ícones e símbolos que explicam ações: O gesto manual com seta curva (tela Onboarding 03) instrui como tocar e deslizar; os botões A- e A+ indicam a diminuição e o aumento da fonte; e o círculo verde com sinal de verificação (check na tela Acessibilidade 02) confirma a conclusão da configuração.
+
+<p align="center"><sub><b>Figura 3 </b> — Tela Onboarding 03..</sub></p>
+<img width="565" height="777" alt="Captura de tela 2026-12-03 100602" src="https://github.com/user-attachments/assets/dc46f8a1-9d40-42fb-bd23-455f24a7330e" />
+
+  
+
+
 
 > 
 
