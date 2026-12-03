@@ -33,7 +33,7 @@ O trabalho dá continuidade ao [repositório do TP2](https://github.com/luisgome
 | **Professor** | Dr. Andrey Rodrigues |
 | **Instituição** | Universidade Federal do Amazonas (UFAM) |
 | **Entrega** | **03/12/2026** |
-| **Protótipo no Figma** | **link link link** |
+| **Protótipo no Figma** | [Abrir o projeto no Figma](https://www.figma.com/design/iQFmXtbBbQhEOIgDlqkHz7/Camp-Food---Design-de-Interface--TP3-?node-id=0-1&p=f) |
 
 ---
 
