@@ -7,7 +7,6 @@ Esta seção reúne as telas exportadas do projeto **Camp Food**, aplicativo que
 - **Arquivo de design:** [Abrir o projeto no Figma](https://www.figma.com/design/iQFmXtbBbQhEOIgDlqkHz7/Camp-Food---Design-de-Interface--TP3-?node-id=0-1&p=f)
 - **Onboarding:** o tutorial inicial (4 telas) está na captura `00` da seção 1. No figma esse elemento se encontra em um fluxo único para melhor visualização.
 
-> As imagens deste diretório são evidências visuais das telas. A navegação e as transições devem ser demonstradas pelo protótipo interativo no Figma.
 
 ## Organização das telas
 
@@ -198,9 +197,8 @@ As observações abaixo foram feitas a partir das telas fornecidas. Elas descrev
 
 A interface apresenta uma área específica de configuração de acessibilidade, com controles de tamanho do texto, opção de contraste e indicação de compatibilidade com leitor de tela. Esses recursos são comunicados ao usuário na própria interface.
 
-Para a entrega, recomenda-se validar também: (a) contraste real entre texto e fundo; (b) tamanho e espaçamento das áreas de toque; (c) ordem de foco e nomes acessíveis dos controles; e (d) textos alternativos para imagens relevantes. A presença visual de uma opção não comprova, por si só, que o recurso esteja implementado no protótipo ou no aplicativo.
 
-## Signos metalinguísticos e feedbacks
+## Signos metalinguísticos e feedbacks (melhor especificado na pasta: "4-ícones-ilustrações.md"
 
 - **Ícones de confirmação e cores de sucesso:** reforçam visualmente que uma ação foi concluída.
 - **Rótulos e estados textuais:** mensagens como “Conta criada com sucesso”, “Pedido realizado” e “Atualização feita” explicam o resultado sem depender apenas da cor ou do ícone.
