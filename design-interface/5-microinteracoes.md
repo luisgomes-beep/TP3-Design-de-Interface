@@ -43,6 +43,4 @@
 * **Gatilho / Interação:** Preenchimento dos campos na tela *"Publicar novo produto"* (foto, nome, descrição, preço, peso líquido, fabricação, validade e quantidade) e toque em *"Publicar produto"*.
 * **Comportamento / Transição:** Transição para a tela de feedback positivo com ícone verde de verificação e mensagem *"Produto publicado com sucesso!"* (*"Seu produto está disponível para compra"*).
 * **Justificativa em IHC:** Confirma que o item foi publicado e está visível para os compradores no catálogo (*Visibilidade do estado do sistema*).
-*
 
-> 
